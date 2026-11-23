@@ -1,0 +1,2728 @@
+{
+  "exam": "Cantabria SCS FEA Inmunología 2017",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "De acuerdo con el artículo 10 de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, en relación con la elección del Parlamento, la circunscripción electoral será:",
+      "options": {
+        "A": "El Municipio.",
+        "B": "La Comunidad Autónoma.",
+        "C": "El Ayuntamiento.",
+        "D": "El Área Metropolitana."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-1",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 2,
+      "stem": "Los poderes de la Comunidad Autónoma de Cantabria se ejercerán a través de sus instituciones de autogobierno, que según el artículo 7 de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, son:",
+      "options": {
+        "A": "El poder judicial, el legislativo y el ejecutivo.",
+        "B": "El Gobierno, la Iglesia y los Cuerpos militares.",
+        "C": "El Parlamento, el Gobierno y el Presidente.",
+        "D": "La Asamblea legislativa, los Tribunales de Justicia y el Gobierno."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-2",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 3,
+      "stem": "El Título Preliminar de la Ley Orgánica 8/1981, de 30 de diciembre, de Estatuto de Autonomía para Cantabria, promulga que, el territorio de la Comunidad Autónoma, es el de los municipios comprendidos dentro de los límites administrativos de la anteriormente denominada:",
+      "options": {
+        "A": "Comunidad Autónoma de Castilla - La Nueva.",
+        "B": "Provincia de Santander.",
+        "C": "Provincia de los Nueve Valles.",
+        "D": "Comunidad Montañesa."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-3",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 4,
+      "stem": "Según el artículo 3 de la Ley 14/1986, de 25 de abril, General de Sanidad, la asistencia sanitaria pública se extenderá:",
+      "options": {
+        "A": "A toda la población con nacionalidad española, cualquiera que sea su pais de residencia. El acceso y las prestaciones sanitarias se realizarán atendiendo a las peculiaridades del territorio de cada comunidad autónoma.",
+        "B": "A toda la población europea que cuente con tarjeta sanitaria. El acceso y las prestaciones sanitarias se realizarán en condiciones de equilibrio financiero.",
+        "C": "A toda la población española. El acceso y las prestaciones sanitarias se realizarán en condiciones de igualdad efectiva.",
+        "D": "A toda la población española afiliada a la Seguridad Social. El acceso y las prestaciones sanitarias se realizarán en condiciones eficacia, atendiendo a la relación entre los costes y los beneficios."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-4",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 5,
+      "stem": "De acuerdo con el artículo 9 de la Ley 33/2011, de 4 de octubre, General de Salud Pública, señale la respuesta VERDADERA:",
+      "options": {
+        "A": "Las personas que conozcan hechos, datos o circunstancias que pudieran constituir un riesgo o peligro grave para la salud de la población podrán ponerlos en conocimiento de las autoridades sanitarias. Dichas personas deberán abstenerse de revelar a las autoridades sanitarias información relativa los datos de carácter personal.",
+        "B": "Las personas que conozcan hechos, datos o circunstancias que pudieran constituir un riesgo o peligro grave para la salud de la población los pondrán en conocimiento de las autoridades sanitarias, que velarán por la protección debida a los datos de carácter personal.",
+        "C": "Las personas que conozcan hechos, datos o circunstancias que pudieran constituir un riesgo o peligro grave para la salud de la población en ningún caso los pondrán en conocimiento de las autoridades sanitarias, pues se trata de datos de carácter personal.",
+        "D": "Las personas que conozcan hechos, datos o circunstancias que pudieran constituir un riesgo o peligro grave para la salud de la población podrán ponerlos en conocimiento de las autoridades sanitarias y, en todo caso, deberán difundirlos en los medios de comunicación social."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-5",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 6,
+      "stem": "De acuerdo con el artículo 4 de la Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias, señale cuál de los siguientes NO constituye uno de los principios del ejercicio de las profesiones sanitarias:",
+      "options": {
+        "A": "Existirá formalización escrita de su trabajo reflejada en una historia clínica que deberá ser común para cada centro y única para cada paciente atendido en él.",
+        "B": "Se tenderá a la unificación de los criterios de actuación, que estarán basados en la evidencia científica y en los medios disponibles y soportados en guías y protocolos de práctica clínica y asistencial.",
+        "C": "La progresiva consideración de la interdisciplinariedad y multidisciplinariedad de los equipos profesionales en la atención sanitaria.",
+        "D": "El ejercicio de las profesiones sanitarias carecerá de autonomía cientifica y técnica cuando se ejerza en el seno de una organización sanitaria."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-6",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 7,
+      "stem": "De acuerdo con el artículo 33 de la Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias, señale cuál de los siguientes constituye uno de los objetivos de la formación continuada:",
+      "options": {
+        "A": "Garantizar la actualización de los conocimientos de los profesionales y la permanente mejora de su cualificación, así como incentivarles en su trabajo diario e incrementar su motivación profesional.",
+        "B": "Dotar a los profesionales de los conocimientos, técnicas, habilidades y actitudes propios de la correspondiente especialidad en Ciencias de la Salud.",
+        "C": "Garantizar la docencia práctica para la obtención del correspondiente título oficial de profesional sanitario.",
+        "D": "Evaluar los conocimientos adquiridos durante la enseñanza pregraduada."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-7",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 8,
+      "stem": "A efectos de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, \"el conjunto de documentos que contienen los datos, valoraciones e informaciones de cualquier índole sobre la situación y la evolución clínica de un paciente a lo largo del proceso asistencial\", es la definición de:",
+      "options": {
+        "A": "Documentación Clínica.",
+        "B": "Información Clínica.",
+        "C": "Cronología Clínica.",
+        "D": "Historia Clínica."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-8",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 9,
+      "stem": "Según establece el artículo 8.2 de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, por regla general el consentimiento será:",
+      "options": {
+        "A": "Por escrito.",
+        "B": "Verbal.",
+        "C": "Tácito.",
+        "D": "Por medios telemáticos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-9",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 10,
+      "stem": "De acuerdo con el artículo 49 de la Ley 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, en el caso de negarse a las actuaciones sanitarias propuestas, especialmente en el que se pida el alta voluntaria:",
+      "options": {
+        "A": "El ciudadano está obligado a firmar el documento pertinente.",
+        "B": "El ciudadano puede expresar su voluntad exclusivamente de forma verbal.",
+        "C": "El ciudadano no puede negarse a las actuaciones sanitarias propuestas en ningún caso.",
+        "D": "Todas las respuestas anteriores son falsas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-10",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 11,
+      "stem": "De acuerdo con el artículo 5 de la Ley 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria, la red sanitaria de titularidad privada de Cantabria forma parte del:",
+      "options": {
+        "A": "Sistema Sanitario Público de Cantabria.",
+        "B": "Sistema administrativo sanitario del Intituto Nacional de Salud.",
+        "C": "Sistema sanitario del Servicio Cántabro de Salud.",
+        "D": "Sistema Autonómico de Salud."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-11",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 12,
+      "stem": "Atendiendo a lo establecido en el Decreto 27/2011, de 31 de marzo, por el que se establece el mapa sanitario autonómico de Cantabria, el Centro de Salud José Barros, es el perteneciente a la Zona de Salud:",
+      "options": {
+        "A": "Barros.",
+        "B": "Sardinero.",
+        "C": "Camargo Interior.",
+        "D": "Valle Real."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-12",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 13,
+      "stem": "Según el Decreto 27/2011, de 31 de marzo, por el que se establece el mapa sanitario autonómico de Cantabria, Torrelavega pertenece al Área de Salud:",
+      "options": {
+        "A": "II",
+        "B": "III",
+        "C": "IV",
+        "D": "V"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-13",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 14,
+      "stem": "De acuerdo con el Decreto 27/2011, de 31 de marzo, por el que se establece el mapa sanitario autonómico de Cantabria, el municipio de Noja, pertenece a la Zona de Salud:",
+      "options": {
+        "A": "Meruelo.",
+        "B": "Ajo.",
+        "C": "Siete Villas.",
+        "D": "Sotileza."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-14",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 15,
+      "stem": "De acuerdo con el articulo 11 del Estatuto del Servicio Cántabro de Salud, los titulares de las Subdirecciones del Servicio Cántabro de Salud:",
+      "options": {
+        "A": "Tendrán la consideración de órganos directivos y serán nombrados por el Director Gerente del Servicio Cántabro de Salud.",
+        "B": "Tendrán la consideración de altos funcionarios y serán nombrados por el Consejero de Presidencia a propuesta del Consejero competente en materia de sanidad.",
+        "C": "Tendrán la consideración de altos cargos y serán nombrados por el Gobierno de Cantabria a propuesta del Consejero competente en materia de sanidad.",
+        "D": "Tendrán la consideración de jefes de servicio y serán nombrados por el Consejero competente en materia de Sanidad."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-15",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 16,
+      "stem": "En relación con las situaciones administrativas, contempladas en la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria, indique la respuesta INCORRECTA:",
+      "options": {
+        "A": "El plazo máximo de duración de la situación de expectativa de destino será de un año, transcurrido el cual sin haber obtenido nuevo destino, el personal pasará a la situación de excedencia forzosa.",
+        "B": "Será declarado en situación de servicios especiales el personal estatutario que pase a desempeñar puestos directivos en entidades del sector público.",
+        "C": "Los excedentes forzosos no podrán desempeñar puestos de trabajo en el sector público bajo ningún tipo de relación estatutaria, funcionarial o contractual, sea ésta de naturaleza laboral o administrativa.",
+        "D": "La excedencia voluntaria incentivada tendrá una duración máxima de dos años."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-16",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 17,
+      "stem": "En relación con las faltas disciplinarias previstas en la Ley de Cantabria 9/2010, de 23 de diciembre, de personal estatutario de Instituciones Sanitarias de la Comunidad Autónoma de Cantabria, según el artículo 85.4, el régimen de prescripción de las mismas, es el siguiente:",
+      "options": {
+        "A": "Las faltas muy graves prescribirán a los tres años, las faltas graves a los dos años y las faltas leves al año.",
+        "B": "Las faltas muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+        "C": "Las faltas muy graves prescribirán a los cinco años, las graves a los tres años y las leves a los seis meses.",
+        "D": "Ninguna de las respuestas anteriores es correcta."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-17",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 18,
+      "stem": "De acuerdo con el artículo 5 de la Ley 7/2006, de 15 de junio, de garantías de tiempos máximos de respuesta en la atención sanitaria especializada en el sistema sanitario público de Cantabria, los plazos máximos de respuesta se contarán:",
+      "options": {
+        "A": "Por días hábiles a partir del día siguiente al de la expedición del certificado de garantía.",
+        "B": "Por días naturales a partir del día siguiente al de la inscripción del o la paciente en el Registro de Pacientes en Lista de Espera de Cantabria.",
+        "C": "Por días hábiles a partir del día siguiente al de solicitud de asistencia sanitaria especializada.",
+        "D": "Por días naturales a partir del día siguiente al de la consulta con el facultativo de atención primaria."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-18",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 19,
+      "stem": "De acuerdo con el artículo 9 de la Ley 7/2006, de 15 de junio, de garantías de tiempos máximos de respuesta en la atención sanitaria especializada en el sistema sanitario público de Cantabria, en relación el certificado de garantía, señale la respuesta FALSA:",
+      "options": {
+        "A": "El Servicio Cántabro de Salud estará facultado para dejar sin efecto el certificado concedido, si pudiera prestar la atención sanitaria requerida.",
+        "B": "El certificado de garantía será expedido por el Servicio Cántabro de Salud, en el plazo máximo de cinco días desde que la solicitud de la persona interesada tenga entrada en el registro del órgano competente.",
+        "C": "El certificado de garantía tendrá una vigencia de un año, contado desde la fecha de su expedición.",
+        "D": "El certificado de garantía podrá ser solicitado por el paciente antes del transcurso del tiempo máximo de respuesta."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-19",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 20,
+      "stem": "Según el artículo 13 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, de acuerdo con las Leyes procesales, en aquellos procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias, por razón de sexo:",
+      "options": {
+        "A": "Corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+        "B": "Quedará inmediatamente probada la discrimnación de las medidas adoptadas, sin que quepa prueba en contrario.",
+        "C": "Corresponderá a la persona demandante probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+        "D": "Se rechazará toda alegación fundamentada en actuaciones discriminatorias por razón de sexo."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-20",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 21,
+      "stem": "¿Cuál de los siguientes marcadores sirve para identificar células madre hematopoyéticas?",
+      "options": {
+        "A": "CD9",
+        "B": "CD27",
+        "C": "C-Kit/CD117",
+        "D": "CD68"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-21",
+      "topic": "Común"
+    },
+    {
+      "number": 22,
+      "stem": "¿Cuál de estas células NO es de origen hematopoyético (no deriva de la médula ósea)?",
+      "options": {
+        "A": "Mastocito",
+        "B": "Celular dendrítica folicular",
+        "C": "Célula dendrítica plasmacitoide",
+        "D": "Monocito"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-22",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué población de monocitos se encarga de supervisar las paredes de los vasos sanguíneos y reparar las lesiones del endotelio?:",
+      "options": {
+        "A": "Los monocitos clásicos (CD14++ CD16-)",
+        "B": "Los monocitos no-clásicos (CD14 low CD16++)",
+        "C": "La población de monocitos intermedios (CD14+ CD16+)",
+        "D": "Los monocitos CD14- CD16-"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-23",
+      "topic": "Común"
+    },
+    {
+      "number": 24,
+      "stem": "La proteína STING, que participa en la detección de DNA microbiano y la inducción de una respuesta de IFN de tipo I, se localiza en:",
+      "options": {
+        "A": "La membrana plasmática",
+        "B": "Libre en el citosol",
+        "C": "En la membrana del retículo endoplásmico",
+        "D": "En la membrana nuclear"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-24",
+      "topic": "Común"
+    },
+    {
+      "number": 25,
+      "stem": "¿Cuál de estos receptores sirve para detectar ácidos nucleicos de microorganismos en las células infectadas?",
+      "options": {
+        "A": "TLR3",
+        "B": "RIG-I",
+        "C": "MDA-5",
+        "D": "Todos los anteriores"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-25",
+      "topic": "Común"
+    },
+    {
+      "number": 26,
+      "stem": "¿Cuál de estos receptores se asocia con las caspasa -1 para activar la IL-1β e IL18?",
+      "options": {
+        "A": "TLR4",
+        "B": "RIG-1",
+        "C": "NLRP3",
+        "D": "MDA-5"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-26",
+      "topic": "Común"
+    },
+    {
+      "number": 27,
+      "stem": "¿Cuál de estos receptores NO sirve para detectar ácidos nucleicos?",
+      "options": {
+        "A": "TLR3",
+        "B": "TLR5",
+        "C": "TLR7",
+        "D": "TLR8"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-27",
+      "topic": "Común"
+    },
+    {
+      "number": 28,
+      "stem": "En la interacción de la microbiota comensal con el epitelio intestinal, en una situación de homeostasis, señale la acción INCORRECTA:",
+      "options": {
+        "A": "Se bloquea la producción de IL-17 e IL-22",
+        "B": "Se estimula la producción de defensinas y lectinas tipo C REGIII gamma",
+        "C": "Los péptidoglicanos bacterianos potencian la actividad microbicida de los neutrófilos",
+        "D": "Metabolitos de fermentación, como el ácido butírico, estimulan la expansión de las Treg (reguladoras)"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-28",
+      "topic": "Común"
+    },
+    {
+      "number": 29,
+      "stem": "¿Cuál de estas quimioquinas juega un papel importante en la migración de los neutrófilos a los tejidos infectados?",
+      "options": {
+        "A": "CCL4",
+        "B": "CXCL8",
+        "C": "CCL25",
+        "D": "CX3CL1"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-29",
+      "topic": "Común"
+    },
+    {
+      "number": 30,
+      "stem": "¿Cuál de las siguientes premisas/afirmaciones es FALSA respecto a los macrófagos tipo M1?:",
+      "options": {
+        "A": "Se inducen con IFN-gamma",
+        "B": "Produce citoquinas pro-inflamatorias como TNF-α, IL-12 o IL-23",
+        "C": "Producen moléculas microbicidas como ROS (intermediarios de oxígeno reactivo) o NO (óxido nítrico)",
+        "D": "Expresan niveles altos de arginasa/favorecen la síntesis de colágeno y el desarrollo de fibrosis"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-30",
+      "topic": "Común"
+    },
+    {
+      "number": 31,
+      "stem": "¿Cuál de las siguientes afirmaciones referidas a la IL-12 es FALSA?",
+      "options": {
+        "A": "Es producida por las células dendríticas y los macrófagos",
+        "B": "Es un heterodímero, compuesto por dos subunidades de 35KDa y 40 KDa",
+        "C": "Promueve la diferenciación de linfocitos CD4 a células Th17",
+        "D": "Estimula la producción de IFgamma por células NK y linfocitos T"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-31",
+      "topic": "Común"
+    },
+    {
+      "number": 32,
+      "stem": "¿Cuál de las siguientes citocinas considera prototipo de un macrófago tipo M2?",
+      "options": {
+        "A": "IL1",
+        "B": "IL12",
+        "C": "IL10",
+        "D": "IL23"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-32",
+      "topic": "Común"
+    },
+    {
+      "number": 33,
+      "stem": "¿Cuál de los siguientes factores de transcripción permite identificar el precursor de médula ósea común para los diferentes grupos/tipos de células linfoides innatas?",
+      "options": {
+        "A": "Id2",
+        "B": "T-bet",
+        "C": "Gata-3",
+        "D": "ROR-gamma-t"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-33",
+      "topic": "Común"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué citocinas favorecen la diferenciación de las células linfoides innatas (ILC) del grupo 3?",
+      "options": {
+        "A": "IL-1 e IL-23",
+        "B": "IL-10 y TGF-β",
+        "C": "IL-12 e INF-gamma",
+        "D": "IL-25 e IL-33"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-34",
+      "topic": "Común"
+    },
+    {
+      "number": 35,
+      "stem": "En un paciente con un cuadro de angioedema y con antecedentes familiares, qué determinaciones del sistema de complemento habría que realizar:",
+      "options": {
+        "A": "Niveles de C3b",
+        "B": "Niveles de C3a",
+        "C": "Niveles del inhibidor de C1-esterasa",
+        "D": "Niveles de C5a"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-35",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 36,
+      "stem": "¿Cuál de estos componentes del complemento se une a receptores específicos en mastocitos y basófilos induciendo su degranulación y la liberación de histamina?",
+      "options": {
+        "A": "C5a",
+        "B": "iC3b",
+        "C": "C4b",
+        "D": "C7"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-36",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 37,
+      "stem": "Sobre el mecanismo de acción del C1 inhibidor indica que es FALSO:",
+      "options": {
+        "A": "EL C1 inhibidor inhibe a C1r y C1s y la vía Clásica.",
+        "B": "El C1 inhibidor inhibe a MASP-2 y amortigua la via de las Lectinas",
+        "C": "C1 inhibidor impide la unión de C1q a la IgG",
+        "D": "En ausencia de C1 inhibidor aumenta la escisión de C4 y C2"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-37",
+      "topic": "Común"
+    },
+    {
+      "number": 38,
+      "stem": "Sobre el Sistema del Complemento indicar que es FALSO:",
+      "options": {
+        "A": "C3b tiene una función Opsonizante.",
+        "B": "C3a tiene una función Quimiotáctica.",
+        "C": "El Complemento se activa de modo espontaneo en la superficie microbiana y por lectinas ligadoras de manosa.",
+        "D": "De manera habitual proteinas reguladoras bacterianas inhiben el complemento."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-38",
+      "topic": "Común"
+    },
+    {
+      "number": 39,
+      "stem": "Indica cual de las siguientes células producen DEFENSINAS:",
+      "options": {
+        "A": "Linfocitos B",
+        "B": "Macrófagos",
+        "C": "Células de Paneth",
+        "D": "Célula M"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-39",
+      "topic": "Común"
+    },
+    {
+      "number": 40,
+      "stem": "Sobre el LEUCOTRIENO LTC4 indica qué es FALSO:",
+      "options": {
+        "A": "Producen Broncoconstricción prolongada, aumento de la Permeabilidad vascular y secreción de Moco.",
+        "B": "Se almacenan preformados en gránulos citoplasmáticos.",
+        "C": "Su síntesis está mediada por la Fosfolipasa A2.",
+        "D": "Derivan del Ácido Araquidónico"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-40",
+      "topic": "Común"
+    },
+    {
+      "number": 41,
+      "stem": "Sobre la Prostaglandina D2 indica lo FALSO:",
+      "options": {
+        "A": "Produce Vasodilatación.",
+        "B": "Produce Broncodilatación.",
+        "C": "Deriva del Acido Araquidónico.",
+        "D": "Su síntesis puede evitarse con inhibidores de la Ciclooxigenasa como el Ácido Acetilsalicílico."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-41",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 42,
+      "stem": "Indica cual de los siguientes receptores para la Fc de la IgG es INHIBIDOR:",
+      "options": {
+        "A": "Fc gamma RIIB",
+        "B": "Fc RN",
+        "C": "Fc gamma RI",
+        "D": "Fc gamma RIIIA"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-42",
+      "topic": "Común"
+    },
+    {
+      "number": 43,
+      "stem": "Sobre las Inmunoglobulinas Libres Circulantes en Sangre ¿Qué es CORRECTO?",
+      "options": {
+        "A": "La semivida de la IgM es de 4 semanas.",
+        "B": "La semivida de la IgA es de 3 semanas.",
+        "C": "La semivida de la IgE es de 2 dias.",
+        "D": "La semivida de la IgD es de pocos minutos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-43",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 44,
+      "stem": "¿Cual de los siguientes factores NO participa del proceso de Recombinación V(D)J?",
+      "options": {
+        "A": "RAG1",
+        "B": "ARTEMISA",
+        "C": "GATA3",
+        "D": "Ku70"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-44",
+      "topic": "Común"
+    },
+    {
+      "number": 45,
+      "stem": "La mayor diversidad en los receptores de los linfocitos T y B se genera en:",
+      "options": {
+        "A": "CDR1",
+        "B": "CDR2",
+        "C": "CDR3",
+        "D": "CDR4"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-45",
+      "topic": "Común"
+    },
+    {
+      "number": 46,
+      "stem": "En la transducción de señales del receptor de la célula T es CORRECTO:",
+      "options": {
+        "A": "Predominan las Serina Cinasas",
+        "B": "Las fosfatasas suelen tener una función activadora.",
+        "C": "Las tirosina cinasas del receptor se activan cuando el ligando del receptor se entrecruzan por ligandos extracelulares multivalentes.",
+        "D": "Las Cinasas eliminan grupos fosfato del receptor."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-46",
+      "topic": "Común"
+    },
+    {
+      "number": 47,
+      "stem": "Decir qué es FALSO en la activación de la célula T:",
+      "options": {
+        "A": "CD4 es un receptor coestimulador",
+        "B": "CTLA-4 es un receptor Inhibidor",
+        "C": "CD28 es un receptor coestimulador",
+        "D": "B7-1 es una molécula coestimuladora"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-47",
+      "topic": "Común"
+    },
+    {
+      "number": 48,
+      "stem": "La activación de la célula T implica varias vías de transducción. Indica de las siguientes qué molécula es una fosfatasa:",
+      "options": {
+        "A": "ZAP-70",
+        "B": "IP3",
+        "C": "ERK",
+        "D": "Calcineurina"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-48",
+      "topic": "Común"
+    },
+    {
+      "number": 49,
+      "stem": "El locus más polimórfico de las moleculas de HLA clase I es:",
+      "options": {
+        "A": "HLA A",
+        "B": "HLA B",
+        "C": "HLA C",
+        "D": "HLA E"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-49",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 50,
+      "stem": "Cuál de los siguientes componentes NO participa en la via de procesamiento antigénico de HLA clase I:",
+      "options": {
+        "A": "TAP",
+        "B": "Calreticulina",
+        "C": "ERAP",
+        "D": "CLIP"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-50",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 51,
+      "stem": "En la Presentación Antigénica indicar que es FALSO:",
+      "options": {
+        "A": "La presentación cruzada de Antígenos por la via citosólica de Clase I por parte de Células Dendríticas es un mecanismo importante de activación de Linfocitos CD8.",
+        "B": "Los linfocitos NKT reconocen lípidos y glucolípidos presentados por moleculas CD1.",
+        "C": "Los linfocitos T gamma-delta reconocen proteinas y lipidos de modo no restringido por el MHC.",
+        "D": "Péptidos grandes unidos a la molécula de HLA clase I son \"recortados\" por enzimas proteolíticas hasta el tamaño adecuado para que los reconoza el linfocito T."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-51",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 52,
+      "stem": "La activación de las células T depende de moléculas coestimuladoras. Decir qué es FALSO:",
+      "options": {
+        "A": "El receptor CD28 se une a B7 produciendo la activación de linfocitos T.",
+        "B": "B7 se une con más afinidad a CTLA4 que a CD28.",
+        "C": "La unión de B7 a CTLA4 activa la producción de Linfocitos T.",
+        "D": "La unión de PD1 a su ligando inhibe la respuesta T en tejidos periféricos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-52",
+      "topic": "Común"
+    },
+    {
+      "number": 53,
+      "stem": "¿Cual es el papel del CD40 ligando?",
+      "options": {
+        "A": "Activa los linfocitos T.",
+        "B": "Activa Células Dendríticas y hacen que aumente la expresión de B7.",
+        "C": "Su unión a ICOS permite la expansión de Linfocitos foliculares.",
+        "D": "El receptor CD40 en los linfocitos T activa la producción de Interleucina 2."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-53",
+      "topic": "Común"
+    },
+    {
+      "number": 54,
+      "stem": "En el proceso de circulación y maduración de las células B desde la médula ósea a los tejidos linfoides secundarios:",
+      "options": {
+        "A": "Las células B inmaduras son atraídas hacia las vénulas endoteliales altas por un gradiente de la quimiocina CXCL13",
+        "B": "La quimiocina CCL21 secretada por las células dendríticas foliculares atrae las células B hacia los folículos linfoides primarios",
+        "C": "La interacción entre BAFF producido por el estroma y su receptor en la célula B induce su supervivencia en el folículo primario",
+        "D": "Las células B anérgicas permanecen retenidas en el folículo linfoide primario"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-54",
+      "topic": "Común"
+    },
+    {
+      "number": 55,
+      "stem": "Señale la afirmación INCORRECTA respecto al proceso de edición del receptor en las células B inmaduras:",
+      "options": {
+        "A": "Tiene lugar en las células B autorreactivas contra antígenos multivalentes",
+        "B": "No requiere la expresión de proteínas RAG",
+        "C": "Está precedido por una disminución en los niveles de IgM de superficie",
+        "D": "Se reordenan los genes de las cadenas ligeras hasta producir una IgM de superficie no autorreactiva"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-55",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 56,
+      "stem": "Uno de los siguientes procesos NO tiene lugar en la señalización mediada por el co-receptor de la célula B:",
+      "options": {
+        "A": "Unión de CR1 a C3b en la superficie del patógeno",
+        "B": "Unión de CR2 a iC3b y C3d en la superficie del patógeno",
+        "C": "Señalización por CD19",
+        "D": "Interacción de CD81 con CD22"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-56",
+      "topic": "Común"
+    },
+    {
+      "number": 57,
+      "stem": "Respecto al transporte de la IgG a través del endotelio:",
+      "options": {
+        "A": "Está mediado por el poli-receptor Ig",
+        "B": "La IgG es captada por pinocitosis en la cara basal de la célula endotelial",
+        "C": "La IgG se une al FcRn en vesículas endocíticas de la célula endotelial",
+        "D": "Se libera el componente secretor"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-57",
+      "topic": "Común"
+    },
+    {
+      "number": 58,
+      "stem": "Señale la respuesta INCORRECTA respecto al proceso de selección positiva de las células T:",
+      "options": {
+        "A": "Tiene lugar en la médula del timo",
+        "B": "Está mediada por complejos péptidos-moléculas MHC propios",
+        "C": "Actúa sobre timocitos doble positivos",
+        "D": "Selecciona las células T que reconocen el MHC propio"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-58",
+      "topic": "Común"
+    },
+    {
+      "number": 59,
+      "stem": "Señale la afirmación INCORRECTA respecto al proceso de activación y proliferación de las células T:",
+      "options": {
+        "A": "Las células presentadoras de antígeno expresan constitutivamente B7",
+        "B": "CD4/CD8 activan con la quinasa Lck",
+        "C": "La quinasa ZAP-70 juega un papel esencial",
+        "D": "Se inhibe por la interacción CTLA-4 en la célula T/B7 en la célula presentadora de antígeno"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-59",
+      "topic": "Común"
+    },
+    {
+      "number": 60,
+      "stem": "Respecto a los diferentes tipos de células T CD4 efectoras:",
+      "options": {
+        "A": "Son líneas celulares distintas, estables y mutuamente excluyentes",
+        "B": "La diferenciación de las células TH1 depende del factor de transcripción GATA3",
+        "C": "La diferenciación de las células TH2 depende del factor de transcripción T-bet",
+        "D": "La IL-21 actúa de manera autocrina en la diferenciación de las células TH17"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-60",
+      "topic": "Común"
+    },
+    {
+      "number": 61,
+      "stem": "Las células TH17 intervienen fundamentalmente en la eliminación de:",
+      "options": {
+        "A": "Infecciones intracelulares",
+        "B": "Infecciones parasitarias",
+        "C": "Infecciones extracelulares y fúngicas",
+        "D": "Infecciones virales"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-61",
+      "topic": "Común"
+    },
+    {
+      "number": 62,
+      "stem": "Señale la afirmación CORRECTA respecto a la activación de células T CD8 “naive”:",
+      "options": {
+        "A": "Requiere una menor co-estimulación que la de las células T CD4",
+        "B": "Puede requerir la cooperación de células T CD4",
+        "C": "La IL-2 no induce la activación de manera autocrina",
+        "D": "Las células dendríticas no las activan directamente"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-62",
+      "topic": "Común"
+    },
+    {
+      "number": 63,
+      "stem": "Uno de los siguientes mecanismos NO interviene en la tolerancia periférica:",
+      "options": {
+        "A": "Transcripción de genes periféricos por el factor de transcripción AIRE (autoinmune regulator)",
+        "B": "Liberación de señales que generalmente promueven una respuesta anti-inflamatoria tras muerte de células senescentes por apoptosis",
+        "C": "Eliminación de células apoptóticas por fagocitos",
+        "D": "Generación de linfocitos reguladores debida al reconocimiento de un autoantígeno por linfocitos vírgenes"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-63",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 64,
+      "stem": "Señale la afirmación FALSA respecto a las células T reguladoras CD4+:",
+      "options": {
+        "A": "Expresan niveles elevados de CD25",
+        "B": "Expresan CD127",
+        "C": "Expresan el factor de transcripción Foxp3",
+        "D": "Producen IL-10, TGFβ e IL-35"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-64",
+      "topic": "Común"
+    },
+    {
+      "number": 65,
+      "stem": "Señale la respuesta INCORRECTA respecto a las vacunas virales atenuadas:",
+      "options": {
+        "A": "La vacuna de la gripe pertenece a este tipo de vacunas",
+        "B": "Se obtienen por crecimiento del virus en otras especies seleccionando variantes que crecen mal en humanos",
+        "C": "Se pueden generar variantes virales atenuadas de manera natural en humanos y ser candidatos potenciales a vacunas",
+        "D": "Son más efectivas que las vacunas virales inactivadas"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-65",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 66,
+      "stem": "Respecto a las moléculas de adhesión que intervienen en el reclutamiento de neutrófilos al sitio de infección:",
+      "options": {
+        "A": "La L-selectina se expresa constitutivamente en el endotelio",
+        "B": "ICAM-1 e ICAM-2 se expresan en la superficie de los neutrófilos",
+        "C": "Las integrinas CR3 y LFA-1 se expresan en el endotelio",
+        "D": "Los grupos carbohidrato sialil-LewisX de glicoproteínas del neutrófilo se unen a la L-selectina de las células endoteliales"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-66",
+      "topic": "Común"
+    },
+    {
+      "number": 67,
+      "stem": "Una de las siguientes afirmaciones es FALSA respecto al proceso de reclutamiento de neutrófilos:",
+      "options": {
+        "A": "Existe un gradiente de CXCL8 sintetizado por macrófagos en el sitio de infección",
+        "B": "La unión de CXCL8 a sus receptores en la superficie del endotelio incrementa la unión de ICAM-1 e ICAM-2 con CR3 y LFA-1",
+        "C": "La extravasación de neutrófilos implica a CD31 en el endotelio",
+        "D": "Los neutrófilos reclutados en el sitio de infección también secretan CXCL8"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-67",
+      "topic": "Común"
+    },
+    {
+      "number": 68,
+      "stem": "¿Cuál de las siguientes asociaciones, respecto a las citocinas, es CORRECTA?",
+      "options": {
+        "A": "IL-1 / aumento de ICAM-1 y VCAM-1 en la célula endotelial.",
+        "B": "IL-3 / específica de diferenciación a linfocitos T o B.",
+        "C": "TGF-beta / inhibición de linfocitos T-CD4+ TH1 y estímulo de linfocitos T-CD4+ TH2.",
+        "D": "IFN-gamma / inhibición de monocitos y macrófagos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-68",
+      "topic": "Común"
+    },
+    {
+      "number": 69,
+      "stem": "La inducción de diferenciación a los distintos subtipos funcionales de linfocitos CD4+ está condicionada a la presencia en el medio de determinadas citocinas. Señalar la asociación CORRECTA:",
+      "options": {
+        "A": "IL-12 e IFN-gamma inducen diferenciación a TH1.",
+        "B": "IL-5 e IFN-alfa ó -beta inducen diferenciación a TH2.",
+        "C": "IL-6 e IL-17 inducen diferenciación a TH17.",
+        "D": "TGF-beta e IL-6 inducen diferenciación a T-reguladoras."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-69",
+      "topic": "Común"
+    },
+    {
+      "number": 70,
+      "stem": "¿Cuál de los siguientes es FALSA respecto a las citocinas en la respuesta TH17?",
+      "options": {
+        "A": "CXCL8 es secretada por las células TH17 para reclutar neutrófilos al sitio de infección.",
+        "B": "IL-6 e IL-21 inducen la diferenciación a TH17.",
+        "C": "IL-18 es una citocina diferenciadora hacia TH17.",
+        "D": "IL-21 es una citocina de la familia de IL-17."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-70",
+      "topic": "Común"
+    },
+    {
+      "number": 71,
+      "stem": "¿Cuál de los siguientes interacciones es CIERTA?",
+      "options": {
+        "A": "CXCL8 en endotelio-CXCR3 en neutrófilos.",
+        "B": "CXCL8-ICAM-1 en endotelio.",
+        "C": "CR3 en neutrófilos-ICAM-1 en endotelio.",
+        "D": "CD31 en endotelio-LFA-1 en neutrófilos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-71",
+      "topic": "Común"
+    },
+    {
+      "number": 72,
+      "stem": "Señalar la afirmación FALSA sobre la molécula de adhesión LFA-1:",
+      "options": {
+        "A": "Se expresa en todos los leucocitos.",
+        "B": "Contribuye a estabilizar la sinapsis inmunológica durante varios días.",
+        "C": "Se adhiere a proteínas de la matriz extracelular facilitando la migración de los linfocitos a través del tejido intersticial.",
+        "D": "Aumenta la afinidad por sus ligandos por efecto de las tetraspaninas, tras la unión del TCR al complejo antígeno-molécula MHC."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-72",
+      "topic": "Común"
+    },
+    {
+      "number": 73,
+      "stem": "Indique cuál de las siguientes acerca de moléculas de adhesión es CORRECTA:",
+      "options": {
+        "A": "La expresión de LFA-1 y VLA-4 en células T naive es fundamental para su migración a sitios de inflamación.",
+        "B": "La interacción VCAM-1 linfocitaria con la de LFA-1 en neutrófilos es necesaria para la extravasación linfocitaria.",
+        "C": "CD2 y CD44 son moléculas de adhesión expresadas especialmente en células T naive.",
+        "D": "La interacción entre VLA-4 en las células pro-B y VCAM-1 en las células estromales es fundamental en la diferenciación de células B en médula ósea."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-73",
+      "topic": "Común"
+    },
+    {
+      "number": 74,
+      "stem": "¿Cuál de las siguientes afirmaciones sobre la respuesta inmune en el GALT (tejido linfoide del intestino) es FALSA?:",
+      "options": {
+        "A": "Las células dendríticas de la lámina propia emiten prolongaciones que atraviesan el epitelio y captan antígenos directamente del lumen.",
+        "B": "La producción de moléculas con actividad antimicrobiana por las células del epitelio intestinal está regulada por citocinas proinflamatorias y por la señalización a través de receptores para patrones moleculares de patógenos (PRRs).",
+        "C": "Las células M (microfold) del epitelio que recubre las placas de Peyer son especialmente activas en la presentación de antígenos a los linfocitos T-CD4+ subyacentes.",
+        "D": "Las integrinas de la familia alfa 4 guían a los linfocitos T activados en las placas de Peyer hacia la lámina propia y el epitelio de la mucosa intestinal."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-74",
+      "topic": "Común"
+    },
+    {
+      "number": 75,
+      "stem": "La función de las células NK uterinas es:",
+      "options": {
+        "A": "Defender al feto frente a infecciones durante el embarazo e inducir respuestas inflamatorias.",
+        "B": "Colaborar con las células fetales trofoblásticas para defender de infecciones al feto.",
+        "C": "Controlar la invasión de las arterias espirales por las células trofoblásticas extravillosas.",
+        "D": "Expresar HLA de clase I para interaccionar con las células trofoblásticas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-75",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 76,
+      "stem": "¿Cuál de las siguientes interacciones entre células del trofoblasto y células NK uterinas es CORRECTA?:",
+      "options": {
+        "A": "KIR2D2/3 con HLA-C2.",
+        "B": "KIR2DL1 con HLA-C1.",
+        "C": "CD94:NKG2A con HLA-G.",
+        "D": "LILRB1 con HLA-G."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-76",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 77,
+      "stem": "Todos los siguientes elementos forman parte de las barreras frente a los microorganismos de los epitelios y mucosas, excepto uno:",
+      "options": {
+        "A": "El sebo de las glándulas sebáceas.",
+        "B": "La lisozima de las lágrimas y la saliva.",
+        "C": "El pH básico de la piel.",
+        "D": "Los péptidos antimicrobianos secretados por las células epiteliales."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-77",
+      "topic": "Común"
+    },
+    {
+      "number": 78,
+      "stem": "¿Cuál es el conjunto de células y moléculas que mejor se adapta al patrón de respuesta inmune frente a virus?",
+      "options": {
+        "A": "Interferón gamma, PMN neutrófilos, linfocitos TH1 y células linfoides innatas de tipo 2 (ILC-2).",
+        "B": "Interferones alfa y beta, PMN neutrófilos, linfocitos TH1 y células linfoides innatas de tipo 3 (ILC-3).",
+        "C": "Interferones alfa y beta, PMN eosinófilos, linfocitos T-CD8+ y células linfoides innatas de tipo 3 (ILC-3).",
+        "D": "Interferones alfa y beta, células NK, linfocitos T-CD8+, linfocitos TH1 y células linfoides innatas de tipo 1 (ILC-1)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-78",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 79,
+      "stem": "¿Cuál de las siguientes afirmaciones de la respuesta inmunitaria frente a helmintos es CORRECTA?:",
+      "options": {
+        "A": "La respuesta inmunitaria Th2, mediada por las citocinas IL-4, IL-9, IL-15, IL-25 e IL-33, es esencial.",
+        "B": "La disminución de las células globet en el epitelio intestinal es característica para defender frente a la infección por helmintos.",
+        "C": "Una respuesta Th1 exacerbada con producción elevada de IFN-gamma es perjudicial puesto que disminuye la renovación del epitelio intestinal.",
+        "D": "Los anticuerpos de clase IgG son efectivos en la defensa frente a helmintos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-79",
+      "topic": "Común"
+    },
+    {
+      "number": 80,
+      "stem": "Todas EXCEPTO una de las siguientes características de los alergenos inhalados promueve una respuesta Th2:",
+      "options": {
+        "A": "La baja dosis de alergeno capaz de inducir la producción de IL-4.",
+        "B": "La baja estabilidad del alergeno en partículas disecadas.",
+        "C": "El bajo peso molecular del alergeno.",
+        "D": "La mayoría de alergenos son proteasas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-80",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 81,
+      "stem": "¿Cuál de las siguientes afirmaciones es FALSA respecto a la IgE?:",
+      "options": {
+        "A": "Los receptores Fc epsilon RI de los mastocitos unen una variedad de IgE con distintas especificidades de alergeno tras la respuesta primaria.",
+        "B": "Los receptores Fc epsilon RI y Fc epsilon RII se unen a distintas partes de la Fc de la IgG pero no pueden unirse al mismo tiempo a la misma IgE.",
+        "C": "La región variable de la cadena pesada de la IgE tiene mayor número de hipermutaciones somáticas que la de la IgG.",
+        "D": "CD23 o Fc epsilon RII es un homotrímero de un polipéptido con un dominio tipo lectina C."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-81",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 82,
+      "stem": "Respecto al rechazo de un órgano sólido trasplantado, es CORRECTO:",
+      "options": {
+        "A": "En el rechazo crónico el reconocimiento de aloantígeno es mediado por la vía indirecta de material celular procesado por las células presentadoras de antígeno del receptor.",
+        "B": "El rechazo agudo se considera una reacción de hipersensibilidad tipo III y el rechazo crónico de tipo IV.",
+        "C": "Las células T CD8+ efectoras pero no las TH1 participan en el rechazo agudo mediante el reconocimiento directo de las moléculas HLA del donante.",
+        "D": "El hígado es especialmente sensible al rechazo agudo respecto al riñón."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-82",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 83,
+      "stem": "¿Cuál de las siguientes asociaciones fármaco inmunosupresor-ruta/señal inmunológica inhibida es FALSA?",
+      "options": {
+        "A": "Ácido micofenólico-deshidrogenasa del monofosfato de inosina.",
+        "B": "Ciclosporina-NFAT.",
+        "C": "Belatacept-CD40L.",
+        "D": "Alemtezumab-CD52."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-83",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 84,
+      "stem": "En el trasplante hematopoyético es CORRECTO:",
+      "options": {
+        "A": "Los antígenos menores de histocompatibilidad se presentan mayoritariamente por moléculas HLA de clase II.",
+        "B": "La reacción de injerto frente a hospedador se divide en cuatro grados clínicos según la afectación cutánea, hepáticas y gastrointestinal.",
+        "C": "El grado de compatibilidad HLA que se busca es mayor que en trasplante de órgano sólido para evitar especialmente el riesgo de rechazo del injerto.",
+        "D": "El prendimiento del injerto es más rápido con cordón umbilical que con médula ósea."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-84",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 85,
+      "stem": "¿En cuál de las siguientes situaciones se puede indicar trasplante hematopoyético autólogo pero no alogénico:",
+      "options": {
+        "A": "Neuroblastoma.",
+        "B": "Leucemia mieloide aguda.",
+        "C": "Linfoma no Hodgkin.",
+        "D": "Mieloma múltiple."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-85",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 86,
+      "stem": "¿Cuál de las siguientes NO es función de las células cebadas?",
+      "options": {
+        "A": "Mantener la integridad del tejido donde residen.",
+        "B": "Facilitar la reparación del tejido tras un traumatismo.",
+        "C": "Liberación de eicosanoides en la retina.",
+        "D": "Unir IgA e IgG a través de receptores Fc."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-86",
+      "topic": "Común"
+    },
+    {
+      "number": 87,
+      "stem": "¿Cuál de los siguientes NO es un mecanismo de daño tisular asociado a los eosinófilos?",
+      "options": {
+        "A": "Producción de la proteína catiónica de los eosinófilos.",
+        "B": "Liberación de CXCL8.",
+        "C": "Producción de colagenasa.",
+        "D": "Producción de eotaxina o CCL11."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-87",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 88,
+      "stem": "Indique la afirmación CORRECTA:",
+      "options": {
+        "A": "Las células T gamma-delta promueven la reparación del tejido dañado puesto que distinguen entre células dañadas y células sanas.",
+        "B": "Las células T gamma-delta y las alfa-beta reconocen péptidos antigénicos.",
+        "C": "Los receptores de las células NKT reconocen pequeñas moléculas orgánicas presentadas por la molécula MR1.",
+        "D": "Los receptores de las células MAIT (Mucosa-associated invariant T cells) reconocen antígenos lipídicos presentados por CD1d."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-88",
+      "topic": "Común"
+    },
+    {
+      "number": 89,
+      "stem": "La función principal de las células de Paneth del epitelio intestinal en la respuesta inmune de mucosas es:",
+      "options": {
+        "A": "El transporte de la IgA dimérica desde la lámina propia a la luz intestinal.",
+        "B": "La secreción de defensinas al ser activadas a través de sus receptores Toll-like.",
+        "C": "La secreción de mucinas.",
+        "D": "El transporte de antígenos de la luz intestinal a las células presentadoras de antígeno de la lámina propia."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-89",
+      "topic": "Común"
+    },
+    {
+      "number": 90,
+      "stem": "¿Cuál de los siguientes componentes NO contribuye al microambiente supresor en el tejido tumoral?",
+      "options": {
+        "A": "Células tumorales.",
+        "B": "IL-10.",
+        "C": "TFG-beta.",
+        "D": "MIC-A."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-90",
+      "topic": "Común"
+    },
+    {
+      "number": 91,
+      "stem": "En el Diagnóstico diferencial entre Inmunodeficiencia Variable Común y una Hipogammaglobulinemia Secundaria. ¿Cual de los siguientes criterios es indicativo de que la Hipogammaglobulinemia es Secundaria?",
+      "options": {
+        "A": "IgG mayor de 300 mg/dL.",
+        "B": "IgG e IgA bajas pero IgM normal.",
+        "C": "Dos isotipos cualesquiera bajos pero un tercero normal.",
+        "D": "Un solo Isotipo cualquiera está bajo."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-91",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 92,
+      "stem": "Cual de las siguentes NO es causa de Hipogammaglobulinemia.",
+      "options": {
+        "A": "Insuficiencia Renal Crónica",
+        "B": "Diarrea Crónica",
+        "C": "Tratamiento con Fenitoina",
+        "D": "Infección por VIH"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-92",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 93,
+      "stem": "Cual de las siguientes Inmunodeficiencias NO está ligada al Sexo (asociada al X):",
+      "options": {
+        "A": "Síndrome Hiper IgM por mutaciones en CD40 ligando.",
+        "B": "Déficit de Properdina.",
+        "C": "Déficit de Perforina.",
+        "D": "Síndrome de Wiskott-Aldrich."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-93",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 94,
+      "stem": "Ante una Inmunodeficiencia Combinada Grave con fenotipo de las poblaciones linfocitarias SCID T- B- NK + y dismorfismo facial, probablemente se trate de un defecto en:",
+      "options": {
+        "A": "IL7R",
+        "B": "FOXN1",
+        "C": "RAG1",
+        "D": "DNA ligasa IV"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-94",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 95,
+      "stem": "En cuál de las siguientes Inmunodeficiencias predominantemente de Anticuerpos hay ausencia de linfocitos B (<1% de CD19 positivos):",
+      "options": {
+        "A": "Déficit de Ig_Alfa por mutaciones en CD79A",
+        "B": "Deficiencia de PTEN",
+        "C": "Deficiencia de IKAROS",
+        "D": "Deficiencia de NFKB1"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-95",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 96,
+      "stem": "La clasificación de la Inmunodeficiencia Variable Común en función del inmunofenotipado de las poblaciones B pueden ayudar a identificar las complicaciones más habituales de cada subtipo. Indicar qué es VERDADERO:",
+      "options": {
+        "A": "La expansión de Linfocitos B CD21 low se asocia a esplenomegalia.",
+        "B": "La expansión de Linfocitos B Transacionales CD38 hi IgM hi se asocia a linfadenopatia.",
+        "C": "Disminución de Linfocitos B memoria CD27+ IgM- IgD- se asocia a esplenomegalia y enfermedad granulomatosa.",
+        "D": "Expansión de Linfocitos B memoria CD27+ IgM- IgD- se asocia a fenómenos Autoinmunes."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-96",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 97,
+      "stem": "Ante un niño con niveles permanente bajos de C3 (por debajo de 30 mg/dL) pero detectables y antecedentes de una meningitis, de las siguientes posibilidades cual es más probable:",
+      "options": {
+        "A": "Déficit Homocigoto de C3.",
+        "B": "Déficit Homocigoto de Factor I.",
+        "C": "Déficit Heterocigoto de Factor H.",
+        "D": "Déficit Homocigoto de C5."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-97",
+      "topic": "Común"
+    },
+    {
+      "number": 98,
+      "stem": "El Anticuerpo Monoclonal anti-C5 Eculizumab, NO está indicado en:",
+      "options": {
+        "A": "Síndrome Hemolítico Uremico atípico.",
+        "B": "Miastenia Gravis refractaria.",
+        "C": "Hemoglobinuria Paroxística Nocturna.",
+        "D": "Glomerulopatía C3."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-98",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 99,
+      "stem": "Un método rápido y sencillo para valorar defectos en la señalización de Receptores Toll-like es la expresión en granulocitos por Citometría de Flujo, tras la estimulación con LPS, de:",
+      "options": {
+        "A": "IFN gamma",
+        "B": "CD62L",
+        "C": "Receptor de C3b",
+        "D": "TNF alfa"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-99",
+      "topic": "Común"
+    },
+    {
+      "number": 100,
+      "stem": "Qué mutación buscarías ante un adulto con antecedentes de infección por Micobacterium avium e importante disminución en sangre periférica de Monocitos, linfocitos B y NK:",
+      "options": {
+        "A": "CSF2RB",
+        "B": "LAD II",
+        "C": "GATA2",
+        "D": "Beta Actina (ACTB)"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-100",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 101,
+      "stem": "Ante un paciente con eczema y abcesos cutaneos profundos, Abcesos pulmonares por S. Aureus, fracturas óseas, hiperestensibilidad ligamentosa, Escoliosis y retención de los dientes de leche, Infecciones por Aspergilus, Pneumocistis Jirovecii y Candidiasis, probablemente se trate de:",
+      "options": {
+        "A": "Deficiencia de NEMO.",
+        "B": "Síndrome Hiper IgE.",
+        "C": "Síndrome de Wiskott Aldrich.",
+        "D": "Síndrome de Bloom."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-101",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 102,
+      "stem": "En algunas Inmunodeficiencias son muy características las anomalías en el tallo del Pelo o incluso un albinismo parcial. Cuál de los siguientes Síndromes NO lo presenta:",
+      "options": {
+        "A": "Sd de Chediak Higashi",
+        "B": "Sd de Griscelli",
+        "C": "Sd de Hermansky Pudlak",
+        "D": "Sd de Nijmegen"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-102",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 103,
+      "stem": "En el tratamiento actual de la Fiebre Mediterránea Familiar es FALSO que:",
+      "options": {
+        "A": "Precisa Colchicina oral, diaria y de por vida.",
+        "B": "Pueden ser útiles en segunda línea los Inhibidores del receptor de la Interleucina -1 como Anakinra.",
+        "C": "El objetivo principal del tratamiento es evitar la amiloidosis secundaria.",
+        "D": "En la actualidad el tratamiento de elección es Colchicina asociado a Canakinumab (Anticuerpo Monoclonal frente IL-1 Beta)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-103",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 104,
+      "stem": "La Haploinsuficiencia de TNF Alfa Induced Protein 3 (A20) es la causa de:",
+      "options": {
+        "A": "Síndrome de Candle.",
+        "B": "Síndrome de Muckle Wells (CAPS).",
+        "C": "Síndrome de Blau.",
+        "D": "Síndrome familiar Behcet like."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-104",
+      "topic": "Común"
+    },
+    {
+      "number": 105,
+      "stem": "¿Cuando está indicado según la Agencia Europea del Medicamento (EMA) tratar a una Leucemia Linfocítica Crónica con Inmunoglobulinas intravenosas o subcutáneas?",
+      "options": {
+        "A": "Cuando los niveles de IgG sérica son inferiores a 600 mg/dL",
+        "B": "En caso de infecciones graves que no responden al tratamiento antimicrobiano y tienen una deficiencia de producción de Anticuerpos Específicos en respuesta a vacunas.",
+        "C": "Cuando los niveles de Linfocitos en sangre Periférica superan los 50.000 por mm3.",
+        "D": "Cuando presenta más de 2 neumonías a pesar de tratamiento con antibióticos profilácticos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-105",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 106,
+      "stem": "El tratamiento con Inmunoglobulinas en pacientes con Inmunodeficiencias secundarias a malignidad hematológica:",
+      "options": {
+        "A": "Se pauta hasta que haya remisión clínica de la enfermedad de base.",
+        "B": "Se debe reevaluar al año de instaurarse si hay estabilidad clínica y ausencia de infecciones.",
+        "C": "Se mantiene de por vida ante el riesgo elevado de morbi-mortalidad infecciosa.",
+        "D": "Se suspenden durante los meses de verano cuando el riesgo de infecciones es menor."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-106",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 107,
+      "stem": "Uno de los siguientes autoanticuerpos NO transfiere al feto la enfermedad asociada tras su paso por la placenta:",
+      "options": {
+        "A": "anti-DNA nativo/lupus neonatal",
+        "B": "anti-receptor de acetil colina/miastenia gravis",
+        "C": "anti-receptor de la TSH/hipertiroidismo",
+        "D": "anti-desmogleína 3/enfermedad ampollosa"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-107",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 108,
+      "stem": "En algunas enfermedades autoinmunes se han descrito asociaciones genéticas con componentes del sistema inmune. Seleccione la respuesta FALSA:",
+      "options": {
+        "A": "Enfermedad inflamatoria intestinal e IL-23R",
+        "B": "Lupus eritematoso sistémico e IFN tipo I",
+        "C": "IPEX (síndrome de inmunodeficiencia, poliendocrinopatía, enteropatía, ligado al X) y FoxP3",
+        "D": "Síndrome autoinmune linfoproliferativo y Bcl2"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-108",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 109,
+      "stem": "Una de las siguientes enfermedades autoinmunes NO se asocia con autoanticuerpos patogénicos frente a proteínas/receptores de superficie:",
+      "options": {
+        "A": "Anemia hemolítica autoinmune",
+        "B": "Esclerosis múltiple",
+        "C": "Púpura trombocitopénica idiopática",
+        "D": "Fiebre reumática aguda"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-109",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 110,
+      "stem": "¿Cuál de los siguientes autoAc está asociado a nefritis lúpica?",
+      "options": {
+        "A": "anti-RNP",
+        "B": "anti-SSA/Ro60",
+        "C": "anti-histonas",
+        "D": "anti-C1q"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-110",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 111,
+      "stem": "¿Cuál de las siguientes afirmaciones respecto al Belimumab es FALSA?:",
+      "options": {
+        "A": "Es el primer biológico aprobado específicamente para el tratamiento del lupus eritematoso sistémico",
+        "B": "Su diana antigénica es el Blys/BAFF",
+        "C": "Su uso está indicado en pacientes con nefritis lúpica activa grave",
+        "D": "Presenta una moderada eficacia en pacientes con LES activo e implicación cutánea y articular"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-111",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 112,
+      "stem": "¿Cuál de las siguientes afirmaciones respecto a los criterios de clasificación del síndrome de Sjögren publicados en 2017 es CORRECTA?:",
+      "options": {
+        "A": "Se requiere la presencia simultánea de xerostomía y xeroftalmia",
+        "B": "No se considera como criterio de exclusión la existencia de enfermedad relacionada con IgG4",
+        "C": "Se considera como ítem la presencia simultánea de Ac anti-SSA/Ro y SSB/La",
+        "D": "Se considera como ítem unTest de Schirmer ≤5 mm/5 minutos en, al menos, 1 ojo"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-112",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 113,
+      "stem": "Entre los distintos fármacos biológicos aprobados actualmente para el tratamiento de la artritis reumatoide, NO se incluye:",
+      "options": {
+        "A": "Sifalimumab",
+        "B": "Tocilizumab",
+        "C": "Adalimumab",
+        "D": "Rituximab"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-113",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 114,
+      "stem": "Señale afirmación FALSA respecto a las vasculitis asociadas a ANCA:",
+      "options": {
+        "A": "El tratamiento biológico de elección es Rituximab",
+        "B": "La biopsia renal presenta depósitos de C3 e IgG",
+        "C": "La presentación clínica se produce generalmente a partir de la quinta década de la vida",
+        "D": "La poliangeítis granulomatosa se asocia con déficit de α1-antitripsina"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-114",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 115,
+      "stem": "En el síndrome de Goodpasture es CIERTO que:",
+      "options": {
+        "A": "La biopsia renal es pauciinmune",
+        "B": "El mecanismo patogénico es una reacción de hipersensibilidad de tipo III",
+        "C": "Los Ac patogénicos se dirigen contra el colágeno tipo VII",
+        "D": "El 30% de los pacientes presentan Ac anti-mieloperoxidasa (MPO)"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-115",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 116,
+      "stem": "Respecto a la Colangitis Biliar Primaria CBP, qué premisa considera INCORRECTA:",
+      "options": {
+        "A": "La presencia de los ac. anti-mitocondriales (AMA) son criterio diagnóstico",
+        "B": "El método de rutina para su detección es la IFI sobre triple tejido (estómago, hígado y riñón) de rata",
+        "C": "No son patogénicos",
+        "D": "El título de AMA es un indicador de actividad clínica y/o seguimiento en respuesta al tratamiento"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-116",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 117,
+      "stem": "El principal mecanismo inmunológico efector responsable de la destrucción del enterocito en la “atrofia vellositaria” que caracteriza a la Enfermedad Celiaca se postula mediado por:",
+      "options": {
+        "A": "Inflamación por depósito de Ac. anti-transglutaminasa y fijación del complemento",
+        "B": "Activación de receptores de tipo TLR en los enterocitos por acción directa del gluten deamidado e inducción de caspasas (apoptosis)",
+        "C": "Linfocitos T intra-epiteliales citotóxicos",
+        "D": "Linfocitos T CD4 específicos de gluten"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-117",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 118,
+      "stem": "Respecto a los anticuerpos característicos de Diabetes Mellitus tipo I (DMT1) (anti-GAD65, antiIA2, anti- Insulina y anti-ZnT8) señale la respuesta CORRECTA:",
+      "options": {
+        "A": "Los anticuerpos se utilizan el seguimiento clínico y monitorización terapéutica una vez diagnosticada la enfermedad",
+        "B": "La presencia de 2 ó más anticuerpos tiene un alto valor predictivo de desarrollar DMT1",
+        "C": "Los Ac anti-ZnT8 (transportador de cationes) aparecen siempre asociados a los Ac anti-GAD o anti- IA2 y son marcador de resistencia a la insulina",
+        "D": "Anti-GAD65 y anti-IA2 son excluyentes entre sí"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-118",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 119,
+      "stem": "Respecto al Pénfigo Clásico, señale la INCORRECTA :",
+      "options": {
+        "A": "Puede ir mediado por anticuerpos de isotipo IgG, IgA e IgE",
+        "B": "Dsg1-4 (desmogleinas/cadherinas) son dianas frecuentes",
+        "C": "En los pacientes con pénfigo clásico es frecuente la presencia de Ac. anti-colinérgicos que interfieren en las interacciones entre los queratinocitos",
+        "D": "Colageno VII es diana en las formas suprabasales"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-119",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 120,
+      "stem": "Respecto a los Ac anti-hematies en las Anemias Hemolíticas Autoinmunes (AIHA) señale la opción CORRECTA:",
+      "options": {
+        "A": "Los de isotipo IgM van dirigidos preferentemente frente a epítopos peptídicos de grupos sanguíneos, ej.: sistema Rh",
+        "B": "Los de isotipo IgG van dirigidos preferentemente frente a epítopos carbohidratados, por ej.: sistema Ii",
+        "C": "Los de isotipo IgM, fijadores de complemento son los principales implicados en las hemólisis intravasculares",
+        "D": "Los de isotipo IgG predominan en las “formas frías” de las AIHA"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-120",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 121,
+      "stem": "En un paciente con síndrome de persona rígida (de stiff man) y carcinoma de mama, cuál de los siguientes anticuerpos onconeuronales esperaría encontrar:",
+      "options": {
+        "A": "anti-CV2",
+        "B": "anti-Hu",
+        "C": "anti-Anfifisina",
+        "D": "anti-YO"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-121",
+      "topic": "Común"
+    },
+    {
+      "number": 122,
+      "stem": "Con respecto a los Ac. anti-receptor N-metil-D aspartato (NMDAR), señale la INCORRECTA:",
+      "options": {
+        "A": "Se asocian a encefalitis límbica, síntomas psiquiátricos, trastornos del habla y nivel de consciencia",
+        "B": "Sus títulos correlacionan con la evolución neurológica y con la respuesta a la terapia",
+        "C": "Van dirigidos frente al núcleo de las células del Gyrus Dentatus en el hipocampo",
+        "D": "Pueden asociarse a encefalitis postherpes simple"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-122",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 123,
+      "stem": "En un paciente con neuropatía desmielinizante sensitiva y/o motora (S Guillén Barre) qué anticuerpos esperaría encontrar:",
+      "options": {
+        "A": "anti-gangliósidos",
+        "B": "anti-Yo",
+        "C": "anti-acuoporina (AQP4)",
+        "D": "anti-MOG (glicoproteína de la mielina de los oligodendrocitos)"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-123",
+      "topic": "Común"
+    },
+    {
+      "number": 124,
+      "stem": "La expresión del antígeno tumoral HER2/neu en carcinomas de mama es consecuencia de:",
+      "options": {
+        "A": "La sobreexpresión de una proteína oncogénica debido a amplificación genética",
+        "B": "La desregulación de genes silenciados por mecanismos epigenéticos",
+        "C": "Es un antígeno onco-fetal",
+        "D": "Esta relacionado con un virus oncogénico"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-124",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 125,
+      "stem": "Respecto a los mecanismos empleados por los tumores para evadir el sistema inmune, señale el INCORRECTO:",
+      "options": {
+        "A": "Aumento de la expresión de PD-1L en la superficie tumoral por amplificación génica",
+        "B": "Pérdida de expresión de antígenos tumorales por el tumor",
+        "C": "Aumento de la expresión del receptor check-point CTLA4 en la superficie tumoral",
+        "D": "Disminución de la expresión de MHC clase I por el tumor"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-125",
+      "topic": "Común"
+    },
+    {
+      "number": 126,
+      "stem": "Respecto al bloqueo de los check-points (vías inhibidoras T) señale la INCORRECTA:",
+      "options": {
+        "A": "El bloqueo con anti-CTLA4 es eficaz en la inducción de la respuesta inmune anti-tumor a nivel de ganglio linfático",
+        "B": "El bloqueo con anti-PD1 es eficaz en la respuesta CTL efectora en tejido periférico",
+        "C": "El bloqueo con anti-CTLA4 es efectivo a nivel de los linfocitos Treg (reguladores)",
+        "D": "La terapia combinada con anti-CTLA4 y anti-PD1 disminuye su eficacia terapéutica anti-tumoral por impedimento estérico"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-126",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 127,
+      "stem": "Uno de los siguientes conceptos NO está relacionado con el diseño molecular de la terapia adoptiva con células CAR-T (chimeric antigen receptor T cells) en uso actualmente:",
+      "options": {
+        "A": "Segmentos variables de Ig (inmunoglobulina) recombinante antígeno específica",
+        "B": "Motivos de señalización ITAM intracitoplasmáticos",
+        "C": "Segmentos variables de la cadena α del TCR péptido específico",
+        "D": "Transfección con vectores retrovirales o lentivirus"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-127",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 128,
+      "stem": "En un paciente con “Síndrome de liberación de citocinas” tras una terapia con células CAR-T, que terapia inmunomoduladora elegiría?",
+      "options": {
+        "A": "anti-IL2",
+        "B": "anti-IL6",
+        "C": "anti-IL12",
+        "D": "anti-IL17"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-128",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 129,
+      "stem": "El sufijo “-zumab” en el anticuerpo (Ac) monoclonal Omalizumab indica que:",
+      "options": {
+        "A": "es un Ac de origen humano y no contiene residuos de proteína de origen de ratón",
+        "B": "es un Ac humanizado que contiene <5% de proteína de ratón del Ac original",
+        "C": "es un Ac humanizado que contiene entre 5 y 10 % de proteína de ratón del Ac original",
+        "D": "es un Ac quimérico que contiene > 10% de proteína de ratón del Ac original"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-129",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 130,
+      "stem": "¿Cuál de estos fármacos inmunosupresores actúa inhibiendo la serin-treonin quinasa mTOR?",
+      "options": {
+        "A": "Rapamicina",
+        "B": "Azatioprina",
+        "C": "Tacrolimus",
+        "D": "Mofetil micofenolato"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-130",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 131,
+      "stem": "¿Cuál es el mecanismo de acción del mofetil micofenolato?",
+      "options": {
+        "A": "Es un inhibidor de la calcineurina",
+        "B": "Es un antagonista del ácido fólico e inhibe la dihidrofolato-reductasa",
+        "C": "Bloquea la síntesis de novo de las purinas",
+        "D": "Inhibe la quinasa mTOR"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-131",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 132,
+      "stem": "¿Cuál de los siguientes mecanismos de acción asociado a su anticuerpo monoclonal es CORRECTO?",
+      "options": {
+        "A": "Citotoxicidad celular dependiente de anticuerpos (ADCC): anti-CD20 (Rituximab).",
+        "B": "Inducción de células Tregs: anti-CD25 (Basiliximab).",
+        "C": "Desplazamiento de la IgE unida al receptor FceRI en las células cebadas: anti-IgE (Omalizumab).",
+        "D": "Bloqueo de la activación de la caspasa 1: anti-TNF (infliximab)."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-132",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 133,
+      "stem": "Todos MENOS UNO de los siguientes son eventos adversos relacionados con inmunidad (immune related adverse events) y asociados al uso de terapias biológicas anti-CTLA-4 en pacientes con melanoma:",
+      "options": {
+        "A": "Diarrea.",
+        "B": "Colitis.",
+        "C": "Espondilitis.",
+        "D": "Tiroiditis."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-133",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 134,
+      "stem": "¿Cuál de las siguientes afirmaciones es FALSA?",
+      "options": {
+        "A": "Las vacunas de la fiebre amarilla o del sarampión se basan en virus vivos atenuados.",
+        "B": "Las vacunas con virus vivos atenuados inducen una mejor respuesta que la vacuna con virus muertos.",
+        "C": "Las vacunas con virus atenuadas se producen creciendo el virus humano en células no humanas.",
+        "D": "La vacuna de Salk frente al virus de la polio es más efectiva que la vacuna de Sabin."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-134",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 135,
+      "stem": "¿Cuál de las siguientes relaciones entre enfermedad infecciosa y tipo de vacuna es INCORRECTA?",
+      "options": {
+        "A": "Hepatitis B: antígeno de hepatitis recombinante.",
+        "B": "Fiebre tifoidea: toxoide.",
+        "C": "Tétanos: toxoide.",
+        "D": "Polio: virus atenuado."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-135",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 136,
+      "stem": "¿Cuál de las siguientes afirmaciones es CIERTA respecto al criofibrinógeno?",
+      "options": {
+        "A": "Es una prueba no solicitable en el estudio de sospecha de crioglobulinemia",
+        "B": "Se determina de forma similar a las crioglobulinas pero precipitan a partir de los 32ºC durante 5 días.",
+        "C": "Se determina en el crioprecipitado obtenido del plasma de un paciente.",
+        "D": "Es una prueba funcional relacionada con alteraciones de la coagulación."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-136",
+      "topic": "Común"
+    },
+    {
+      "number": 137,
+      "stem": "La tecnología multiplexing mediante citometría de flujo se puede emplear para cuantificar todos los siguientes EXCEPTO:",
+      "options": {
+        "A": "C4d.",
+        "B": "C3.",
+        "C": "IL-4.",
+        "D": "IL-6."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-137",
+      "topic": "Común"
+    },
+    {
+      "number": 138,
+      "stem": "¿Cuál de las siguientes afirmaciones es FALSA?",
+      "options": {
+        "A": "La triptasa es un mediador de reacciones alérgicas preformado, que supone hasta el 20% de las proteínas del basófilo y el 1% del mastocito.",
+        "B": "La triptasa en suero es un marcador de reacción anafiláctica y también de mastocitosis sistémica.",
+        "C": "La triptasa sérica se compone principalmente de la forma alfa y la beta que comparten una homología de secuencia aproximada del 99%.",
+        "D": "El aumento de triptasa en suero suele ser mayor en una reacción frente a fármacos que frente a alimentos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-138",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 139,
+      "stem": "Cuando se realiza la tipificación de los genes HLA es obligado analizar como mínimo los:",
+      "options": {
+        "A": "Exones 2 y 3 para los genes HLA I y exón 2 para los genes α y β de HLA II",
+        "B": "Exón 2 para los genes HLA I y exones 2 y 3 para los genes α y β de HLA II",
+        "C": "Exón 3 para los genes HLA I y exones 2 y 3 para los genes α y β de HLA II",
+        "D": "Exones 2 y 3 para los genes HLA I y exón 3 para los genes α y β de HLA II"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-139",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 140,
+      "stem": "Señale la afirmación CORRECTA respecto a la tipificación de antígenos HLA mediante PCR-SSO:",
+      "options": {
+        "A": "Implica múltiples amplificaciones con cebadores específicos de secuencia",
+        "B": "La PCR a tiempo real es un tipo de PCR-SSO",
+        "C": "La tecnología Luminex es una PCR-SSO reversa",
+        "D": "Detecta polimorfismos en cis y trans"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-140",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 141,
+      "stem": "Indique la técnica para la determinación de Ac anti-HLA en pacientes en lista de espera para un trasplante de órgano sólido que permite una selección más apropiada de receptores:",
+      "options": {
+        "A": "Citotoxicidad celular dependiente de complemento",
+        "B": "ELISA",
+        "C": "Citometría de flujo convencional",
+        "D": "Tecnología Luminex"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-141",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 142,
+      "stem": "Respecto a la asociación HLA y enfermedad, es CORRECTO:",
+      "options": {
+        "A": "Las asociaciones con mayor riesgo relativo de padecer la enfermedad se dan con alelos HLA II",
+        "B": "Hay mayor número de enfermedades asociadas a HLA II que a HLA I",
+        "C": "La narcolepsia se asocia con DQ2",
+        "D": "El haplotipo A2-B8-DR3-DQ2 se asocia con múltiples enfermedades autoinmunes"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-142",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 143,
+      "stem": "¿Cuál de las siguientes enfermedades presenta mayor asociación con un determinado alelo HLA?",
+      "options": {
+        "A": "Retinopatía en perdigonada",
+        "B": "Esclerosis múltiple",
+        "C": "Artritis reumatoide",
+        "D": "Psoriasis vulgar"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-143",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 144,
+      "stem": "El epítopo compartido asociado a la artritis reumatoide NO se caracteriza:",
+      "options": {
+        "A": "Por contener secuencias compartidas de 5 aminoácidos en la hendidura de unión al antígeno de las cadenas DRβ",
+        "B": "Por estar presente en DR1, DR4 y DR11",
+        "C": "Porque el mayor riesgo relativo se ha atribuido a DRB1*0401 y 0404",
+        "D": "Por asociarse con la presencia de anticuerpos anti-proteínas citrulinadas con un efecto dependiente de la dosis de alelo en la producción de dichos anticuerpos"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-144",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 145,
+      "stem": "En la asociación de HLA y diabetes tipo 1, es CORRECTO:",
+      "options": {
+        "A": "El haplotipo DR4/DQ2 confiere el mayor riesgo de padecer la enfermedad",
+        "B": "El haplotipo DR3/DQ8 se asocia con la enfermedad",
+        "C": "HLA-DR2 confiere protección a la enfermedad",
+        "D": "Los pacientes presentan generalmente ácido aspártico en la posición 75 de la cadena DQB1"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-145",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 146,
+      "stem": "La prueba cruzada virtual en histocompatibilidad:",
+      "options": {
+        "A": "Determina la presencia de especificidades de antígenos HLA prohibidos en el posible donante frente a las que reacciona el receptor de trasplante.",
+        "B": "Es la prueba cruzada mediante citometría de flujo que no depende de complemento.",
+        "C": "Es equivalente a la prueba dependiente de complemento.",
+        "D": "No es útil en pacientes hipersensibilizados."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-146",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 147,
+      "stem": "Los anticuerpos (Acs) anti-HLA de peor pronóstico en el rechazo humoral en trasplante renal son:",
+      "options": {
+        "A": "Los Acs anti-HLA de tipo IgG1.",
+        "B": "Los Acs anti-HLA de tipo IgG3.",
+        "C": "Los Acs anti-HLA de tipo IgG2.",
+        "D": "Los Acs anti-HLA de tipo IgA."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-147",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 148,
+      "stem": "¿Cuál de las siguientes afirmaciones respecto a la técnica de microlinfocitotoxicidad dependiente de complemento (CDC) es FALSA?",
+      "options": {
+        "A": "Se puede aumentar su sensibilidad añadiendo un anticuerpo secundario policlonal anti-IgG humano después de la incubación del suero con los linfocitos.",
+        "B": "Puede detectar otros anticuerpos dirigidos frente a moléculas no HLA e incluso autoanticuerpos.",
+        "C": "La CDC se emplea actualmente para el cálculo del \"PRA\" de un paciente en lista de espera de trasplante renal",
+        "D": "Esta prueba está contraindicada en caso de que el receptor del trasplante esté recibiendo anticuerpos monoclonales anti-CD3."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-148",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 149,
+      "stem": "Indique cuál de las siguientes pruebas tiene mayor aplicación en la evaluación de la respuesta inmunitaria celular frente a aloantígenos:",
+      "options": {
+        "A": "Western Blot.",
+        "B": "ELISA.",
+        "C": "Inmunofluorescencia indirecta.",
+        "D": "ELISPOT."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-149",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 150,
+      "stem": "La prueba cruzada por citotoxicidad (CDC) que se emplea en una alarma de trasplante renal cuando existe un donante cadáver:",
+      "options": {
+        "A": "Se realiza enfrentando suero de los posibles receptores con suero del donante.",
+        "B": "Determina la presencia de anticuerpos anti-HLA que son capaces de activar el complemento al unirse a las células del donante.",
+        "C": "Determina la capacidad de las células NK de los posibles receptores de matar a las células del parénquima renal del donante.",
+        "D": "Determina la presencia de complemento bajo en el suero de los posibles receptores."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "cantabria2017-150",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 151,
+      "stem": "¿Qué subpoblación de células dendríticas se caracteriza por una mayor capacidad de presentación cruzada de antígeno en moléculas MHC de clase I?",
+      "options": {
+        "A": "Células dendríticas plasmacitoides",
+        "B": "Células dendríticas foliculares",
+        "C": "Células dendríticas convencionales BDCA-3 (CD141) + / XCR1+/ CLEC9A +",
+        "D": "Células dendríticas convencionales BDCA-1(CD1c) + / Dectin 1 (CLEC7A) +"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-151",
+      "topic": "Común"
+    },
+    {
+      "number": 152,
+      "stem": "¿Cuál de estos receptores juega un papel importante en la migración de los monocitos desde la médula ósea al torrente sanguíneo?",
+      "options": {
+        "A": "CCR7",
+        "B": "CCR2",
+        "C": "CXCR1",
+        "D": "CCR9"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-152",
+      "topic": "Común"
+    },
+    {
+      "number": 153,
+      "stem": "Sobre el El Factor I indicar lo CORRECTO:",
+      "options": {
+        "A": "Activa C3 como cofactor",
+        "B": "Degrada C3b unido a membranas.",
+        "C": "Inhibe el Factor H.",
+        "D": "Inhibe el Factor Bb."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-153",
+      "topic": "Común"
+    },
+    {
+      "number": 154,
+      "stem": "Indicar que es CORRECTO sobre DAF (Factor acelerador de la degradación) en la regulación del Complemento:",
+      "options": {
+        "A": "Se inserta en el complejo de ataque de membrana inhibiendo la formación del poro.",
+        "B": "Se situa en membranas microbianas favoreciendo la activación de C3.",
+        "C": "Se expresa en eritrocitos inhibiendo la progresión de la cascada del complemento.",
+        "D": "Activa CD59 evitando así su unión al complejo de ataque de membrana."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-154",
+      "topic": "Común"
+    },
+    {
+      "number": 155,
+      "stem": "Los macrófagos intestinales eliminan los patógenos sin crear un estado inflamatorio porque:",
+      "options": {
+        "A": "No expresan moléculas de histocompatibilidad de clase II (MHC II).",
+        "B": "Expresan MHC II y tienen capacidad de burst respiratorio pero no secretan citocinas inflamatorias.",
+        "C": "Los macrófagos intestinales son los equivalentes tisulares de los monocitos sanguíneos pero no tienen capacidad fagocítica.",
+        "D": "A diferencia de los monocitos sanguíneos dejan de expresar CD18 y CD40."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-155",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 156,
+      "stem": "Cuál NO es un criterio de Gammapatia Monoclonal de Significado Incierto:",
+      "options": {
+        "A": "Proteina monoclonal sérica <3 g/L",
+        "B": "Porcentaje de Células Plasmáticas clonales en Médula Ósea <10%.",
+        "C": "Ausencia de daño en órganos o síntomas atribuibles a la gammapatia subyacente (hiperviscosidad, hipercalcemia, hepatoesplenomegalia, etc).",
+        "D": "Ratio de Cadenas Ligeras Kappa/Lambda en suero <0,5 o >2,1"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-156",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 157,
+      "stem": "Respecto a la asociación de HLA con la enfermedad celiaca, es CORRECTO:",
+      "options": {
+        "A": "Los heterodímeros asociados presentan eficazmente péptidos de gliadina cargados positivamente por deamidación",
+        "B": "Es necesaria la presencia de heterodímeros DQ2 o DQ8 para el desarrollo de la enfermedad",
+        "C": "El heterodímero HLA-DQ2.2 es el DQ2 que presenta mayor asociación con la enfermedad",
+        "D": "DQ7 presenta baja asociación con la enfermedad"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-157",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 158,
+      "stem": "Cuál de los siguientes autoanticuerpos NO se asocia con dermatomiositis?:",
+      "options": {
+        "A": "anti-TIF1gamma",
+        "B": "anti-SAE",
+        "C": "anti-CN1a",
+        "D": "anti-MDA5"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-158",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 159,
+      "stem": "En el trasplante hematopoyético haploidéntico:",
+      "options": {
+        "A": "El riesgo de enfermedad injerto contra hospedador es muy elevado por lo que precisa mayor grado de inmunosupresión.",
+        "B": "Las células NK se reconstituyen más lentamente que las células T.",
+        "C": "La alorrespuesta NK ocurre generalmente cuando las células del hospedador presentan menos ligandos de HLA de clase I para KIR inhibidores que las del donante.",
+        "D": "La alorrespuesta NK desaparece a las 3 semanas del trasplante y las células NK del donante se hacen tolerantes."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-159",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 160,
+      "stem": "Cuál de las siguientes moléculas/factores de transcripción NO se expresa permanentemente durante el proceso de diferenciación tímica de la célula T?:",
+      "options": {
+        "A": "CD2",
+        "B": "GATA-3",
+        "C": "Ikaros",
+        "D": "ZAP-70"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "cantabria2017-160",
+      "topic": "Común"
+    }
+  ],
+  "cases": [],
+  "key_status": "plantilla aportada",
+  "key_source": "Respuestas OPE Cantabria 2017.pdf"
+}

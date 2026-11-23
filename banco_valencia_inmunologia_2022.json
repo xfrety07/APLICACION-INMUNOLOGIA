@@ -1,0 +1,1368 @@
+{
+  "exam": "Valencia 2022",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Por lo que se refiere a la sensibilización y formación, la Ley 1/2004, de protección integral contra la violencia de género, establece que:",
+      "options": {
+        "A": "Solo se formará al personal de los cuerpos y fuerzas de seguridad del Estado.",
+        "B": "Se formará exclusivamente al personal educativo.",
+        "C": "El personal sanitario no se formará en esta materia.",
+        "D": "Se desarrollarán programas de sensibilización y formación continuada del personal sanitario."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-1",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 2,
+      "stem": "Según establece la Ley 1/2004, de protección integral contra la violencia de género, las administraciones sanitarias en el seno del Consejo Interterritorial del Sistema Nacional de Salud:",
+      "options": {
+        "A": "Promoverán e impulsarán actuaciones de los profesionales sanitarios.",
+        "B": "No adoptará ninguna decisión que afecte a los profesionales sanitarios.",
+        "C": "Tan solo desarrollarán un papel asesor.",
+        "D": "No se contempla abordar la violencia de género en el seno del Consejo Interterritorial de Salud."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-2",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 3,
+      "stem": "La Constitución establece que la forma política del Estado español es:",
+      "options": {
+        "A": "La democracia.",
+        "B": "La monarquía hereditaria en los sucesores de Juan Carlos I.",
+        "C": "La constitución no establece la forma política del Estado.",
+        "D": "La monarquía parlamentaria."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-3",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 4,
+      "stem": "Tal y como establece el artículo 43 de la Constitución:",
+      "options": {
+        "A": "Se reconoce el derecho a la asistencia sanitaria con medios públicos y en su caso privados.",
+        "B": "Se reconoce el derecho a la protección de la salud.",
+        "C": "Solo se reconoce el derecho a la salud con medios públicos.",
+        "D": "Se reconoce el derecho a la atención sanitaria integral."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-4",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 5,
+      "stem": "De acuerdo con el artículo 43 de la Constitución, los poderes públicos:",
+      "options": {
+        "A": "Fomentarán la educación sanitaria.",
+        "B": "Fomentarán estilos de vida saludables.",
+        "C": "Fomentarán la educación sanitaria, la educación física y el deporte.",
+        "D": "Fomentarán el uso adecuado de los recursos sanitarios. 2"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-5",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 6,
+      "stem": "Según la Ley 5/1983, de 30 de diciembre, de Gobierno Valenciano, el Consell se compone:",
+      "options": {
+        "A": "Del president de la Generalitat, de los consellers y del delegado del Gobierno.",
+        "B": "Del president de la Generalitat, los consellers y los secretarios autonómicos.",
+        "C": "Del president de la Generalitat, del vicepresidente o vicepresidentes, en su caso, y de los consellers.",
+        "D": "Del president de la Generalitat, el vicepresidente o vicepresidentes, secretarios autonómicos y subsecretarios."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-6",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 7,
+      "stem": "La Ley 5/1983, de 30 de diciembre, de Gobierno Valenciano, establece que el president de la Generalitat:",
+      "options": {
+        "A": "Es elegido por Les Corts de entre sus miembros y nombrado por el rey.",
+        "B": "Es elegido por Les Corts de entre los presidentes de los partidos políticos y nombrado por el rey.",
+        "C": "Es elegido por Les Corts de entre los candidatos a presidir la Generalitat presentados en las elecciones y nombrado por el rey.",
+        "D": "Es elegido por el presidente de la nación y nombrado por el rey."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-7",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 8,
+      "stem": "Indique cuál de los siguientes no es un órgano superior o directivo de la Consellería de Sanidad Universal y Salud Pública:",
+      "options": {
+        "A": "Dirección General de Recursos Humanos.",
+        "B": "Secretaria Autonómica de Eficiencia y Tecnología Sanitaria.",
+        "C": "Dirección General de Farmacia y Productos Sanitarios.",
+        "D": "Dirección General de Atención Sociosanitaria."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-8",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 9,
+      "stem": "La Ley 10/2014, de salud de la Comunitat Valenciana, tiene por objeto:",
+      "options": {
+        "A": "Distribuir competencias entre el Estado y la Comunitat Valenciana.",
+        "B": "Asumir las competencias que otorga la Constitución española a las comunidades autónomas.",
+        "C": "Garantizar el derecho a la protección de la salud en el ámbito territorial de la Comunitat Valenciana, reconocido en el artículo 43 de la Constitución.",
+        "D": "Implementar las políticas estatales en materia de salud. 3"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-9",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 10,
+      "stem": "Según la Ley 10/2014, de Salud de la Comunitat Valenciana, el sistema valenciano de salud se orienta a:",
+      "options": {
+        "A": "Proporcionar asistencia con medios públicos.",
+        "B": "Ofrecer alternativas sanitarias para toda la población.",
+        "C": "Complementar la atención sanitaria con medios privados si fuera necesario.",
+        "D": "La promoción de la salud, la prevención de las enfermedades y la asistencia sanitaria."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-10",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 11,
+      "stem": "Por lo que se refiere al periodo vacacional, se establece que:",
+      "options": {
+        "A": "Las vacaciones se disfrutarán entre los meses de julio y septiembre, ambos inclusive, que constituirán el periodo vacacional ordinario.",
+        "B": "Las vacaciones se disfrutarán entre los meses de mayo y octubre, ambos inclusive, que constituirán el periodo vacacional ordinario.",
+        "C": "Las vacaciones se disfrutarán en cualquier mes.",
+        "D": "El periodo vacacional no queda establecido."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-11",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 12,
+      "stem": "De acuerdo con el Decreto 192/2017, no es un sistema de selección de recursos humanos:",
+      "options": {
+        "A": "La oposición.",
+        "B": "El concurso.",
+        "C": "La entrevista personal.",
+        "D": "El concurso oposición."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-12",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 13,
+      "stem": "Un importante receptor de las células NK es CD16, cuyo/s ligando/s es/son:",
+      "options": {
+        "A": "Hemaglutininas virales asociada a HLA-B.",
+        "B": "Péptidos associados a HLA-E.",
+        "C": "La región Fc de la IgG.",
+        "D": "La molécula HLA-C asociada a péptidos del patógeno."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-13",
+      "topic": "Común"
+    },
+    {
+      "number": 14,
+      "stem": "Respecto al origen celular de los linfomas MALT gástricos:",
+      "options": {
+        "A": "Proceden de células T helper foliculares de la lámina gástrica propia.",
+        "B": "Proceden de progenitores inmaduros de células B de médula ósea que invaden la mucosa gástrica.",
+        "C": "Proceden de células T-gamma delta de la mucosa gástrica.",
+        "D": "Proceden de células B de folículos linfoides de la lámina gástrica propia. 4"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-14",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 15,
+      "stem": "La expresión de la molécula CD1a es propia de las siguientes estirpes celulares:",
+      "options": {
+        "A": "Timocitos y células dendríticas, incluyendo células de Langerhans.",
+        "B": "Linfocitos T näive y células dendríticas, incluyendo células de Langerhans.",
+        "C": "Linfocitos T memoria y células dendríticas, incluyendo células de Langerhans.",
+        "D": "Linfocitos T efectores y células dendríticas, incluyendo células de Langerhans."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-15",
+      "topic": "Común"
+    },
+    {
+      "number": 16,
+      "stem": "Señale cuál es el perfil de expresión de moléculas de superficie que caracteriza a la célula T näive:",
+      "options": {
+        "A": "Expresan CD45RO y alta expresión de CCR7 y CD62L.",
+        "B": "Expresan CD45RO y baja expresión de CCR7 y CD62L.",
+        "C": "Expresan CD45RA y alta expresión de CCR7 y CD62L.",
+        "D": "Expresan CD45RA y baja expresión de CCR7 y CD62L."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-16",
+      "topic": "Común"
+    },
+    {
+      "number": 17,
+      "stem": "Indique cuál de estas afirmaciones al respecto de las células supresoras derivadas de línea mieloide es falsa:",
+      "options": {
+        "A": "La presencia en tumores se ha relacionado con un efecto inhibidor del crecimiento tumoral.",
+        "B": "Promueven la diferenciación de células T reguladoras.",
+        "C": "Corresponden a células mieloides inmaduras que pueden acumularse en diferentes tejidos.",
+        "D": "Secretan prostaglandinas, interleukina 10 y TGF-β."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-17",
+      "topic": "Común"
+    },
+    {
+      "number": 18,
+      "stem": "Indique cuál es la característica diferencial de la citometría de masas respecto a la citometría de flujo convencional:",
+      "options": {
+        "A": "Utiliza un cuarto laser (ultravioleta) que permite ampliar la gama de fluorocromos.",
+        "B": "Los anticuerpos específicos para moléculas de interés se etiquetan con metales pesados.",
+        "C": "Permite el estudio de ciclo celular y de rutas intracelulares de señalización.",
+        "D": "Permite la separación celular y aislamiento (sorting) de poblaciones seleccionadas. 5"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-18",
+      "topic": "Común"
+    },
+    {
+      "number": 19,
+      "stem": "La mutación en AK2 (adenilato-kinasa 2) junto a la disminución de linfocitos T, B y células mieloides, es característica de:",
+      "options": {
+        "A": "Deficiencia de CMH de clase 1.",
+        "B": "Síndrome de DiGeorge.",
+        "C": "Disgenesia reticular.",
+        "D": "Deficiencia de adenosin deaminasa (ADA)."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-19",
+      "topic": "Común"
+    },
+    {
+      "number": 20,
+      "stem": "Indique cuál de las siguientes mutaciones está relacionada con los síndromes hiper-IgM:",
+      "options": {
+        "A": "Mutaciones en BTK (tirosin kinasa de Bruton).",
+        "B": "Mutaciones en ICOS (coestimulador inducible).",
+        "C": "Mutaciones en DNMT3B (DNA metil transferasa 3B).",
+        "D": "Mutaciones en CD40L (CD40 Ligando)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-20",
+      "topic": "Común"
+    },
+    {
+      "number": 21,
+      "stem": "Indique que características fenotípicas poseen los plasmablastos circulantes en sangre periférica:",
+      "options": {
+        "A": "Niveles bajos de expresión de CD19, CD20 y CD27 y altos niveles de CD38.",
+        "B": "Niveles bajos de expresión de CD19 y CD20 y altos niveles de CD27 y CD38.",
+        "C": "Niveles bajos de expresión de CD20 y altos niveles de CD19, CD27 y CD38.",
+        "D": "Niveles bajos de expresión de CD19, CD20 y CD27 y altos niveles de CD38 y CD34."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-21",
+      "topic": "Común"
+    },
+    {
+      "number": 22,
+      "stem": "La célula B näive en humanos se caracteriza por:",
+      "options": {
+        "A": "Expresión baja de CD27 y CXCR5 y producción de inmunoglobulinas de baja afinidad.",
+        "B": "Expresión alta de CD27 y CXCR5 y producción de inmunoglobulinas de baja afinidad.",
+        "C": "Expresión alta de CD27 y CXCR5 y producción de inmunoglobulinas de alta afinidad.",
+        "D": "Expresión baja de CD27, alta de CXCR5 y producción de inmunoglobulinas de baja afinidad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-22",
+      "topic": "Común"
+    },
+    {
+      "number": 23,
+      "stem": "De los siguientes marcadores indique cual no se expresa en linfocitos B:",
+      "options": {
+        "A": "CD19.",
+        "B": "CD45RA.",
+        "C": "CD21.",
+        "D": "CD64. 6"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-23",
+      "topic": "Común"
+    },
+    {
+      "number": 24,
+      "stem": "La población T principalmente involucrada en el reclutamiento de neutrófilos y en menor medida monocitos, a los sitios de infección e inflamación y que ayuda a mantener la integridad de las barreras epiteliales es:",
+      "options": {
+        "A": "T helper-1 (Th-1).",
+        "B": "T helper-2 (Th-2).",
+        "C": "T helper-17 (Th-17).",
+        "D": "T reguladores (T-reg)."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-24",
+      "topic": "Común"
+    },
+    {
+      "number": 25,
+      "stem": "Con respecto a las diferencias funcionales entre neutrófilos y monocitos sanguíneos:",
+      "options": {
+        "A": "Los neutrófilos producen una respuesta a los estímulos activantes más lenta que los monocitos.",
+        "B": "Los neutrófilos producen mayor degranulación y menor producción de citoquinas que los monocitos.",
+        "C": "Los neutrófilos se hospedan en los tejidos más tiempo que los monocitos.",
+        "D": "La secreción de enzimas lisosómicas es similar entre los monocitos y neutrófilos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-25",
+      "topic": "Común"
+    },
+    {
+      "number": 26,
+      "stem": "Indique cuál de las siguientes mutaciones es responsable del síndrome linfoproliferativo ligado al cromosoma X:",
+      "options": {
+        "A": "Mutaciones en el gen de la proteína SAP (proteína asociada a SLAM).",
+        "B": "Mutaciones en MAGT1 (proteína transportadora de magnesio 1).",
+        "C": "Mutaciones en STAT3 (transductor de señal y activador de la transcripción 3.",
+        "D": "Mutaciones en el gen codificante de la perforina."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-26",
+      "topic": "Común"
+    },
+    {
+      "number": 27,
+      "stem": "¿Cuál de las siguientes afirmaciones sobre los subtipos de monocitos humanos es cierta?",
+      "options": {
+        "A": "Los monocitos no clásicos son el subtipo de monocitos sanguíneos más numerosos.",
+        "B": "En el subtipo clásico, la expresión en superficie de CD14 es alta y no se expresa CD16.",
+        "C": "En el subtipo clásico, la expresión en superficie de CD16 es alta y no se expresa CD14.",
+        "D": "En el subtipo clásico, la expresión en superficie de CD14 y de CD16 es débil. 7"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-27",
+      "topic": "Común"
+    },
+    {
+      "number": 28,
+      "stem": "¿Cuál de las siguientes afirmaciones sobre los linfocitos humanos es cierta?",
+      "options": {
+        "A": "Los linfocitos B y T surgen de progenitores hematopoyéticos linfoides de médula ósea en donde se diferencian a linfocitos maduros y pasan a la circulación.",
+        "B": "Los linfocitos B-1 se localizan, sobre todo, en los tejidos mucosos y en las cavidades peritoneal y pleural.",
+        "C": "Los plasmablastos son células B circulantes no secretoras de anticuerpos.",
+        "D": "Los plasmablastos se identifican por la intensa expresión de CD20 y de CD19 y la débil expresión de CD38."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-28",
+      "topic": "Común"
+    },
+    {
+      "number": 29,
+      "stem": "Respecto a las células componentes del sistema inmunitario innato, es cierto:",
+      "options": {
+        "A": "Los monocitos y las células dendríticas son las poblaciones más abundantes de fagocitos circulantes que son reclutadas en los lugares de infección.",
+        "B": "Los neutrófilos sobreviven meses en los tejidos y después regresan a la circulación.",
+        "C": "Los macrófagos sobreviven pocas horas en los tejidos dañados y proporcionan una defensa rápida y poco duradera.",
+        "D": "Durante la inflamación, los monocitos entran en los tejidos extravasculares y se diferencian en macrófagos."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-29",
+      "topic": "Común"
+    },
+    {
+      "number": 30,
+      "stem": "Respecto a las células dendríticas foliculares:",
+      "options": {
+        "A": "Presentan antígenos proteínicos a los linfocitos T y B.",
+        "B": "Están implicadas en la activación de los linfocitos B en los órganos linfoides secundarios.",
+        "C": "No se encuentran en órganos linfoides secundarios.",
+        "D": "Derivan de un precursor de médula ósea en donde maduran, se localizan y realizan sus funciones."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-30",
+      "topic": "Común"
+    },
+    {
+      "number": 31,
+      "stem": "Sobre los linfocitos T, no es cierto:",
+      "options": {
+        "A": "Los linfocitos T (CD4 y CD8) expresan receptores αβ del linfocito T (TCR).",
+        "B": "Los linfocitos T reguladores CD4+, suprimen la función de otros linfocitos T regulando la respuesta inmunitaria.",
+        "C": "Los linfocitos T reguladores CD4+ no expresan TCR y son CD25 positivos.",
+        "D": "Los linfocitos T CD4+ cooperadores secretan citocinas que actúan sobre otras células como los macrófagos y los linfocitos B. 8"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-31",
+      "topic": "Común"
+    },
+    {
+      "number": 32,
+      "stem": "En relación a moléculas de la superficie celular, no es cierto:",
+      "options": {
+        "A": "CD5 es una molécula transmisora de señales que se expresa en los linfocitos T y en el subgrupo de linfocitos B-1.",
+        "B": "CD2 es una molécula de adhesión que se expresa en linfocitos T y es negativa en células NK.",
+        "C": "CD34 se expresa en precursores de células hematopoyéticas y en células endoteliales.",
+        "D": "CD45RA se expresa en linfocitos T vírgenes, linfocitos B y monocitos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-32",
+      "topic": "Común"
+    },
+    {
+      "number": 33,
+      "stem": "Las quimiocinas son una gran familia de citocinas con estructura homóloga que regulan la migración de los leucocitos desde la sangre a los tejidos. Respecto a ellas, no es cierto:",
+      "options": {
+        "A": "Participan en el desarrollo de órganos linfáticos.",
+        "B": "Son necesarias para la migración de las células dendríticas desde los lugares de infección hacia los ganglios linfáticos que los drenan.",
+        "C": "Las quimiocinas de la familia CX3C, CXCL8 y CXCL1, participan en la migración de los linfocitos B a ganglios linfáticos.",
+        "D": "Los receptores para las quimiocinas se expresan en todos los leucocitos y en mayor número y diversidad en los linfocitos T."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-33",
+      "topic": "Común"
+    },
+    {
+      "number": 34,
+      "stem": "Respecto a los linfocitos T de memoria:",
+      "options": {
+        "A": "Los linfocitos T de memoria centrales son CD45RO+ y expresan cantidades altas de CCR7 y selectina L.",
+        "B": "Los linfocitos T de memoria efectores son CD45RO+ y expresan cantidades altas de CCR7 y selectina L.",
+        "C": "Los linfocitos T de memoria efectores son CD45RO+, expresan CCR7 en cantidades altas y no expresan selectina L.",
+        "D": "Los linfocitos T de memoria centrales son CD45RO+ y expresan cantidades bajas de CCR7 y selectina L."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-34",
+      "topic": "Común"
+    },
+    {
+      "number": 35,
+      "stem": "Respecto a la subpoblación de linfocitos Th1, no es cierto:",
+      "options": {
+        "A": "El IFN-γ y la IL-12 estimulan la diferenciación Th1 al inducir y activar los factores de transcripción T-BET, STAT1 y STAT4.",
+        "B": "La principal función es activar los macrófagos para que ingieran y destruyan a los microbios.",
+        "C": "Producen IL-17 que es la principal citocina activadora del macrófago.",
+        "D": "Activan los macrófagos por señales mediadas por interacciones CD40L- CD40 y por IFN-γ. 9"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-35",
+      "topic": "Común"
+    },
+    {
+      "number": 36,
+      "stem": "En relación a la subpoblación de linfocitos Th2, no es cierto:",
+      "options": {
+        "A": "La diferenciación Th2 se produce en respuesta a los helmintos y los alérgenos y depende de la citocina IL-4.",
+        "B": "Estimulan las reacciones mediadas por la IgE y el eosinófilo.",
+        "C": "Los linfocitos T CD4+ que se diferencian a linfocitos Th2 secretan: IL-4, IL- 5 e IL-13.",
+        "D": "La función principal de la IL-4 secretada por los Th2 es activar a los eosinófilos y estimular su crecimiento y diferenciación."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-36",
+      "topic": "Común"
+    },
+    {
+      "number": 37,
+      "stem": "Respecto a los antígenos tumorales, no es cierto:",
+      "options": {
+        "A": "Los neoantígenos tumorales son proteínas codificadas por los genes mutados que aparecen como extrañas para el sistema inmunitario.",
+        "B": "Los antígenos de cáncer-testículo son productos de virus oncogénicos que desencadenan respuestas de linfocitos T específicas.",
+        "C": "El antígeno carcinoembrionario (CEA) y la α-fetoproteína son antígenos oncofetales.",
+        "D": "La vacuna contra el virus del papiloma humano ha reducido la incidencia de cáncer cervical."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-37",
+      "topic": "Común"
+    },
+    {
+      "number": 38,
+      "stem": "La enfermedad del injerto contra el huésped (EICH) se debe a una reacción de:",
+      "options": {
+        "A": "Los linfocitos T maduros del hospedador con los aloantígenos del donante.",
+        "B": "Los linfocitos B maduros del hospedador con los aloantígenos del donante.",
+        "C": "Los linfocitos T maduros injertados presentes en el inóculo con los aloantígenos del hospedador.",
+        "D": "Los linfocitos NK maduros del hospedador con los aloantígenos del donante."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-38",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 39,
+      "stem": "Respecto al trasplante alogénico de células progenitoras hematopoyéticas (alo-TPH), no es cierto:",
+      "options": {
+        "A": "En el efecto de injerto contra tumor, los linfocitos T del receptor reconocen y destruyen las células tumorales residuales.",
+        "B": "La inmunodeficiencia secundaria al alo-TPH predispone a las infecciones víricas, especialmente por reactivación de citomegalovirus.",
+        "C": "Los receptores de alo-TPH son vacunados frente a infecciones frecuentes para restaurar la inmunidad protectora perdida por el trasplante.",
+        "D": "Después del trasplante, las células progenitoras hematopoyéticas del inóculo repueblan la médula ósea del receptor. 10"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-39",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 40,
+      "stem": "Los fluorocromos son los responsables de absorber luz de una determinada longitud de onda y emitir fluorescencia:",
+      "options": {
+        "A": "A la misma longitud de onda absorbida.",
+        "B": "A una longitud de onda más larga.",
+        "C": "A una longitud de onda más corta.",
+        "D": "A una longitud de onda dependiente del antígeno."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-40",
+      "topic": "Común"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué afirmación es válida en el caso de los fluorocromos en tándem?",
+      "options": {
+        "A": "Sólo pueden conjugarse con ficoeritrina.",
+        "B": "Son muy resistentes a cambios de temperatura y luz.",
+        "C": "Consisten en la transferencia de energía de un fluorocromo principal a un segundo fluorocromo.",
+        "D": "Sólo son excitados por una longitud de onda de 488 nm."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-41",
+      "topic": "Común"
+    },
+    {
+      "number": 42,
+      "stem": "¿Cuáles son los parámetros de dispersión de la luz?",
+      "options": {
+        "A": "Los anticuerpos monoclonales conjugados.",
+        "B": "Dispersión frontal y lateral, tamaño y granularidad, respectivamente.",
+        "C": "La fluorescencia y la dispersión frontal.",
+        "D": "La longitud de onda del fluorocromo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-42",
+      "topic": "Común"
+    },
+    {
+      "number": 43,
+      "stem": "Es cierto acerca de la farmacocinética de los fármacos biológicos que:",
+      "options": {
+        "A": "Las vías habituales de eliminación son la renal y la endocitosis en fase líquida.",
+        "B": "Su administración subcutánea disminuye su biodisponibilidad a un 25 % a causa de la degradación extracelular y la endocitosis.",
+        "C": "La abundancia del antígeno diana, la inmunogenicidad y el peso son factores que influyen en su eliminación.",
+        "D": "La distribución homogénea de las moléculas diana permite que no haya grandes diferencias de concentración de biológicos en los diferentes tejidos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-43",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 44,
+      "stem": "Acerca del mecanismo de acción de distintas terapias biológicas:",
+      "options": {
+        "A": "El adalimumab es un anticuerpo quimérico anti-TNF.",
+        "B": "El abatacept inhibe la coestimulación de los linfocitos T.",
+        "C": "Canakinumab y guselkumab son anticuerpos monoclonales anti-IL1.",
+        "D": "Tocilizumab y sarilumab son anticuerpos monoclonales dirigidos contra la anti-IL6. 11"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-44",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 45,
+      "stem": "En relación con la esclerosis múltiple:",
+      "options": {
+        "A": "Se trata de una enfermedad mediada por linfocitos T autorreactivos frente a antígenos de la mielina del SNC.",
+        "B": "Anatomopatológicamente se caracteriza por la presencia de infiltrados de linfocitos B con desmielinización y un grado variable de destrucción axonal.",
+        "C": "En cuanto a su curso clínico, la forma más frecuente es la primariamente progresiva.",
+        "D": "La forma de presentación remitente-recurrente se considera benigna, ya que nunca puede evolucionar a una forma progresiva."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-45",
+      "topic": "Común"
+    },
+    {
+      "number": 46,
+      "stem": "Son síndromes autoinflamatorios monogénicos:",
+      "options": {
+        "A": "Fiebre mediterránea familiar, TRAPS, SAPHO y CAPS",
+        "B": "Fiebre mediterránea familiar, TRAPS, HIDS y síndrome ASIA",
+        "C": "Fiebre mediterránea familiar, TRAPS, HIDS y CAPS.",
+        "D": "RS3PE, SAPHO, TRAPS, y fiebre mediterránea familiar."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-46",
+      "topic": "Común"
+    },
+    {
+      "number": 47,
+      "stem": "La finalidad de la inmunoterapia en patología reproductiva con base inmunológica, no incluye:",
+      "options": {
+        "A": "Reducir el riesgo de fallo reproductivo y aumentar la probabilidad de éxito.",
+        "B": "Reducir el riesgo de comorbilidad en la mujer y en el feto.",
+        "C": "Evitar complicaciones durante la gestación y a largo plazo.",
+        "D": "Alcanzar un estado de remisión y/o baja actividad de la enfermedad inmune."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-47",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 48,
+      "stem": "Señale cuál de las siguientes enfermedades autoinmunes no se consideran organoespecíficas:",
+      "options": {
+        "A": "Miastenia gravis.",
+        "B": "Síndrome antifosfolipídico.",
+        "C": "Esclerosis múltiple.",
+        "D": "Diabetes tipo I."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-48",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 49,
+      "stem": "Se ha demostrado una asociación entre el lupus eritematoso sistémico y determinados alelos del complejo mayor de histocompatibilidad de clase 2, señale la correcta:",
+      "options": {
+        "A": "HLA-DRB1*0301 y HLA-DRB1*1501.",
+        "B": "HLA-DRB1*0301 y HLA-DRB1*0401.",
+        "C": "HLA-DRB1*1501 y HLA-DRB1*0401.",
+        "D": "HLA-DRB1*0301 y HLA-DRB1*0501. 12"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-49",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 50,
+      "stem": "Son enfermedades mediadas por inmunocomplejos:",
+      "options": {
+        "A": "Panarteritis nodosa y miastenia gravis.",
+        "B": "Lupus eritematoso sistémico y panarteritis nodosa.",
+        "C": "Esclerosis múltiple y lupus eritematoso sistémico.",
+        "D": "Lupus eritematoso sistémico y pénfigo vulgar."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-50",
+      "topic": "Común"
+    },
+    {
+      "number": 51,
+      "stem": "Señale la incorrecta con respecto a la artritis reumatoide:",
+      "options": {
+        "A": "Entre las complicaciones sistémicas de la enfermedad se encuentran la vasculitis y la fibrosis pulmonar.",
+        "B": "Alrededor de un 70% de los pacientes presentan factor reumatoide y/o anticuerpos anti-CCP (péptidos citrulinados cíclicos) positivos.",
+        "C": "La destrucción ósea en la artritis reumatoide está mediada por diferentes citoquinas, como IL-12, IL-8, IL-23 e IFN γ.",
+        "D": "La artritis reumatoide produce inflamación de la sinovial junto con destrucción del cartílago articular y del hueso."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-51",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 52,
+      "stem": "Sólo una de las siguientes afirmaciones es cierta acerca de enfermedades mediadas por hipersensibilidad de tipo II:",
+      "options": {
+        "A": "El principal mecanismo de destrucción tisular en la anemia hemolítica es la opsonización y fagocitosis.",
+        "B": "La enfermedad de Graves es un ejemplo de enfermedad en la que el daño orgánico se debe a inflamación y daño tisular directo inducido por anticuerpos.",
+        "C": "Los anticuerpos anti-factor intrínseco gástrico reducen la absorción de vitamina B6 y son la causa de la anemia perniciosa.",
+        "D": "El mecanismo básico de destrucción celular en la trombocitopenia inmune es la lisis directa intravascular inducida por anticuerpos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-52",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 53,
+      "stem": "Son enfermedades mediadas por hipersensibilidad de tipo IV:",
+      "options": {
+        "A": "Diabetes tipo I, psoriasis, esclerosis múltiple y poliarteritis nodosa.",
+        "B": "Psoriasis, esclerosis múltiple, fiebre reumática y enfermedad inflamatoria intestinal.",
+        "C": "Psoriasis, esclerosis múltiple, artritis reumatoide y enfermedad inflamatoria intestinal.",
+        "D": "Artritis reumatoide, fiebre reumática, psoriasis y esclerosis múltiple. 13"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-53",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 54,
+      "stem": "La determinación del CH50:",
+      "options": {
+        "A": "Mide la capacidad funcional de la vía alternativa del complemento.",
+        "B": "Mide la capacidad de lisis de eritrocitos de oveja cubiertos de anticuerpos del suero reciente del paciente.",
+        "C": "Refleja la actividad de todos los componentes numerados de la vía clásica del complemento, de C1 a C9, pero no de los componentes terminales de su vía alternativa.",
+        "D": "Es necesaria una deficiencia total de varios componentes de la vía clásica para producir un CH50 próximo a cero."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-54",
+      "topic": "Común"
+    },
+    {
+      "number": 55,
+      "stem": "¿Cuál es el mecanismo que desencadena la activación de la vía clásica del sistema del complemento?",
+      "options": {
+        "A": "Antígenos microbianos solubles circulantes sin mediación de anticuerpos.",
+        "B": "C3 es activado por la superficie celular microbiana.",
+        "C": "Complejos antígeno-anticuerpo activan C1 y se inicia la vía clásica.",
+        "D": "La lectina ligadora de manosa se une a sus ligandos glucídicos situados en los microbios."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-55",
+      "topic": "Común"
+    },
+    {
+      "number": 56,
+      "stem": "En lo que respecta a las proteínas reguladoras del sistema del complemento:",
+      "options": {
+        "A": "El angioedema hereditario se debe a una deficiencia del inhibidor de C1 (C1 INH).",
+        "B": "CD59 interacciona con C4b2a y C3bBb y bloquea la formación de C3- convertasa.",
+        "C": "La proteína plasmática factor H, es una proteína reguladora de la vía clásica, no de la vía alternativa.",
+        "D": "CD55 o DAF (factor acelerador de la degradación) bloquea la unión de C9 y previene la formación del complejo de ataque de membrana."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-56",
+      "topic": "Común"
+    },
+    {
+      "number": 57,
+      "stem": "En la vía alternativa del complemento están implicadas las siguientes proteínas:",
+      "options": {
+        "A": "C3, factor B, factor D y properdina.",
+        "B": "C3, factor B, properdina y lectina.",
+        "C": "C3, C4, factor D y properdina.",
+        "D": "C3, factor P, factor D y properdina. 14"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-57",
+      "topic": "Común"
+    },
+    {
+      "number": 58,
+      "stem": "Son proteínas reguladoras de la activación del complemento:",
+      "options": {
+        "A": "C1 inhibidor, factor D, factor H, CD59 y DAF (factor acelerador de la degradación).",
+        "B": "C1 inhibidor, factor I, factor H, CD56 y DAF (factor acelerador de la degradación).",
+        "C": "C1 inhibidor, factor I, factor H, CD59 y DAF (factor acelerador de la degradación).",
+        "D": "C1 inhibidor, DAF, factor H, CD59 y CD56."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-58",
+      "topic": "Común"
+    },
+    {
+      "number": 59,
+      "stem": "Señale cuál de las siguientes funciones no es propia del sistema de complemento:",
+      "options": {
+        "A": "Estimulación de la respuesta inflamatoria.",
+        "B": "Activación del sistema osteoprotegerina-RANK Ligando.",
+        "C": "Opsonización y fagocitosis.",
+        "D": "Citolisis mediada por el complemento."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-59",
+      "topic": "Común"
+    },
+    {
+      "number": 60,
+      "stem": "Señale la respuesta incorrecta acerca del mecanismo de acción de distintos fármacos inmunosupresores:",
+      "options": {
+        "A": "El metotrexato actúa como antagonista del ácido fólico.",
+        "B": "La leflunomida es un inhibidor de la síntesis de novo de las pirimidinas.",
+        "C": "La leflunomida ejerce su acción a través de la inhibición de la dihidroorotato deshidrogenasa",
+        "D": "El sirólimus inhibe la actividad de la calcineurina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-60",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 61,
+      "stem": "¿Cuál es el único anticuerpo monoclonal anti-TNF con indicación en el tratamiento de la hidradenitis supurativa?",
+      "options": {
+        "A": "Infliximab.",
+        "B": "Adalimumab.",
+        "C": "Golimumab.",
+        "D": "Certolizumab pegol. 15"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-61",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 62,
+      "stem": "Acerca de las terapias biológicas:",
+      "options": {
+        "A": "Secukinumab e ixekizumab tienen indicación en el tratamiento de la artritis reumatoide.",
+        "B": "Tanto la artritis reumatoide como la granulomatosis con poliangeítis se incluyen entre las indicaciones de rituximab.",
+        "C": "El tocilizumab y el sarilumab son anticuerpos dirigidos contra la anti IL-6.",
+        "D": "El ustekinumab es un anticuerpo monoclonal dirigido contra la subunidad p35 común a la IL-12 y la IL-23."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-62",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 63,
+      "stem": "Dentro de las causas de inmunodeficiencia secundaria se incluyen todas, excepto:",
+      "options": {
+        "A": "Infección por VIH.",
+        "B": "Uso de inmunosupresores.",
+        "C": "Enfermedad granulomatosa crónica.",
+        "D": "Enteropatía pierde proteínas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-63",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 64,
+      "stem": "Con respecto a la correlación de los resultados clínicos y de laboratorio en el diagnóstico de las inmunodeficiencias, señale la falsa:",
+      "options": {
+        "A": "En infecciones bacterianas recurrentes o graves, se evidencian defectos en los anticuerpos y en los granulocitos, pero no en el complemento.",
+        "B": "Infecciones micobacterianas sistémicas, se evidencian defecto de IFN- γ/IL- 2.",
+        "C": "Infecciones víricas recurrentes o grave, se evidencian defectos en la función de los linfocitos T.",
+        "D": "Infecciones micóticas invasoras, se evidencian defectos en la función de los linfocitos T y en los granulocitos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-64",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 65,
+      "stem": "En relación a los mecanismos de evasión viral, se incluyen todos los mecanismos, excepto:",
+      "options": {
+        "A": "Variación antigénica, típica de Influenza, rinovirus y VIH.",
+        "B": "Cambio específico de la etapa en la expresión del antígeno.",
+        "C": "Inhibición del proceso de antígenos.",
+        "D": "Eliminación de moléculas de Clase I del retículo endoplasmático."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-65",
+      "topic": "Común"
+    },
+    {
+      "number": 66,
+      "stem": "La infección de las células por el VIH comienza cuando la glicoproteína gp120 de la envoltura del virus se une a dos proteínas en las células huésped, que son:",
+      "options": {
+        "A": "CD4 y un correceptor que suele ser un receptor de quimioquinas.",
+        "B": "CD4 y un correceptor que suele ser CD2.",
+        "C": "CD4 y un correceptor que suele ser una molécula HLA de clase I.",
+        "D": "CD3 y un correceptor que suele ser CD4. 16"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-66",
+      "topic": "Común"
+    },
+    {
+      "number": 67,
+      "stem": "Con respecto a las diferentes fases de la infección por VIH:",
+      "options": {
+        "A": "En la fase aguda de la infección, se detecta un pico de viremia plasmática y un descenso severo y mantenido de los linfocitos CD4+.",
+        "B": "En la fase de latencia clínica suele durar solo unos meses.",
+        "C": "En la fase de latencia clínica los pacientes presentan con frecuencia infecciones oportunistas.",
+        "D": "En la fase de SIDA, la viremia del VIH puede aumentar drásticamente a medida que la replicación viral se acelera sin control en reservorios distintos de las células T."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-67",
+      "topic": "Común"
+    },
+    {
+      "number": 68,
+      "stem": "En la inmunodeficiencia común variable, señale la incorrecta:",
+      "options": {
+        "A": "Es la inmunodeficiencia más frecuente en adolescentes y jóvenes.",
+        "B": "Su diagnóstico ante síntomas compatibles es de exclusión con otras inmunodeficiencias primarias.",
+        "C": "La mayoría de los casos se asocian a enfermedades monogénicas.",
+        "D": "El diagnóstico se basa en niveles muy bajos de IgG en suero, disminución de IgM y/o IgA y respuesta deficiente de anticuerpos a las vacunas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-68",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 69,
+      "stem": "Con respecto a los mecanismos de defecto en las inmunodeficiencias primarias que afectan al desarrollo y la activación de las células B:",
+      "options": {
+        "A": "La agammaglobulinemia asociada a X, se asocia a mutaciones en la cadena pesada de IgM (μ) y cadenas ligeras subrogadas (λ5), Igα, BLNK, PI3K p85α.",
+        "B": "En la agammaglobulinemia autosómica recesiva los mecanismos incluyen mutaciones en el BTK.",
+        "C": "En la inmunodeficiencia común variable, se han identificado mutaciones en ICOS y TACI entre otros genes.",
+        "D": "En el déficit de IgG2, se han identificado mutaciones en el gen TACI en algunos pacientes."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-69",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 70,
+      "stem": "En un paciente que presenta candidiasis orofaringea de repetición y neumonía por Pneumocistis jirovecci, se deberían descartar de forma más probable, las siguientes inmunodeficiencias excepto:",
+      "options": {
+        "A": "Infección por VIH.",
+        "B": "Déficit de IgG2.",
+        "C": "Inmunodeficiencia severa combinada asociada al cromosoma X.",
+        "D": "Síndrome de DiGeorge. 17"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-70",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 71,
+      "stem": "En relación a los diferentes mecanismos de las vacunas, señale la incorrecta:",
+      "options": {
+        "A": "En las vacunas con virus recombinantes, ya que los virus no son patógenos no son capaces de infectar células del hospedador y estimular respuestas inmunes.",
+        "B": "Un uso efectivo de antígenos purificados como vacunas, sería la prevención de enfermedades causadas por toxinas bacterianas.",
+        "C": "Las vacunas más efectivas son aquellas que producen el desarrollo de células plasmáticas de vida larga que estimulan la producción de anticuerpos de alta afinidad y las células memoria.",
+        "D": "Las vacunas para la gripe y poliomielitis, se basan en vacunas de virus atenuados."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-71",
+      "topic": "Común"
+    },
+    {
+      "number": 72,
+      "stem": "Las inmunodeficiencias asociadas a los defectos de la inmunidad innata incluyen las siguientes excepto:",
+      "options": {
+        "A": "Deficiencia de adhesión leucocitaria tipo 1.",
+        "B": "Síndrome de DiGeorge.",
+        "C": "Síndrome de Chediak-Higashi.",
+        "D": "Deficiencias de Natural Killers."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-72",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 73,
+      "stem": "Con respecto a la enfermedad granulomatosa crónica:",
+      "options": {
+        "A": "La infección por Estafilococo aureus, es la principal causa de muerte.",
+        "B": "Se caracterizada por infecciones recurrentes con hongos y bacterias, como Estafilococos, generalmente desde la primera infancia.",
+        "C": "Es una enfermedad de baja prevalencia con herencia autosómica dominante.",
+        "D": "Asocia mutaciones en el gen que codifica la cadena β (CD18) de las integrinas β 2."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-73",
+      "topic": "Común"
+    },
+    {
+      "number": 74,
+      "stem": "En los síndromes bien definidos asociados a inmunodeficiencia, señale la asociación incorrecta:",
+      "options": {
+        "A": "Síndrome de DiGeorge: disminución células T con células B normales e Ig sérica normal o reducida.",
+        "B": "Síndrome de Wiskott-Aldrich: eczema, trombocitopenia y susceptibilidad a infecciones bacterianas.",
+        "C": "Ataxia telangiectasia: ataxia, malformaciones vasculares, déficits neurológicos, aumento de la incidencia de tumores e inmunodeficiencia.",
+        "D": "Síndrome de Nijmegen: es causada por mutaciones en el gen que codifica WIP (proteína que interactúa con WASP). 18"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-74",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 75,
+      "stem": "En la inmunodeficiencia combinada severa, señale la falsa:",
+      "options": {
+        "A": "Infecciones por rotavirus, CMV, Cryptosporidium y Giardia lamblia, se asocian a diarrea crónica y malabsorción en niños afectos.",
+        "B": "Asocian neumonías severas por P. Jiroveccii.",
+        "C": "Las infecciones víricas no se asocian a un peor pronóstico que en la población no inmunodeprimida.",
+        "D": "Se asocia a infecciones graves de repetición incluidas neumonías, meningitis, bacteriemias. ."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-75",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 76,
+      "stem": "Señale la asociación incorrecta:",
+      "options": {
+        "A": "Deficiencia de FOXN1: aplasia tímica con desarrollo defectuoso células T.",
+        "B": "Disgenesia reticular: disminución células T, B y células mielocíticas.",
+        "C": "Deficiencia de cadenas TCR: ausencia de células Tαβ, células Tγδ normales, infecciones recurrentes y autoinmunidad.",
+        "D": "El déficit de ADA: progresivo descenso de linfocitos T y B, con disminución de IG séricas y ascenso de células NK."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-76",
+      "topic": "Común"
+    },
+    {
+      "number": 77,
+      "stem": "Con respecto a los procesos que ocurren cuando las células se infectan por un patógeno, señale la incorrecta:",
+      "options": {
+        "A": "Las células «presentan» en su superficie epítopos lineales de los agentes infecciosos unidos al HLA-I para alertar de la infección.",
+        "B": "Los linfocitos T CD8+ citotóxicos reconocen los epítopos específicos unidos al HLA-I, desencadenando una respuesta citotóxica que conduce a la muerte de la célula infectada.",
+        "C": "Las células presentadoras de antígenos son capaces de fagocitar y presentar los epítopos unidos a las moléculas HLA de clase II (HLA-II) a los linfocitos T CD4+.",
+        "D": "Las respuestas Th1 favorecen el desarrollo de una respuesta preferentemente humoral, mientras que las respuestas Th2 favorecen la respuesta inmunitaria celular. 19"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-77",
+      "topic": "Común"
+    },
+    {
+      "number": 78,
+      "stem": "En la evaluación inicial en un paciente con sospecha de inmunodeficiencia, señale la falsa:",
+      "options": {
+        "A": "Precisa evaluación cuidadosa de la anamnesis y la exploración física del paciente, con pruebas de laboratorio iniciales básicas.",
+        "B": "La anamnesis debe incluir: número y tipo de infecciones, antecedentes familiares, edad de inicio y sexo y exposición medioambiental a infecciones.",
+        "C": "La valoración general de la inmunidad incluiría: hemograma, concentración inmunoglobulinas, títulos de anticuerpos basales frente a microorganismos de vacunas.",
+        "D": "En la evaluación inicial se debe incluir estudio de todos los componentes principales del sistema inmunitario."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-78",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 79,
+      "stem": "Para evaluar adecuadamente la función de los linfocitos B, debe medirse la producción de anticuerpos específicos mediante las siguientes pruebas, señale la incorrecta:",
+      "options": {
+        "A": "Medición de isohemoaglutininas: títulos indetectables en menores de un año se asociacian a inmunodeficiencias humorales.",
+        "B": "La producción de anticuerpos IgG específicos puede medirse después de la vacunación con antígenos proteínicos, toxoides y polisacáridos.",
+        "C": "La respuesta a la vacuna no conjugada del neumococo (23-valente de polisacáridos antineumocócica) se considera menos dependiente de los linfocitos T y menos duradera que la vacuna conjugada.",
+        "D": "Los pacientes con concentraciones normales de Ig y de subclases de Ig pueden presentar respuestas deficientes de anticuerpos dependientes de los antígenos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-79",
+      "topic": "Común"
+    },
+    {
+      "number": 80,
+      "stem": "En la evaluación de la inmunidad celular:",
+      "options": {
+        "A": "La interpretación del fenotipado de los linfocitos no depende del estado clínico del paciente.",
+        "B": "Las células NK se identifican con un mAb contra CD19 y CD20.",
+        "C": "La cuantificación de los subgrupos de linfocitos B y T limita el diagnóstico diferencial y aporta pruebas del eventual diagnóstico de inmunodeficiencia combinada, celular o de anticuerpos.",
+        "D": "La proporción de linfocitos B con cambio de clase tiene un valor predictivo en las complicaciones infecciosas en la inmunodeficiencia común variable. 20"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "valencia2022-80",
+      "topic": "Común"
+    }
+  ],
+  "cases": [],
+  "key_status": "definitiva",
+  "key_source": "Valencia 2022 plantilla DEFINITIVA.pdf"
+}

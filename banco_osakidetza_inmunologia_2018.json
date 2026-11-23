@@ -1,0 +1,1878 @@
+{
+  "exam": "Osakidetza FEA Inmunología 2018",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "LOS LINFOCITOS T PUEDEN EXPRESAR EL RECEPTOR DE IL-7(CD 127). EN RELACIÓN A ESTA EXPRESIÓN, ES CIERTO QUE:",
+      "options": {
+        "A": "Los linfocitos T efectores presentan una expresión alta del receptor de IL-7.",
+        "B": "Los linfocitos T de memoria presentan una expresión alta del receptor de IL-7.",
+        "C": "Los linfocitos T vírgenes presentan una expresión moderadamente alta del receptor de IL-7.",
+        "D": "b) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-1",
+      "topic": "Común"
+    },
+    {
+      "number": 2,
+      "stem": "¿QUE DEFICIENCIA DEL COMPLEMENTO HAY QUE SOSPECHAR EN UN PACIENTE DE 14 AÑOS CON MENINGITIS POR MENINGOCOCO NO B SEROGRUPO Y?",
+      "options": {
+        "A": "Deficiencia de C2 del complemento.",
+        "B": "Deficiencia de C9.",
+        "C": "Deficiencia de C5.",
+        "D": "Deficiencia de Properdina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-2",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 3,
+      "stem": "LOS ANTICUERPOS ANTI GM-CSF SE PUEDEN PRESENTAR CON MAYOR FRECUENCIA EN:",
+      "options": {
+        "A": "Polimiositis/Dermatomiositis.",
+        "B": "Proteinosis alveolar pulmonar.",
+        "C": "Enfermedad de Churg Strauss.",
+        "D": "Artritis reumatoidea."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-3",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 4,
+      "stem": "LAS SELECTINAS SON MOLÉCULAS DE ADHESIÓN QUE MEDIAN EL PASO INICIAL DE ADHESIÓN DE LOS LEUCOCITOS CIRCULANTES A LAS CÉLULAS ENDOTELIALES. EN RELACIÓN A LAS SELECTINAS, SEÑALE LA RESPUESTA CORRECTA.",
+      "options": {
+        "A": "La selectina P responde a la histamina de los mastocitos y la trombina generada durante la coagulación.",
+        "B": "La selectina E responde a la histamina de los mastocitos y la trombina generada durante la coagulación.",
+        "C": "La selectina L se expresa en las células endoteliales en respuesta a la histamina y la trombina.",
+        "D": "a) y b) son ciertas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-4",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 5,
+      "stem": "LAS INTEGRINAS SON PROTEÍNAS QUE MEDIAN LA ADHESIÓN DE UNAS CÉLULAS CON OTRAS CÉLULAS O A LA MATRIZ EXTRACELULAR. EN RELACIÓN A LAS INTEGRINAS, ES CIERTO QUE:",
+      "options": {
+        "A": "MAC-1 se expresa en el endotelio cuando se activa con citocinas.",
+        "B": "El ligando de LFA-1: ICAM-2 se expresa en los linfocitos.",
+        "C": "Los dominios citoplásmicos de las integrinas interaccionan con componentes del citoesqueleto.",
+        "D": "b) y c) son correctas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-5",
+      "topic": "Común"
+    },
+    {
+      "number": 6,
+      "stem": "EN RELACIÓN CON LAS INTEGRINAS, ES CIERTO QUE:",
+      "options": {
+        "A": "Están compuestas por dos cadenas polipeptídicas unidas de forma NO covalente.",
+        "B": "NO interaccionan con componentes del citoesqueleto.",
+        "C": "Se expresan mayoritariamente en células del endotelio.",
+        "D": "Las familias principales se han definido por la composición de los aminoácidos cisteina."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-6",
+      "topic": "Común"
+    },
+    {
+      "number": 7,
+      "stem": "LAS QUIMIOCINAS SON UNA GRAN FAMILIA DE CITOCINAS QUE ESTIMULAN EL MOVIMIENTO Y REGULAN LA MIGRACIÓN DEL LEUCOCITO DESDE LA SANGRE A LOS TEJIDOS. EN CUANTO A SU ESTRUCTURA Y CLASIFICACIÓN, SEÑALE LA RESPUESTA CORRECTA.",
+      "options": {
+        "A": "Las dos principales familias son Quimiocina C y Quimiocina CX3C.",
+        "B": "El reclutamiento de monocitos está mediado sobre todo por las quimiocinas CXC.",
+        "C": "El reclutamiento de neutrófilos está mediado sobre todo por las quimiocinas CC.",
+        "D": "El reclutamiento de linfocitos está mediado sobre todo por quimiocinas CXC y CC."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-7",
+      "topic": "Común"
+    },
+    {
+      "number": 8,
+      "stem": "¿CUAL DE LOS ENUNCIADOS SIGUIENTES DE LAS ACCIONES DE LAS QUIMIOCINAS ES CORRECTO?",
+      "options": {
+        "A": "Son necesarias para la migración de las células dendríticas desde los lugares de infección a los ganglios linfáticos.",
+        "B": "Las quimiocinas en la inflamación disminuyen la adhesión de los leucocitos al endotelio.",
+        "C": "En la quimiocinesis establecen un gradiente de concentración negativo hacia su lugar de producción.",
+        "D": "Las quimiocinas NO participan en el desarrollo de los órganos linfáticos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-8",
+      "topic": "Común"
+    },
+    {
+      "number": 9,
+      "stem": "EN RELACIÓN A LA MIGRACIÓN DE LOS LINFOCITOS T VÍRGENES A LOS GANGLIOS LINFÁTICOS, SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "CCL19 activa las integrinas del linfocito T virgen a un estado de afinidad alta.",
+        "B": "CCL21 activa las integrinas del linfocito T virgen a un estado de afinidad alta.",
+        "C": "El 1- fosfato de esfingosina es una sustancia quimiotáctica que participa en la migración del linfocito T virgen a los ganglios linfáticos.",
+        "D": "La adhesión firme de los linfocitos T virgen a las células del HEV está mediada sobre todo por LFA-1."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-9",
+      "topic": "Común"
+    },
+    {
+      "number": 10,
+      "stem": "LOS TLR SON RECEPTORES CELULARES PARA EL RECONOCIMIENTO DEL PATRÓN DE LA INMUNIDAD INNATA. SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "Los TLR en sus colas citoplásmicas presentan un dominio TIR.",
+        "B": "Los dominios TIR también se encuentran en las colas citoplásmicas de los receptores de IL-1 e IL-18.",
+        "C": "Las especificidades de los TLR residen en módulos extracelulares ricos en leucina.",
+        "D": "Las moléculas accesorias tipo MD2 NO influyen en las especificidades de los TLR."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-10",
+      "topic": "Común"
+    },
+    {
+      "number": 11,
+      "stem": "SEÑALE CUAL DE LAS SIGUIENTES AFIRMACIONES ES CORRECTA EN RELACIÓN A LA LOCALIZACIÓN Y ESPECIFICIDADES DE LOS TLR.",
+      "options": {
+        "A": "TLR7: Superficie celular y ARN unicatenario.",
+        "B": "TLR5: Endosomas y Flagelina bacteriana.",
+        "C": "TLR3: Endosomas y ARN bicatenario.",
+        "D": "TLR2: Superficie celular y ARN unicatenario."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-11",
+      "topic": "Común"
+    },
+    {
+      "number": 12,
+      "stem": "¿CUÁL O CUALES DE LOS GRUPOS CELULARES SIGUIENTES PRODUCEN LAS DEFENSINAS?",
+      "options": {
+        "A": "Las células epiteliales de las superficies de mucosas.",
+        "B": "Los linfocitos T cooperadores.",
+        "C": "Los linfocitos T citotóxicos.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-12",
+      "topic": "Común"
+    },
+    {
+      "number": 13,
+      "stem": "LAS CÉLULAS LINFOCÍTICAS INNATAS SON CÉLULAS QUE REALIZAN DIVERSAS FUNCIONES ANTIMICROBIANAS. SEÑALE CUAL ES LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "Su precursor en la médula ósea se identifica por la expresión del factor de transcripción Id2.",
+        "B": "Su diferenciación depende de IL-7.",
+        "C": "La diferenciación también puede depender de IL-15.",
+        "D": "Para realizar sus funciones necesitan diferenciación y expansión clonal."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-13",
+      "topic": "Común"
+    },
+    {
+      "number": 14,
+      "stem": "¿CUAL O CUÁLES DE LOS SIGUIENTES SON RECEPTORES INHIBIDORES DE LOS LINFOCITOS NK?",
+      "options": {
+        "A": "CD16.",
+        "B": "El heterodímero NKG2A/CD9.",
+        "C": "NKG2D.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": null,
+      "type": "theory",
+      "reserve": false,
+      "annulled": true,
+      "id": "osakidetza2018-14",
+      "topic": "Común"
+    },
+    {
+      "number": 15,
+      "stem": "¿CUAL O CUALES DE LAS SIGUIENTES CITOCINAS PUEDE ESTIMULAR LA SECRECIÓN DE IFN-Y POR EL LINFOCITO NK INDEPENDIENTEMENTE DE LOS RECEPTORES ACTIVADORES?",
+      "options": {
+        "A": "Interferones de tipo I.",
+        "B": "IL-15.",
+        "C": "IL-18.",
+        "D": "Todas son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-15",
+      "topic": "Común"
+    },
+    {
+      "number": 16,
+      "stem": "PENTRAXINA 3 ES UNA PROTEÍNA PLASMÁTICA QUE PARTICIPA EN LA INMUNIDAD INNATA. SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "La producen las células dendríticas en respuesta a ligandos de TLR y citocinas inflamatorias.",
+        "B": "La producen las células endoteliales en respuesta a ligandos de TLR y citocinas inflamatorias.",
+        "C": "La producen los macrófagos en respuesta a ligandos de TLR y citocinas inflamatorias.",
+        "D": "Es un reactante de fase aguda."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-16",
+      "topic": "Común"
+    },
+    {
+      "number": 17,
+      "stem": "EL RECEPTOR PARA LA IL-6 ACTIVA EL FACTOR DE TRANSCRIPCIÓN:",
+      "options": {
+        "A": "STAT3.",
+        "B": "STAT4.",
+        "C": "NF-ĸB.",
+        "D": "NF-ĸB y AP-1."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-17",
+      "topic": "Común"
+    },
+    {
+      "number": 18,
+      "stem": "LOS MACRÓFAGOS Y LOS NEUTRÓFILOS CONVIERTEN EL OXÍGENO MOLECULAR EN ESPECIES REACTIVAS DE OXÍGENO (ROS) QUE SON SUSTANCIAS OXIDANTES MUY REACTIVAS QUE DESTRUYEN LOS MICROBIOS. EL PRINCIPAL SISTEMA GENERADOR DE RADICALES LIBRES ES EL SISTEMA DE LA OXIDASA DEL FAGOCITO. NO ES FUNCIÓN DEL SISTEMA DE LA OXIDASA DEL FAGOCITO:",
+      "options": {
+        "A": "Generar óxido nítrico.",
+        "B": "Aumentar el pH de la vacuola fagocítica.",
+        "C": "Aumentar la osmolaridad de la vacuola fagocítica.",
+        "D": "Producir radicales de superóxido."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-18",
+      "topic": "Común"
+    },
+    {
+      "number": 19,
+      "stem": "LAS REGIONES CARBOXILO TERMINAL CONSTANTES (C) DE LOS DOMINIOS DE INMUNOGLOBULINAS ESTÁN SEPARADAS DE LA REGIÓN DE UNIÓN AL ANTÍGENO Y NO PARTICIPAN EN EL RECONOCIMIENTO DEL ANTÍGENO. SEÑALE LA RESPUESTA FALSA.",
+      "options": {
+        "A": "Las regiones C de la cadena pesada pueden interactuar con otras células y con otras moléculas efectoras del sistema inmune.",
+        "B": "Las cadenas ligeras ĸ y λ se distinguen por sus regiones constantes (C) carboxilo terminales.",
+        "C": "Las regiones C de la cadena ligera NO se unen directamente a las membranas celulares.",
+        "D": "Las regiones C de la cadena ligera participan en las funciones efectoras."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-19",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 20,
+      "stem": "EN LOS PACIENTES CON INMUNODEFICIENCIA COMÚN VARIABLE, ¿CON CUÁL O CUALES DE LAS SIGUIENTES COMPLICACIONES SE RELACIONA EL HALLAZGO DE LINFOCITOS T <200/UL?",
+      "options": {
+        "A": "Enfermedad inflamatoria intestinal (Pseudo Crohn).",
+        "B": "Enfermedades autoinmunes tipo Lupus Eritematoso Sistémico (LES), Artritis Reumatoidea, Síndrome de Sjogren.",
+        "C": "Infecciones oportunistas e Inmunodeficiencia combinada de inicio tardío.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-20",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 21,
+      "stem": "EN EL TRASPLANTE DE MÉDULA ÓSEA, LA INCOMPATIBILIDAD EN LOS LOCUS HLA-C Y HLA-DP ENTRE DONANTE Y RECEPTOR SE RELACIONA CON:",
+      "options": {
+        "A": "Que incrementa el riesgo de fallo de injerto.",
+        "B": "Que incrementa el riesgo de la enfermedad injerto contra huésped.",
+        "C": "El incremento de la reacción Injerto contra leucemia.",
+        "D": "a) y b) son ciertas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-21",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 22,
+      "stem": "UNA DE LAS CARACTERÍSTICAS SIGUIENTES NO ES CONSTITUTIVA DE LAS CÉLULAS DENDRÍTICAS. SEÑÁLELA.",
+      "options": {
+        "A": "Las principales citocinas producidas del subgrupo identificado por la expresión de BCDA-2 es el IFN del tipo I.",
+        "B": "La principal función del subgrupo identificado por la expresión de BCDA-3 es la captura y presentación de antígenos sobre todo a los linfocitos CD4.",
+        "C": "El subgrupo identificado por la expresión de BCDA-3 expresa los TLR 3 y 11.",
+        "D": "Las principales citocinas producidas del subgrupo identificado por la expresión de BCDA-1 son IL-12, IL-23, TNF, IL-6."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-22",
+      "topic": "Común"
+    },
+    {
+      "number": 23,
+      "stem": "UNA DE LAS SIGUIENTES CARACTERÍSTICAS NO ES PROPIA DE LA CÉLULA DENDRÍTICA MADURA. ¿CUÁL?",
+      "options": {
+        "A": "Expresión aumentada de moléculas implicadas en la activación del linfocito T.",
+        "B": "Expresión aumentada de receptores para el Fc y receptores de manosa.",
+        "C": "Aumento del número de moléculas de HLA de superficie.",
+        "D": "Aumento de la semivida de las moléculas de HLA de clase II."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-23",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 24,
+      "stem": "LA EXPRESIÓN DE MOLÉCULAS DE MHC ESTÁ INFLUENCIADA POR CITOCINAS PRODUCIDAS EN LA RESPUESTA INMUNITARIA INNATA Y ADAPTATIVA. SEÑALE LA RESPUESTA FALSA.",
+      "options": {
+        "A": "IFN-y puede aumentar la expresión de moléculas de MHC de clase II en las células endoteliales vasculares y en otros tipos celulares NO inmunitarias.",
+        "B": "IFN-y es la principal citocina implicada en la expresión de moléculas de MHC de clase II en APC.",
+        "C": "La expresión de moléculas de MHC de clase II aumenta en respuesta a señales producidas por los receptores de tipo Toll en respuesta a los componentes microbianos.",
+        "D": "La expresión de moléculas de MHC de clase I aumenta con los interferones IFN-α y IFN-β pero NO con IFN-y."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-24",
+      "topic": "Común"
+    },
+    {
+      "number": 25,
+      "stem": "ENTRE LAS CARACTERÍSTICAS DE LAS MOLÉCULAS DE LAS CLASES I Y II, UNO DE LOS SIGUIENTES ENUNCIADOS ES FALSO. SEÑÁLELO.",
+      "options": {
+        "A": "En las moléculas de clase I los aminoácidos polimórficos están localizados en los dominios α1 y α2.",
+        "B": "HLA-C está formada por una cadena polipeptídica α y una cadena polipeptídica β.",
+        "C": "CD8 se une principalmente al dominio α3.",
+        "D": "El tamaño de la hendidura de MHC de clase II acomoda péptidos de 10 – 30 aminoácidos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-25",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 26,
+      "stem": "EN LA VÍA DE CLASE I DEL MHC PARA EL PROCESAMIENTO Y PRESENTACIÓN DE PROTEÍNAS CITOSÓLICAS ES CIERTO QUE:",
+      "options": {
+        "A": "Las proteínas de los anillos α del proteasoma externos son estructurales y poseen actividad catalítica.",
+        "B": "La calnexina interviene en el plegado adecuado de la cadena α naciente de la molécula de clase I del MHC.",
+        "C": "Las moléculas de MHC de clase I cargadas con el péptido aumentan la afinidad con la tapasina.",
+        "D": "La asociación entre TAP y la tapasina tiene lugar en el aparato de Golgi."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-26",
+      "topic": "Común"
+    },
+    {
+      "number": 27,
+      "stem": "EN LA VÍA DE CLASE II DEL MHC PARA EL PROCESAMIENTO Y PRESENTACIÓN DE PROTEÍNAS VESICULARES, ES FALSO QUE:",
+      "options": {
+        "A": "La calnexina colabora en el ensamblaje y plegado de los dímeros de clase II nacientes.",
+        "B": "Las moléculas de HLA-DM no se expresan en la superficie celular y son polimórficas.",
+        "C": "La cadena invariante promueve el plegado y ensamblaje de moléculas de MHC de clase II.",
+        "D": "CLIP, el péptido invariante de clase II, tiene 24 aminoácidos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-27",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 28,
+      "stem": "EN LA FUNCIÓN DE LOS CORRECEPTORES CD4 Y CD8 EN LA ACTIVACIÓN DEL LINFOCITO T, SEÑALE LA RESPUESTA CORRECTA.",
+      "options": {
+        "A": "Las colas citoplásmicas de CD4 y CD8 se unen a la cinasa Lck de la familia Syk.",
+        "B": "El CD4 tiene una función de transducción de la señal por el complejo TCR.",
+        "C": "El dominio Ig del CD8 se une sobre todo al dominio α1 NO polimórfico de las moléculas de clase I.",
+        "D": "Algunos linfocitos T expresan homodímeros αα del CD8 y pueden tener funciones inhibidoras."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-28",
+      "topic": "Común"
+    },
+    {
+      "number": 29,
+      "stem": "¿CUÁL DE LAS SIGUIENTES NO FORMA PARTE DE LA REGIÓN C-SMAC DE LA SINAPSIS INMUNITARIA?",
+      "options": {
+        "A": "CD 28.",
+        "B": "Integrinas.",
+        "C": "PKC-θ.",
+        "D": "CD8."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-29",
+      "topic": "Común"
+    },
+    {
+      "number": 30,
+      "stem": "¿CUAL DE LOS SIGUIENTES ENZIMAS PRODUCE UN AUMENTO RÁPIDO DEL CALCIO LIBRE CITOSÓLICO EN LAS VÍAS DE TRANSMISIÓN DE SEÑALES DEL LINFOCITO T?",
+      "options": {
+        "A": "Fosfolipasa C.",
+        "B": "IP3.",
+        "C": "Calcineurina.",
+        "D": "Diacilglicerol."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-30",
+      "topic": "Común"
+    },
+    {
+      "number": 31,
+      "stem": "EN EL INICIO DE LA SEÑAL POR EL RECEPTOR DEL LINFOCITO B Y EN LAS FUNCIONES DEL RECEPTOR DEL COMPLEMENTO CR2/CD21 COMO CORRECEPTOR DEL LINFOCITO B, ES CIERTO QUE:",
+      "options": {
+        "A": "El complejo del correceptor del linfocito B lo forman C3d-CD19-CD81.",
+        "B": "La fosforilación de la cola de CD19 da lugar a un reclutamiento de Lyn, una cinasa de la familia Sy.",
+        "C": "La fosforilación de CD19 activa PI3-cinasa que es necesaria para la activación de Btk.",
+        "D": "Los antígenos monovalentes NO necesitan una señal adicional de los linfocitos T para activar el BCR."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-31",
+      "topic": "Común"
+    },
+    {
+      "number": 32,
+      "stem": "¿CUAL ES LA “FAMILIA DE RECEPTOR” PARA CITOCINAS DE IL-18?",
+      "options": {
+        "A": "Familia del receptor para la IL-1.",
+        "B": "Receptores de citocinas del tipo I.",
+        "C": "Receptores de citocinas del tipo II.",
+        "D": "Familia del receptor para el TNF."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-32",
+      "topic": "Común"
+    },
+    {
+      "number": 33,
+      "stem": "EN LOS MECANISMOS DE RECOMBINACIÓN V(D)J DE GENES DE IG Y DEL TCR, ES CIERTO QUE:",
+      "options": {
+        "A": "La proteína Rag-2 reconoce la secuencia de ADN que hay en la unión entre un heptámero y un segmento codificador y la escinde.",
+        "B": "La unión de los extremos rotos procesados está mediada por la ADN ligasa IV y XRCC4.",
+        "C": "Artemisa es una endonucleasa que añade bases a los extremos rotos del DNA.",
+        "D": "Rag-1 y Rag-2 mantienen los extremos de horquilla y los extremos romos separados antes de la modificación de los extremos codificadores y del proceso de ligadura."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-33",
+      "topic": "Común"
+    },
+    {
+      "number": 34,
+      "stem": "NO INTERVIENE EN EL PROCESO DE GENERACIÓN DE DIVERSIDAD EN LA UNIÓN EN LOS LINFOCITOS T Y B:",
+      "options": {
+        "A": "Enzima TDT.",
+        "B": "DNA-PK.",
+        "C": "Nucleótidos P.",
+        "D": "Nucleótidos N."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-34",
+      "topic": "Común"
+    },
+    {
+      "number": 35,
+      "stem": "EN EL DESARROLLO DEL LINFOCITO B, ES CIERTO QUE:",
+      "options": {
+        "A": "Solo la mitad de los prolinfocitos B reordenan de una forma productiva IgH y sintetizan la cadena µ.",
+        "B": "La enzima TDT se expresa de forma más abundante en el estadio pre B.",
+        "C": "Los prelinfocitos B expresan la proteína µ.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-35",
+      "topic": "Común"
+    },
+    {
+      "number": 36,
+      "stem": "SEÑALE LA RESPUESTA CORRECTA. EN LOS PROCESOS DE LOS LINFOCITOS B INMADUROS:",
+      "options": {
+        "A": "La recombinación V(D)J de las cadenas ligeras ocurre de una forma similar a la recombinación de las cadenas pesadas.",
+        "B": "Los genes de la cadena ligera λ se reordenan cuando los receptores de Ig que expresan ĸ son autorreactivos.",
+        "C": "Los linfocitos B inmaduros pueden proliferar.",
+        "D": "Tienen una expresión alta de IgM."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-36",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 37,
+      "stem": "EL MOVIMIENTO DE CÉLULAS AL TIMO Y A SU TRAVÉS ESTÁ DIRIGIDO POR QUIMIOCINAS. EN RELACIÓN CON ELLO, ES CIERTO QUE:",
+      "options": {
+        "A": "Los progenitores de los timocitos expresan CCR7 que se une a CCL21 y CCL19.",
+        "B": "La quimiocina CCL25 que es reconocida por CCR9 media el movimiento de los linfocitos T de la corteza a la médula.",
+        "C": "Los linfocitos T salen de la médula del timo siguiendo un gradiente de 1-fosfato de esfingosina.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-37",
+      "topic": "Común"
+    },
+    {
+      "number": 38,
+      "stem": "EL RECEPTOR DEL PRELINFOCITO T TIENE UNA DE LAS SIGUIENTES CARACTERÍSTICAS. ¿CUÁL?",
+      "options": {
+        "A": "Estimula la recombinación del gen de la cadena β.",
+        "B": "Inhibe la recombinación de la cadena α.",
+        "C": "Expresa sólo uno de los dos alelos heredados de la cadena β.",
+        "D": "El preTCR está formado por la cadena β, pre Tα y CD3."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-38",
+      "topic": "Común"
+    },
+    {
+      "number": 39,
+      "stem": "UNA MOLECULA QUE SE EXPRESA CONSTITUTIVAMENTE EN MAS DEL 90% DE LOS LINFOCITOS CD4, EN EL50 % DE LOS CD8 EN LOS SERES HUMANOS Y EN TODOS LOS LINFOCITOS T VIRGENES EN LOS RATONES. SU ESTRUCTURA ES UN HOMODÍMERO UNIDO POR ENLACES DISULFURO, CADA SUBUNIDAD TIENE UN SOLO DOMINIO EXTRACELULAR DE IG. ¿A CUAL DE LOS SIGUIENTES COESTIMULADORES DEL LINFOCITO CORRESPONDE ESTA MOLÉCULA?",
+      "options": {
+        "A": "ICOS.",
+        "B": "CTLA-4.",
+        "C": "CD28.",
+        "D": "PD-1."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-39",
+      "topic": "Común"
+    },
+    {
+      "number": 40,
+      "stem": "LA ACTIVACIÓN DEL LINFOCITO T ESTÁ INFLUIDA POR LA UNIÓN DE LOS LIGANDOS A LOS RECEPTORES ACTIVADORES E INHIBIDORES DE LA FAMILIA DEL CD28. SEÑALE CUAL DE ESTAS INTERACCIONES ES CRUCIAL PARA LAS RESPUESTAS DE ANTICUERPOS DEPENDIENTES DEL LINFOCITO T COOPERADOR.",
+      "options": {
+        "A": "CD28:B7.",
+        "B": "CTLA-4:B7.",
+        "C": "PD1:PD-L.",
+        "D": "ICOS:ICOS-L."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-40",
+      "topic": "Común"
+    },
+    {
+      "number": 41,
+      "stem": "¿CUAL DE LOS SIGUIENTES ENUNCIADOS ES CORRECTO EN RELACIÓN A LAS PROPIEDADES DE LOS LINFOCITOS T DE MEMORIA?",
+      "options": {
+        "A": "El número de linfocitos T vírgenes frente a cualquier antígeno es superior al número de linfocitos T de memoria frente al mismo antígeno.",
+        "B": "Los linfocitos T de memoria centrales expresan CCR7 y selectina L y se alojan sobre todo en los ganglios linfáticos.",
+        "C": "Los linfocitos T de memoria efectores expresan CCR7 y selectina L y se alojan especialmente en las mucosas.",
+        "D": "b) y c) son ciertos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-41",
+      "topic": "Común"
+    },
+    {
+      "number": 42,
+      "stem": "LOS SUBGRUPOS DE LINFOCITOS T TIENEN DIFERENTES PATRONES DE ALOJAMIENTO, DEFINIDOS EN GRAN PARTE POR LOS RECEPTORES DE QUIMIOCINAS Y MOLÉCULAS DE ADHESIÓN QUE EXPRESAN. ¿CUAL DE LOS SIGUIENTES SUBGRUPOS EXPRESA CANTIDADES ALTAS DE LIGANDOS PARA SELECTINA E Y SELECTINA P?",
+      "options": {
+        "A": "TH 1.",
+        "B": "TH 2.",
+        "C": "TH 17.",
+        "D": "TH 22."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-42",
+      "topic": "Común"
+    },
+    {
+      "number": 43,
+      "stem": "LOS SUBGRUPOS DE LINFOCITOS T TIENEN DIFERENTES PATRONES DE ALOJAMIENTO, DEFINIDOS EN GRAN PARTE POR LOS RECEPTORES DE QUIMIOCINAS Y MOLÉCULAS DE ADHESIÓN QUE EXPRESAN. ¿CUAL DE LOS SIGUIENTES SUBGRUPOS EXPRESA CCR6 QUE SE UNE A LA QUIMIOCINA CCL20?",
+      "options": {
+        "A": "TH 1.",
+        "B": "TH 2.",
+        "C": "TH 17.",
+        "D": "TH 22."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-43",
+      "topic": "Común"
+    },
+    {
+      "number": 44,
+      "stem": "¿QUE SUBGRUPO DE LINFOCITOS T INTERVIENE DIRECTAMENTE O INDIRECTAMENTE MEDIANTE CITOCINAS EN UN AUMENTO DE PRODUCCIÓN DE MOCO POR LAS CÉLULAS EPITELIALES INTESTINALES?",
+      "options": {
+        "A": "TH 1.",
+        "B": "TH 2.",
+        "C": "TH 17.",
+        "D": "Tyδ."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-44",
+      "topic": "Común"
+    },
+    {
+      "number": 45,
+      "stem": "¿CUAL DE LAS CITOCINAS SIGUIENTES ES IMPORTANTE PARA LA SUPERVIVENCIA DE LOS LINFOCITOS CD8 DE MEMORIA?",
+      "options": {
+        "A": "IL-2.",
+        "B": "IL-12 e IFN tipo I.",
+        "C": "IL-15.",
+        "D": "IL-21."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-45",
+      "topic": "Común"
+    },
+    {
+      "number": 46,
+      "stem": "ENTRE LAS PRINCIPALES PROTEÍNAS CITOTÓXICAS CONTENIDAS EN LOS GRÁNULOS DE LOS CTL HAY UNA QUE ESCINDE LAS PROTEÍNAS DESPUÉS DE LOS RESIDUOS DE ASPARTATO, QUE ACTIVA A CASPASA 3 Y AL MIEMBRO DE LA FAMILIA DE BCL-2 LLAMADO BID. ¿CUAL ES?",
+      "options": {
+        "A": "Granzima A.",
+        "B": "Granzima B.",
+        "C": "Granzima C.",
+        "D": "Perforina."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-46",
+      "topic": "Común"
+    },
+    {
+      "number": 47,
+      "stem": "EN LA SECUENCIA DE ACONTECIMIENTOS DURANTE LAS RESPUESTAS DE ANTICUERPOS DEPENDIENTES DEL LINFOCITO T, SE PRODUCEN UNA SERIE DE CAMBIOS PARA QUE LOS LINFOCITOS T Y B ESPECÍFICOS DEL MISMO ANTÍGENO INTERACTÚEN ENTRE SI. SEÑALE LA AFIRMACIÓN CORRECTA.",
+      "options": {
+        "A": "Los linfocitos T cooperadores aumentan la expresión de CCR7.",
+        "B": "Los linfocitos T cooperadores disminuyen la expresión de CXCR5.",
+        "C": "Los linfocitos B aumentan la expresión de CCR7.",
+        "D": "Los linfocitos B disminuyen la expresión de CXCR5."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-47",
+      "topic": "Común"
+    },
+    {
+      "number": 48,
+      "stem": "¿CUÁL DE LOS SIGUIENTES ELEMENTOS (CITOCINAS, MOLÉCULAS COESTIMULADORAS O FACTOR DE TRANSCRIPCIÓN) ES DEFINIDOR DE LOS LINFOCITOS T COOPERADORES FOLICULARES Y NECESARIO PARA EL DESARROLLO DEL CENTRO GERMINAL?",
+      "options": {
+        "A": "IL-21.",
+        "B": "ICOS.",
+        "C": "Bcl-6.",
+        "D": "IL-2."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-48",
+      "topic": "Común"
+    },
+    {
+      "number": 49,
+      "stem": "EN RELACIÓN A LOS PLASMABLASTOS, ES CIERTO QUE:",
+      "options": {
+        "A": "Son células plasmáticas de vida corta que se generan durante las respuestas independientes del linfocito T.",
+        "B": "Son células plasmáticas de vida corta que se generan durante las respuestas dependientes del linfocito T en los focos de linfocitos B extrafoliculares.",
+        "C": "Se encuentran sobre todo en la circulación sanguínea.",
+        "D": "Expresan CD20."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-49",
+      "topic": "Común"
+    },
+    {
+      "number": 50,
+      "stem": "ENTRE LOS RECEPTORES PARA EL FC DEL LEUCOCITO HAY UNO QUE ES UNA PROTEÍNA LIGADA AL GLUCOFOSFATIDILINOSITOL (GPI) EXPRESADO EN LOS NEUTRÓFILOS, NO MEDIA LA FAGOCITOSIS NI ACTIVA EL NEUTRÓFILO. ¿CUAL ES?",
+      "options": {
+        "A": "FcyRIIA.",
+        "B": "FcyRIIB.",
+        "C": "FcyRIIIA.",
+        "D": "FcyRIIIB."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-50",
+      "topic": "Común"
+    },
+    {
+      "number": 51,
+      "stem": "EN LA VÍA ALTERNATIVA DEL COMPLEMENTO, EL FACTOR QUE ESTABILIZA LAS C3 CONVERTASAS EN LA SUPERFICIE DE LOS MICROBIOS, PERO NO EN LAS CÉLULAS DEL ANFITRIÓN, ES:",
+      "options": {
+        "A": "Factor D.",
+        "B": "Properdina.",
+        "C": "Factor H.",
+        "D": "Factor I."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-51",
+      "topic": "Común"
+    },
+    {
+      "number": 52,
+      "stem": "¿QUE RECEPTOR PARA PROTEÍNAS DEL COMPLEMENTO ES UNA INTEGRINA QUE FUNCIONA COMO UN RECEPTOR PARA EL FRAGMENTO IC3B GENERADO POR LA PROTEÓLISIS DE C3B?",
+      "options": {
+        "A": "CR1.",
+        "B": "CR2.",
+        "C": "CR3.",
+        "D": "CR4."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-52",
+      "topic": "Común"
+    },
+    {
+      "number": 53,
+      "stem": "¿CUAL O CUÁLES DE LAS SIGUIENTES AFIRMACIONES ES/SON CIERTAS?",
+      "options": {
+        "A": "La anergia es la pérdida de respuestas de HTR a antígenos presentes de forma ubícua. Es una indicación de deficiencia en la función de los linfocitos T.",
+        "B": "Las células T reguladoras tienen una expresión disminuida del receptor de IL-2.",
+        "C": "La exposición de los linfocitos T CD4+ maduros a un antígeno sin coestimulación hace que los linfocitos T NO puedan responder a ese antígeno. Este fenómeno se llama anergia.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-53",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 54,
+      "stem": "¿QUE RECEPTOR PARA PROTEÍNAS DEL COMPLEMENTO PROMUEVE LA FAGOCITOSIS DE PARTÍCULAS DE C3B Y C4B Y LA ELIMINACIÓN DE INMUNOCOMPLEJOS DE LA CIRCULACIÓN?",
+      "options": {
+        "A": "CR1.",
+        "B": "CR2.",
+        "C": "CR3.",
+        "D": "CR4."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-54",
+      "topic": "Común"
+    },
+    {
+      "number": 55,
+      "stem": "EN LA NOMENCLATURA HLA ADOPTADA RECIENTEMENTE, EN EL EJEMPLO: HLA-A*01:02:03:04N, EL CAMPO 4 (EN EL EJEMPLO 04) SE UTILIZA PARA:",
+      "options": {
+        "A": "Informar del grupo alélico.",
+        "B": "Informar de la proteína HLA.",
+        "C": "Mostrar sustituciones sinónimas de ADN en la región codificante.",
+        "D": "Mostrar diferencias en regiones NO codificantes."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-55",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 56,
+      "stem": "¿CUÁL ES UN MONÓMERO DE CUATRO DOMINIOS EXTRACELULARES DE IG, UN DOMINIO TRANSMEMBRANA Y UNA COLA CITOPLÁSMICA QUE FACILITA LA PRODUCCIÓN DE SEÑALES POR EL TCR?",
+      "options": {
+        "A": "CD3.",
+        "B": "CD28.",
+        "C": "CD4.",
+        "D": "CD8."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-56",
+      "topic": "Común"
+    },
+    {
+      "number": 57,
+      "stem": "¿CUAL DE LOS SIGUIENTES ES NECESARIO PARA LA EXPRESIÓN DE GENES QUE CODIFICAN IL-2, IL-4, TNF Y OTRAS CITOCINAS? SE ACTIVA POR LA FOSFATASA CALCINEURINA DEPENDIENTE DEL CALCIO Y LA CALMODULINA.",
+      "options": {
+        "A": "NF-ĸB.",
+        "B": "NFAT.",
+        "C": "AP-1.",
+        "D": "Ras+GDP."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-57",
+      "topic": "Común"
+    },
+    {
+      "number": 58,
+      "stem": "¿CUALES DE LOS SIGUIENTES RECEPTORES SON DETECTORES CITOSÓLICOS DE ARN VÍRICO Y RESPONDEN A ÁCIDOS NUCLEICOS VÍRICOS INDUCIENDO LA PRODUCCIÓN DE INTERFERONES DEL TIPO I?",
+      "options": {
+        "A": "Subfamilia NLRP de receptores de tipo NOD.",
+        "B": "Receptores de tipo RIG.",
+        "C": "TLR 2.",
+        "D": "TLR 6."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-58",
+      "topic": "Común"
+    },
+    {
+      "number": 59,
+      "stem": "¿CUALES SON LOS RECEPTORES DE LA CÉLULA DENDRÍTICA QUE SIRVEN DE RECEPTORES PARA EL RECONOCIMIENTO DEL PATRÓN DURANTE DOS CICLOS VITALES DE LOS ORGANISMOS MICÓTICOS?",
+      "options": {
+        "A": "Receptores para el péptido formilado.",
+        "B": "Dectinas.",
+        "C": "Receptores de manosa.",
+        "D": "Receptores basurero."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-59",
+      "topic": "Común"
+    },
+    {
+      "number": 60,
+      "stem": "LA CAQUEXIA ESTÁ RELACIONADA CON LA PRODUCCIÓN DE:",
+      "options": {
+        "A": "TNF.",
+        "B": "IL-1.",
+        "C": "IL-6.",
+        "D": "b) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-60",
+      "topic": "Común"
+    },
+    {
+      "number": 61,
+      "stem": "EN LA INMUNIDAD INNATA DEL TUBO DIGESTIVO, LA UNIÓN DE LOS TLR A SUS LIGANDOS PRODUCE CAMBIOS EN EL EPITELIO INTESTINAL. SEÑALE LA OPCIÓN INCORRECTA.",
+      "options": {
+        "A": "Produce inflamación.",
+        "B": "Produce aumento de la función de barrera.",
+        "C": "Produce aumento de la motilidad intestinal.",
+        "D": "Produce proliferación del epitelio intestinal."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-61",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 62,
+      "stem": "UNO DE LOS SIGUIENTES ENUNCIADOS ES FALSO EN RELACIÓN A LA INMUNIDAD DEL TUBO DIGESTIVO. ¿CUÁL?",
+      "options": {
+        "A": "La principal forma de inmunidad adaptativa en el intestino es la inmunidad humoral dirigida contra los microbios de la luz intestinal.",
+        "B": "Las células dendríticas y macrófagos de la lámina propia tienen un fenotipo que les capacita para fagocitar y matar a los microbios y secretar citocinas proinflamatorias.",
+        "C": "Un mecanismo importante para controlar las respuestas en el intestino es la activación de los linfocitos T reg.",
+        "D": "La respuesta inmunitaria celular protectora dominante consta de linfocitos Th 17 efectores."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-62",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 63,
+      "stem": "LA INDUCCIÓN DE LAS MOLÉCULAS DE ALOJAMIENTO Α4Β7 Y CCR9 EN EL TUBO DIGESTIVO DEPENDE DE ÁCIDO RETINOICO. ¿CUAL DE LAS SIGUIENTES ESTIRPES CELULARES LO PRODUCE EN EL TUBO DIGESTIVO?",
+      "options": {
+        "A": "Linfocitos T efectores del GALT.",
+        "B": "Macrófagos de la lámina propia.",
+        "C": "Células dendríticas del GALT.",
+        "D": "Linfocitos B de las placas de Peyer."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-63",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 64,
+      "stem": "¿CUAL DE LOS SIGUIENTES AGENTES IMPLICADOS EN LA TOLERANCIA ES CLARAMENTE IMPORTANTE PARA TERMINAR LAS RESPUESTAS PERIFÉRICAS DE LOS LINFOCITOS EFECTORES, EN ESPECIAL LOS CD8+?",
+      "options": {
+        "A": "CTLA-4.",
+        "B": "PD-1.",
+        "C": "IL-10.",
+        "D": "TGF-β."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-64",
+      "topic": "Común"
+    },
+    {
+      "number": 65,
+      "stem": "LA SUPERVIVENCIA Y COMPETENCIA FUNCIONAL DE LOS LINFOCITOS T REGULADORES DEPENDE PRINCIPALMENTE DE:",
+      "options": {
+        "A": "Mecanismos cooperadores CD28-B7.",
+        "B": "IL-2.",
+        "C": "IL-10.",
+        "D": "TGF-β."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-65",
+      "topic": "Común"
+    },
+    {
+      "number": 66,
+      "stem": "EN RELACIÓN A LAS FUNCIONES DE TGF-Β, SEÑALE LA AFIRMACIÓN CORRECTA.",
+      "options": {
+        "A": "En presencia de IL-1 e IL- 6 promueve el desarrollo de linfocitos Th-17.",
+        "B": "Disminuye la angiogenia.",
+        "C": "Estimula el desarrollo de linfocitos T FoxP3+ centrales.",
+        "D": "Disminuye la síntesis de colágeno y la producción de enzimas modificadores de la matriz en macrófagos y fibroblastos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-66",
+      "topic": "Común"
+    },
+    {
+      "number": 67,
+      "stem": "EN LA ELIMINACIÓN PERIFÉRICA DE LINFOCITOS T MADUROS, ¿CUÁL DE LOS SIGUIENTES ENUNCIADOS ES FALSO?",
+      "options": {
+        "A": "La vía mitocondrial dependiente de Bim participa en la selección negativa de linfocitos T autorreactivos en el timo.",
+        "B": "En la vía del receptor mortal o extrínseca se activa la caspasa 9.",
+        "C": "Las proteínas de la familia Bcl-2 llamadas Bax y Bak son proapoptóticas.",
+        "D": "Los factores de crecimiento, entre otras señales, inducen la expresión de Bcl-2 y Bcl-XL."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-67",
+      "topic": "Común"
+    },
+    {
+      "number": 68,
+      "stem": "EL MECANISMO POR EL QUE SE CREA UN NUEVO RECEPTOR DEL LINFOCITO B CON UNA NUEVA ESPECIFICIDAD ES UN MECANISMO DE TOLERANCIA QUE SE PRODUCE:",
+      "options": {
+        "A": "Cuando los linfocitos B reconocen antígenos propios débilmente y NO entrecruzan muchos receptores para el antígeno.",
+        "B": "Cuando los linfocitos B reconocen antígenos propios que están presentes a una concentración alta y el antígeno se muestra de una forma multivalente.",
+        "C": "Cuando linfocitos B autorreactivos son estimulados repetidamente por antígenos propios y pierden la capacidad de respuesta ante una activación adicional.",
+        "D": "Cuando requieren cantidades elevadas de BAFF/BLys para su supervivencia."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-68",
+      "topic": "Común"
+    },
+    {
+      "number": 69,
+      "stem": "LA RAZÓN DE PROBABILIDAD O AUMENTO DE RIESGO DE LA PRESENCIA DEL HAPLOTIPO DRB1*0401-DQA1*0301-DQB1*0302 ES DE 8 EN:",
+      "options": {
+        "A": "Diabetes del tipo I.",
+        "B": "Artritis Reumatoidea (Anticuerpos anti péptido cíclico citrulinado positivos)",
+        "C": "Lupus eritematoso sistémico (LES).",
+        "D": "Esclerosis multiple."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-69",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 70,
+      "stem": "UN POLIMORFISMO EN UN GEN QUE SUSTITUYE UNA ALANINA POR UNA TREONINA EN LA POSICIÓN 300 SE ASOCIA A UNA DETERMINADA ENFERMEDAD AUTOINMUNE. POR ESTE POLIMORFISMO GENÉTICO SE PRODUCE UNA PÉRDIDA DE FUNCIÓN DE UNA DETERMINADA PROTEÍNA QUE ESTÁ IMPLICADA EN LA AUTOFAGIA, LA RESPUESTA CELULAR A LA INFECCIÓN, LA PRIVACIÓN DE NUTRIENTES Y OTRAS FORMAS DE ESTRÉS. SEÑALE LA RESPUESTA CORRECTA EN LA ASOCIACIÓN DEL GEN Y LA ENFERMEDAD.",
+      "options": {
+        "A": "ATG16 – Enfermedad Inflamatoria Intestinal.",
+        "B": "NOD2 – Enfermedad Inflamatoria Intestinal.",
+        "C": "PTPN22 – Artritis Reumatoide y Diabetes tipo I.",
+        "D": "IL-23R – Enfermedad inflamatoria Intestinal"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-70",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 71,
+      "stem": "ENTRE LOS MECANISMOS DE EVASIÓN INMUNITARIA DE LAS BACTERIAS EXTRACELULARES ESTA EL ÁCIDO SIÁLICO, QUE ES UN COMPONENTE DE LAS CÁPSULAS DE MUCHAS BACTERIAS GRAMPOSITIVAS Y NEGATIVAS. SEÑALE SU MECANISMO DE ACCIÓN.",
+      "options": {
+        "A": "Variación antigénica.",
+        "B": "Inhibición de la activación del complemento por la vía alternativa.",
+        "C": "Resistencia a la fagocitosis.",
+        "D": "Captación de especies reactivas del oxígeno."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-71",
+      "topic": "Común"
+    },
+    {
+      "number": 72,
+      "stem": "EN RELACIÓN A LAS VACUNAS, SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "La gran ventaja de las vacunas microbianas atenuadas es que desencadenan las respuestas inmunitarias innatas y adaptativas de la misma forma que lo haría el microorganismo patógeno.",
+        "B": "Las vacunas proteínicas purificadas estimulan la aparición de linfocitos T cooperadores y de respuestas de anticuerpos y generan una respuesta potente de Linfocitos T citotóxicos.",
+        "C": "Las vacunas de antígenos polisacárido bacterianos tienden a desencadenar respuestas de anticuerpos de afinidad baja.",
+        "D": "La principal preocupación de las vacunas víricas o bacterianas atenuadas es la seguridad."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-72",
+      "topic": "Común"
+    },
+    {
+      "number": 73,
+      "stem": "EN LA RESPUESTA INMUNITARIA ADAPTATIVA A LOS INJERTOS, SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "La descendencia de un cruce entre dos cepas endogámicas diferentes de animales NO rechazará injertos de cualquiera de sus progenitores.",
+        "B": "La respuesta a los antígenos de histocompatibilidad secundarios induce respuestas más débiles, más graduales o más lentas.",
+        "C": "Un injerto obtenido de la descendencia de dos cepas endogámicas diferentes de animales NO será rechazado por cualquiera de sus progenitores.",
+        "D": "Un injerto trasplantado entre dos sujetos con una composición génica idéntica es un injerto singénico."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-73",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 74,
+      "stem": "ENTRE LOS MECANISMOS DEL RECONOCIMIENTO DIRECTO E INDIRECTO DE LOS ALOANTÍGENOS POR LOS LINFOCITOS T, ES CIERTO QUE:",
+      "options": {
+        "A": "Los linfocitos T que se unen con fuerza a moléculas de HLA alógeno NO son eliminados en el timo.",
+        "B": "La mayoría de los linfocitos T que responden a una molécula de MHC alógena presentada de forma directa son linfocitos T vírgenes.",
+        "C": "La presentación indirecta puede dar lugar al alorreconocimiento por parte de los linfocitos T CD4+ y CD8+ del receptor.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-74",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 75,
+      "stem": "EN EL ESTUDIO HISTOLÓGICO DE ALOINJERTOS RENALES SE PRODUCEN INFILTRADOS DE LINFOCITOS Y MACRÓFAGOS. ESTOS INFILTRADOS PUEDEN AFECTAR A LOS TÚBULOS (TUBULITIS) CON NECROSIS TUBULAR ASOCIADA Y A LOS VASOS SANGUÍNEOS (ENDOTELITIS). ESTE RESULTADO HISTOLÓGICO SE PRODUCE EN:",
+      "options": {
+        "A": "Rechazo celular agudo.",
+        "B": "Rechazo crónico.",
+        "C": "Rechazo agudo mediado por anticuerpos.",
+        "D": "Vasculopatía del injerto."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-75",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 76,
+      "stem": "LOS TUMORES HUMANOS PUEDEN EXPRESAR CANTIDADES SUPERIORES A LO NORMAL DE GLUCOPROTEÍNAS DE MASA MOLECULAR ALTA QUE CONTIENEN NUMEROSAS CADENAS LATERALES GLUCÍDICAS CON ENLACES O SOBRE UN NÚCLEO POLIPÉPTÍDICO QUE PUEDEN SER MARCADORES DIAGNÓSTICOS Y DIANAS TERAPEÚTICAS. ESTAS GLUCOPROTEÍNAS SON:",
+      "options": {
+        "A": "Gangliósidos.",
+        "B": "Mucinas.",
+        "C": "Antígeno carcinoembrionario.",
+        "D": "α-fetoproteína."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-76",
+      "topic": "Común"
+    },
+    {
+      "number": 77,
+      "stem": "EN LOS MECANISMOS DE EVASIÓN DE RESPUESTA INMUNITARIA POR PARTE DE LOS TUMORES QUE ESTÁN MEDIADOS POR CÉLULAS, ES CIERTO QUE:",
+      "options": {
+        "A": "Las células supresoras mielocíticas estimulan las respuestas inmunitarias innatas al secretar IL-10.",
+        "B": "Las células supresoras mielocíticas reducen indirectamente las respuestas de linfocitos T antitumorales al inducir el desarrollo de linfocitos T reguladores.",
+        "C": "Los macrófagos asociados a tumores pueden promover el crecimiento y el carácter invasor del tumor al alterar el ambiente tisular y suprimir las respuestas del linfocito T.",
+        "D": "b) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-77",
+      "topic": "Común"
+    },
+    {
+      "number": 78,
+      "stem": "EL TRATAMIENTO CELULAR ADOPTIVO QUE USA LINFOCITOS T QUE EXPRESAN RECEPTORES QUIMÉRICOS PARA EL ANTÍGENO HA DEMOSTRADO SER ÚTIL EN EL TRATAMIENTO DE:",
+      "options": {
+        "A": "Melanoma.",
+        "B": "Carcinoma de pulmón de célula pequeña.",
+        "C": "Algunas neoplasias hematológicas.",
+        "D": "Carcinoma renal."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-78",
+      "topic": "Común"
+    },
+    {
+      "number": 79,
+      "stem": "EN LA PATOGENIA DE LAS ENFERMEDADES MEDIADAS POR INMUNOCOMPLEJOS, ¿CUAL DE LAS SIGUIENTES AFIRMACIONES ES FALSA?",
+      "options": {
+        "A": "Los complejos que contienen antígenos catiónicos se unen con avidez a los componentes de las membranas basales de carga negativa de los vasos sanguíneos.",
+        "B": "Los inmunocomplejos de pequeño tamaño se fagocitan con más facilidad que los inmunocomplejos grandes.",
+        "C": "Los inmunocomplejos depositados en las paredes vasculares y tejidos activan los leucocitos y los mastocitos para que secreten citocinas y mediadores vasoactivos.",
+        "D": "Los capilares de los glomérulos renales y de la sinovial son los lugares más frecuentes en que se depositan los inmunocomplejos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-79",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 80,
+      "stem": "EN LAS REACCIONES DE HIPERSENSIBILIDAD DE TIPO IV, ES CIERTO QUE:",
+      "options": {
+        "A": "En las reacciones de hipersensibilidad de tipo IV la IL-17 producida por los linfocitos Th17 promueve el reclutamiento de neutrófilos.",
+        "B": "En la lesión de hipersensibilidad de tipo retardado crónica la fibrina desempeña un papel fundamental.",
+        "C": "La hipersensibildad de tipo retardado crónica se produce por macrófagos activados.",
+        "D": "La induración, una característica diagnóstica de la HTR, es máxima a las 72 horas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-80",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 81,
+      "stem": "ENTRE LOS REQUERIMIENTOS PARA ASIGNAR MÁS DE UN LINAJE CELULAR A UNA POBLACIÓN BLÁSTICA, ¿CUAL DE LAS SIGUIENTES RESPUESTA ES FALSA?",
+      "options": {
+        "A": "Mieloperoxidasa positiva.",
+        "B": "CD3 de superficie positivo",
+        "C": "Expresión de CD19 fuerte o al menos uno de los siguientes marcadores positivos con expresión fuerte: CD79a, CD22c, CD10.",
+        "D": "Expresión débil de CD19 y al menos uno de los siguientes marcadores positivos con expresión fuerte: CD79a, CD2c, CD10."
+      },
+      "case_id": null,
+      "correct": null,
+      "type": "theory",
+      "reserve": false,
+      "annulled": true,
+      "id": "osakidetza2018-81",
+      "topic": "Común"
+    },
+    {
+      "number": 82,
+      "stem": "UN SINDROME LINFOPROLIFERATIVO EXPRESA LOS SIGUIENTES MARCADORES FENOTÍPICOS: EXPRESIÓN ELEVADA DE CD20, CD22, Y CD11C. RESTO DE MARCADORES: CD103+, CD25+, CD123+, T-BET+, ANNEXIN A1+, IG SUPERF K+L-, CD10-, CD5-. ¿CUAL DE LOS SIGUIENTES SÍNDROMES LINFOPROLIFERATIVOS PRESENTARÍA ESTE FENOTIPO?",
+      "options": {
+        "A": "Linfoma esplénico zona marginal.",
+        "B": "Tricoleucemia.",
+        "C": "Linfoma esplénico B.",
+        "D": "LLC-B."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-82",
+      "topic": "Común"
+    },
+    {
+      "number": 83,
+      "stem": "¿CUÁL DE LOS SIGUIENTES TRATAMIENTOS NO ESTÁ INDICADO EN EL TRATAMIENTO DE LA ESCLEROSIS MÚLTIPLE?",
+      "options": {
+        "A": "IFN-y.",
+        "B": "Anticuerpos monoclonal anti VLA-4.",
+        "C": "Bloqueantes de 1-fosfato de esfingosina.",
+        "D": "Anti CD20."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-83",
+      "topic": "Común"
+    },
+    {
+      "number": 84,
+      "stem": "EN RELACIÓN CON LA NATURALEZA Y MECANISMOS DE ACCIÓN DE LOS ALÉRGENOS, SEÑALE LA RESPUESTA FALSA.",
+      "options": {
+        "A": "Las respuestas anafilácticas a los alimentos suelen inducirlas pequeñas proteínas muy glicosiladas.",
+        "B": "Los alérgenos estimulan respuestas inmunitarias innatas importantes.",
+        "C": "Entre las características de los alérgenos están su masa molecular baja o media, estabilidad y elevada solubilidad en los líquidos corporales",
+        "D": "Los polisacáridos NO pueden provocar reacciones alérgicas salvo que se unan a proteínas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-84",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 85,
+      "stem": "EN LAS RESPUESTA DE ANTICUERPOS DEPENDIENTES DE LINFOCITOS T COOPERADORES SE PRODUCE LA INDUCCION DE LINFOCITOS T COOPERADORES FOLICULARES. UNO DE LOS SIGUIENTES ENUNCIADOS ES FALSO, ¿CUÁL?",
+      "options": {
+        "A": "Los linfocitos T cooperadores foliculares necesitan para su diferenciación una activación inicial por células dendríticas presentadoras de antígeno y activación posterior por linfocitos B.",
+        "B": "La interacción entre ICOS en el linfocito B activado e ICOS-L en el linfocito T promueve la diferenciación de los linfocitos T en linfocitos T cooperadores foliculares.",
+        "C": "La expresión inicial de cantidades moderadas de Bcl-6 y señales débiles de IL-2 R inhibe la vía Th1, Th2 yTh17 de diferenciación.",
+        "D": "Las señales de SAP estabilizan la expresión de reguladores de la transcripción que son necesarios para el desarrollo de los linfocitos T cooperadores foliculares."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-85",
+      "topic": "Común"
+    },
+    {
+      "number": 86,
+      "stem": "¿QUE CITOCINA SECRETADA POR LOS LINFOCITOS TH2 INDUCE LA EXPRESIÓN DE VCAM-1 ENDOTELIAL, QUE PROMUEVE EL RECLUTAMIENTO DE EOSINÓFILOS Y OTROS LINFOCITOS TH2 EN LOS TEJIDOS?",
+      "options": {
+        "A": "IL-4.",
+        "B": "IL-5.",
+        "C": "IL-6.",
+        "D": "IL-13."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-86",
+      "topic": "Común"
+    },
+    {
+      "number": 87,
+      "stem": "ENTRE LAS ACCIONES PRODUCIDAS POR LOS MEDIADORES DE LOS MASTOCITOS, SEÑALE LA RESPUESTA CORRECTA.",
+      "options": {
+        "A": "La histamina estimula las células endoteliales para que sinteticen la prostaciclina PGI2 y el óxido nítrico.",
+        "B": "La prostaglandina D2 derivada del ácido araquidónico producida por la vía de la lipooxigenasa actúa como vasodilatador y broncoconstrictor.",
+        "C": "El LTC4 lo producen los mastocitos del tejido conjuntivo.",
+        "D": "Entre los efectos biológicos de la triptasa, demostrada con técnicas de laboratorio, están que estabiliza el fibrinógeno e inactiva la colagenasa."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-87",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 88,
+      "stem": "EN EL TRASPLANTE “HAPLOIDÉNTICAL HSCT” SE HA IDENTIFICADO EL MISSMATCH DE UN DETERMINADO LOCUS HLA CON UNA MENOR SUPERVIVENCIA. ¿EN CUAL DE LOS SIGUIENTES LOCUS HLA?",
+      "options": {
+        "A": "HLA-A.",
+        "B": "HLA-B.",
+        "C": "HLA-C.",
+        "D": "HLA-DRB1."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-88",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 89,
+      "stem": "¿CUAL DE LOS SIGUIENTES FÁRMACOS ES UN ANTAGONISTA RECOMBINANTE PARA EL RECEPTOR DE LA IL-1 Y NEUTRALIZA LA ACTIVIDAD BIOLÓGICA DE IL-1Α E IL-1Β?",
+      "options": {
+        "A": "Certolizumab.",
+        "B": "Golimumab.",
+        "C": "Etanercept.",
+        "D": "Anakinra."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-89",
+      "topic": "Común"
+    },
+    {
+      "number": 90,
+      "stem": "¿CUAL DE LOS SIGUIENTES FÁRMACOS ES UN INHIBIDOR POTENTE, SELECTIVO, NO COMPETITIVO Y REVERSIBLE DE INOSIN MONOFOSFATO-DESHIDROGENASA, INHIBIENDO POR TANTO LA SÍNTESIS DE NOVO DEL NUCLEÓTIDO DE GUANOSINA?",
+      "options": {
+        "A": "Micofenolato de mofetilo.",
+        "B": "Tacrólimus.",
+        "C": "Metrotexate.",
+        "D": "Azatioprina."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-90",
+      "topic": "Común"
+    },
+    {
+      "number": 91,
+      "stem": "EN CUANTO A LAS VACUNAS, ES CIERTO QUE:",
+      "options": {
+        "A": "La vacunación NO es efectiva en pacientes con agammaglobulinemia ligada al cromosoma X.",
+        "B": "La vacunación con polio oral esta aconsejada en los déficits de linfocitos T.",
+        "C": "En los déficits de complemento se deben evitar las vacunas conjugadas.",
+        "D": "a) y c) son ciertas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-91",
+      "topic": "Común"
+    },
+    {
+      "number": 92,
+      "stem": "ENTRE LOS PRINCIPIOS GENERALES QUE INFORMAN LA LEY 16/2003, DE 28 DE MAYO, DE COHESIÓN Y CALIDAD DEL SISTEMA NACIONAL DE SALUD SE ENCUENTRA:",
+      "options": {
+        "A": "El aseguramiento universal y público por parte del Estado.",
+        "B": "La igualdad de oportunidades y la libre circulación de profesionales en el conjunto del Sistema Nacional de Salud.",
+        "C": "La colaboración de las oficinas de farmacia con el Sistema Nacional de Salud en el desempeño de la prestación farmacéutica",
+        "D": "Los tres enunciados anteriores constituyen principios generales que informan la Ley 16/2003."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-92",
+      "topic": "Común"
+    },
+    {
+      "number": 93,
+      "stem": "LA RENUNCIA A LA CONDICIÓN DE PERSONAL ESTATUTARIO:",
+      "options": {
+        "A": "Únicamente puede basarse en causas legalmente establecidas.",
+        "B": "Es un acto de carácter voluntario.",
+        "C": "Debe ser aceptada en todo caso.",
+        "D": "Inhabilita para obtener nuevamente la condición de estatutario."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-93",
+      "topic": "Común"
+    },
+    {
+      "number": 94,
+      "stem": "DIGA CUÁL DE ESTAS AFIRMACIONES ES CIERTA:",
+      "options": {
+        "A": "Compete al Consejo de Administración de Osakidetza-Servicio vasco de salud el nombramiento del Director o Directora General, de los Directores de División de la Organización Central y de los Directores-Gerentes de las organizaciones de servicios sanitarios.",
+        "B": "El Director o Directora General de Osakidetza-Servicio vasco de salud forma parte del Consejo de Administración y acude a sus sesiones con derecho a voz y voto.",
+        "C": "El nombramiento de los Directores-Gerentes de las organizaciones de servicios sanitarios es competencia de la Dirección General de Osakidetza-Servicio vasco de salud.",
+        "D": "Las tres afirmaciones anteriores son falsas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-94",
+      "topic": "Común"
+    },
+    {
+      "number": 95,
+      "stem": "LA DECLARACIÓN DE DERECHOS Y DEBERES DE LAS PERSONAS EN EL SISTEMA SANITARIO DE EUSKADI ESTABLECE QUE EL DERECHO A AMAMANTAR A LOS HIJOS E HIJAS:",
+      "options": {
+        "A": "Puede ejercitarse en cualquier espacio.",
+        "B": "Puede ejercitarse en cualquier espacio público.",
+        "C": "No puede ejercitarse en público",
+        "D": "Únicamente puede ejercitarse en los espacios públicos correctamente señalizados."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-95",
+      "topic": "Común"
+    },
+    {
+      "number": 96,
+      "stem": "CONFORME A LA LEY 7/2002, DE 12 DE DICIEMBRE, DE VOLUNTADES ANTICIPADAS EN EL ÁMBITO DE LA SANIDAD, DIGA, EN RELACIÓN CON EL DOCUMENTO DE VOLUNTADES ANTICIPADAS, CUÁL DE ESTAS AFIRMACIONES ES CIERTA:",
+      "options": {
+        "A": "Únicamente tiene validez si previamente ha sido inscrito en algún Registro de Voluntades anticipadas legalmente constituido.",
+        "B": "Únicamente es válido en relaciones con las actuaciones sanitarias que se vayan a practicar en Osakidetza-Servicio vasco de salud.",
+        "C": "Únicamente puede referirse a enfermedades o lesiones que la persona otorgante pueda padecer en el futuro y, en ningún caso, a aquellas enfermedades o lesiones que ya padece.",
+        "D": "Las tres afirmaciones anteriores son falsas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-96",
+      "topic": "Común"
+    },
+    {
+      "number": 97,
+      "stem": "LA COMPETENCIA PARA IMPONER LAS SANCIONES POR LAS INFRACCIONES PREVISTAS EN LA LEY 4/2005, DE 18 DE FEBRERO, PARA LA IGUALDAD DE MUJERES Y HOMBRES, CORRESPONDE:",
+      "options": {
+        "A": "Al Gobierno Vasco.",
+        "B": "A la directora o director de Emakunde-Instituto Vasco de la Mujer y al Gobierno Vasco.",
+        "C": "Al Gobierno Vasco, a las Diputaciones Forales y a los Ayuntamientos.",
+        "D": "A la Consejera o Consejero titular del departamento competente en materia de Igualdad y al Consejo de Gobierno."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-97",
+      "topic": "Común"
+    },
+    {
+      "number": 98,
+      "stem": "EL PROGRAMA DE ATENCIÓN DENTAL INFANTIL (PADI):",
+      "options": {
+        "A": "Atiende a todos los niños y niñas menores de 18 años.",
+        "B": "Forma parte del Programa de salud escolar.",
+        "C": "Asegura la atención dental a todos los niños y niñas entre 7 y 15 años.",
+        "D": "Las tres afirmaciones anteriores son falsas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-98",
+      "topic": "Común"
+    },
+    {
+      "number": 99,
+      "stem": "EN RELACIÓN CON LOS RETOS Y PROYECTOS ESTRATÉGICOS PARA EL PERIODO 2017-2020 DE OSAKIDETZA-SERVICIO VASCO DE SALUD, DIGA CUÁL DE ESTAS AFIRMACIONES ES FALSA:",
+      "options": {
+        "A": "Los retos y proyectos estratégicos de Osakidetza-Servicio vasco de salud están directamente relacionados con las líneas estratégicas del Departamento de salud.",
+        "B": "La transparencia y buen gobierno constituyen valores de Osakidetza-Servicio vasco de salud.",
+        "C": "La financiación sostenible de las intervenciones en salud constituye uno de los valores de Osakidetza-Servicio vasco de salud.",
+        "D": "La atención centrada en las personas constituye uno de los valores de Osakideta-Servicio vasco de salud"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-99",
+      "topic": "Común"
+    },
+    {
+      "number": 100,
+      "stem": "DE LA EVALUACIÓN DE LAS LÍNEAS ESTRATÉGICAS DE ATENCIÓN SOCIOSANITARIA SE CONCLUYE:",
+      "options": {
+        "A": "La necesidad de configurar, junto al espacio social y al espacio sanitario, un tercer espacio sociosanitario.",
+        "B": "La necesidad de revisar el actual modelo de distribución competencial entre el Gobierno Vasco, las Diputaciones y los Ayuntamientos.",
+        "C": "La necesidad de dar continuidad a la coordinación interinstitucional y la gestión compartida.",
+        "D": "La necesidad de impulsar la atención sociosanitaria desde los ayuntamientos por ser las administraciones más próximas a la ciudadanía. PREGUNTAS RESERVA"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "osakidetza2018-100",
+      "topic": "Común"
+    },
+    {
+      "number": 101,
+      "stem": "¿CUAL DE LOS SIGUIENTES EFECTOS ES CORRECTO EN EL TRATAMIENTO CON INMUNOGLOBULINAS INTRAVENOSAS?",
+      "options": {
+        "A": "Presencia de AC antiidiotipo que neutralizan autoanticuerpos patogénicos.",
+        "B": "Disminuyen la maduración, función y diferenciación de las células dendríticas.",
+        "C": "NO poseen efectos anti inflamatorios.",
+        "D": "Estimulan la acción del complemento"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-101",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 102,
+      "stem": "LOS CENTROS GERMINALES DE LOS GANGLIOS LINFÁTICOS SE DESARROLLAN EN RESPUESTA A UNA ESTIMULACIÓN ANTIGÉNICA. EN RELACIÓN A LOS FENÓMENOS INMUNOLÓGICOS POSTERIORES A LA ESTIMULACIÓN ANTIGÉNICA, SEÑALE LA RESPUESTA INCORRECTA.",
+      "options": {
+        "A": "Los centros germinales son estructuras con proliferación elevada de linfocitos T y B.",
+        "B": "Los centros germinales son estructuras donde se produce la selección de linfocitos B productores de anticuerpos de afinidad alta.",
+        "C": "Los centros germinales son estructuras donde se produce la generación de linfocitos B de memoria.",
+        "D": "Los centros germinales son estructuras donde se produce la generación de células plasmáticas de vida larga."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-102",
+      "topic": "Común"
+    },
+    {
+      "number": 103,
+      "stem": "LA DETECCIÓN DE ANTICUERPOS ANTI IL-17A SE HA RELACIONADO CON PACIENTES QUE PRESENTAN UNA DE LAS SIGUIENTES PATOLOGÍAS, ¿CUÁL?",
+      "options": {
+        "A": "LES.",
+        "B": "Miopatia relacionada con estatinas.",
+        "C": "Dermatomiositis.",
+        "D": "Timoma."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-103",
+      "topic": "Común"
+    },
+    {
+      "number": 104,
+      "stem": "EN PACIENTES CON MIOPATÍAS AUTOINMUNES, EN EL SUPUESTO QUE PUDIERA PRESENTARSE EN UN MISMO PACIENTE UNA FORMA AMIOPÁTICA DE LA ENFERMEDAD Y CALCINOSIS, ¿QUE BINOMIO DE AUTOANTICUERPOS SE PODRIAN ENCONTRAR?",
+      "options": {
+        "A": "Mi-2 y SAE.",
+        "B": "Tif – gamma y Mi-2.",
+        "C": "NXP-2 y MDA-5.",
+        "D": "MDA-5 y Mi-2."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-104",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 105,
+      "stem": "¿CUAL DE LOS SIGUIENTES AUTOANTICUERPOS RELACIONADOS CON LOS SÍNDROMES PARANEOPLÁSICOS SE PUEDE PRESENTAR EN UN PACIENTE CON ENFERMEDAD DE HODGKIN?",
+      "options": {
+        "A": "SOX 1.",
+        "B": "GAD.",
+        "C": "Tr.",
+        "D": "CV2."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-105",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 106,
+      "stem": "EN LOS PACIENTES CON DERMATOMIOSITIS LA PRESENCIA DE UN DETERMINADO AUTOANTICUERPO SE HA RELACIONADO CON ENFERMEDADES MALIGNAS. ¿CUÁL DE LOS SIGUIENTES AUTOANTICUERPOS?",
+      "options": {
+        "A": "Mi-2.",
+        "B": "TIF1y.",
+        "C": "Ku.",
+        "D": "EJ."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-106",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 107,
+      "stem": "¿CUAL DE LAS SIGUIENTES INMUNODEFICIENCIAS COMBINADAS GRAVES PRESENTA UN INMUNOFENOTIPO (T-B+NK+)?",
+      "options": {
+        "A": "Deficiencia de JAK3.",
+        "B": "Deficiencia de RAG1.",
+        "C": "Deficiencia de la cadena común gamma.",
+        "D": "Deficiencia de la cadena alfa del receptor de IL-7."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-107",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 108,
+      "stem": "INMUNODEFICIENCIA QUE SE PRODUCE POR MICRODELECCIONES QUE AFECTAN AL BRAZO Q11.2 DEL CROMOSOMA 22, PRESENTAN UNA CLÍNICA CON ANOMALÍAS CARDIACAS CONGÉNITAS E HIPOCALCEMIA. ESTAS TRES CARACTERÍSTICAS ESTÁN PRESENTES EN EL DIAGNÓSTICO DEFINITIVO DE:",
+      "options": {
+        "A": "S. de Wiskott-Aldrich.",
+        "B": "S. de Digeorge.",
+        "C": "S. de Bloom.",
+        "D": "S. de rotura de Nijmegen."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-108",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 109,
+      "stem": "EN LA HIPOGAMMAGLOBULINEMIA LIGADA AL CROMOSOMA X (ENF DE BRUTTON), NO SE PRESENTAN:",
+      "options": {
+        "A": "Adenopatias.",
+        "B": "Colitis Ulcerosa y enfermedad de Crohn.",
+        "C": "Eczema y vitíligo.",
+        "D": "Diarreas bacterianas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-109",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 110,
+      "stem": "DIGA CUÁL DE ESTAS LÍNEAS DE ACCIÓN CORPORATIVA NO FORMA PARTE DE LA ESTRATEGIA DE SEGURIDAD DEL PACIENTE DE OSAKIDETZA-SERVICIO VASCO DE SALUD.",
+      "options": {
+        "A": "La identificación inequívoca de pacientes.",
+        "B": "La seguridad transfusional: donantes y receptores de componentes sanguíneos y tejidos.",
+        "C": "La designación de referentes de seguridad en las organizaciones de servicios sanitarios.",
+        "D": "Las buenas prácticas asociadas a los cuidados de enfermería."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "osakidetza2018-110",
+      "topic": "Común"
+    }
+  ],
+  "cases": [],
+  "key_status": "plantilla oficial modelo A",
+  "key_source": "RespuestasEjer1.pdf, página 1"
+}

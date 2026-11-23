@@ -1,0 +1,2556 @@
+{
+  "exam": "SMS Murcia FEA Inmunología 2018",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "La Ley 14/1986, de 25 de abril, General de Sanidad establece que las estructuras fundamentales del sistema sanitario, responsabilizadas de la gestión unitaria de los centros y establecimientos del Servicio de Salud de la Comunidad Autónoma en su demarcación territorial y de las prestaciones sanitarias y programas sanitarios a desarrollar por ellos son:",
+      "options": {
+        "A": "Las Áreas Hospitalarias.",
+        "B": "Las Zonas de Salud.",
+        "C": "Las Áreas de Gestión Sanitaria.",
+        "D": "Las Áreas de Salud."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-1",
+      "topic": "Común"
+    },
+    {
+      "number": 2,
+      "stem": "Indique la afirmación correcta:",
+      "options": {
+        "A": "Cuando los linfocitos T se activan, sintetizan IL-2 y expresan el receptor de baja afinidad de IL-2.",
+        "B": "La activación de los linfocitos T colaboradores (Th) requiere coestimulación a través de CTLA-4.",
+        "C": "La polarización de los linfocitos Th vírgenes necesita señales procedentes de células dendríticas.",
+        "D": "La constitución genética del individuo no afecta a la polarización Th."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-2",
+      "topic": "Común"
+    },
+    {
+      "number": 3,
+      "stem": "En la Enfermedad Celíaca es cierto que:",
+      "options": {
+        "A": "Los anticuerpos anti-endomisio son los que presentan mayor sensibilidad y especificidad en adultos, aparte de asociarse la enfermedad a HLA-DQ2 y -DQ8.",
+        "B": "Los anticuerpos anti-transglutaminasa titular IgA son los que presentan mayor sensibilidad y 144 especificidad en adultos, aparte de asociarse la enfermedad a HLA-DQ2 y -DQ8.",
+        "C": "Los anticuerpos anti-transglutaminasa titular IgG son los que presentan mayor sensibilidad y especificidad en adultos, aparte de asociarse la enfermedad a HLA-DQ2 y -DQ8.",
+        "D": "Toda persona que posea los alelos HLA DQ2 ó HLA DQ8 padecerá celiaquía en algún momento."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-3",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 4,
+      "stem": "El escape tumoral al ataque de los linfocitos T tiene lugar porque las células tumorales:",
+      "options": {
+        "A": "Pierden la expresión de moléculas del complejo mayor de histocompatibilidad tipo-I (MHC-I).",
+        "B": "Disminuyen la expresión del ligando de PD-1 (Programmed cell death protein 1).",
+        "C": "Incrementan la expresión del ligando de PD-1.",
+        "D": "Inducen la expresión de nuevos antígenos tumorales."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-4",
+      "topic": "Común"
+    },
+    {
+      "number": 5,
+      "stem": "El síndrome miasténico de Lambert-Eaton se asocia a:",
+      "options": {
+        "A": "Anticuerpos anti-receptor de acetilcolina muscular (AChR).",
+        "B": "Anticuerpos anti-canales de potasio regulados por voltaje (VGKC).",
+        "C": "Anticuerpos anti-canales de calcio regulados por voltaje (VGCC).",
+        "D": "Anticuerpos anti-Caspr2."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-5",
+      "topic": "Común"
+    },
+    {
+      "number": 6,
+      "stem": "La expresión de CD40L por los linfocitos T estimula fundamentalmente:",
+      "options": {
+        "A": "La presentación de péptidos en MHC (major histocompatibility complex) tipo-II por linfocitos B.",
+        "B": "La proliferación y el cambio de isotipo de los linfocitos B.",
+        "C": "La expresión de IgM en la membrana de los linfocitos B.",
+        "D": "La activación de los linfocitos T vía CD28."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-6",
+      "topic": "Común"
+    },
+    {
+      "number": 7,
+      "stem": "Las moléculas CD39 (ENTPD1, ectonucleoside triphosphate diphosphohydrolase-1) y CD73 (5′-NT, 5′-nucleotidase) en la membrana de las células T reguladoras, ¿qué mediador inmunosupresor inducen?:",
+      "options": {
+        "A": "IDO (Indoleamine 2, 3-dioxygenase).",
+        "B": "Adenosina.",
+        "C": "CAMP (cyclic adenosine monophosphate).",
+        "D": "TGF-b (tumor growth factor betta)."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-7",
+      "topic": "Común"
+    },
+    {
+      "number": 8,
+      "stem": "Indique la afirmación correcta:",
+      "options": {
+        "A": "Los mastocitos tienen propiedades similares a los eosinófilos.",
+        "B": "Los gránulos de basófilos contienen factor quimiotáctico eosinofílico de anafilaxia (ECFA).",
+        "C": "Los basófilos residen en el tejido conectivo y las mucosas.",
+        "D": "Los basófilos son de mayor tamaño que los mastocitos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-8",
+      "topic": "Común"
+    },
+    {
+      "number": 9,
+      "stem": "Indique cuál de los siguientes autoanticuerpos es frecuentemente detectado en la lipodistrofia parcial adquirida:",
+      "options": {
+        "A": "Anti-C1q.",
+        "B": "Anti-Factor H.",
+        "C": "Factor nefrítico C3 (C3NeF).",
+        "D": "Anti-Factor I."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-9",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 10,
+      "stem": "Las células nTregs tienen un importante factor de transcripción que las caracteriza:",
+      "options": {
+        "A": "FoxP3.",
+        "B": "P53.",
+        "C": "CD86.",
+        "D": "T-Bet."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-10",
+      "topic": "Común"
+    },
+    {
+      "number": 11,
+      "stem": "Indique con cuál de las siguientes patologías es más compatible un patrón nucleolar en Inmunofluorescencia indirecta sobre HEp2:",
+      "options": {
+        "A": "Polimiositis por cuerpos de inclusión.",
+        "B": "Esclerodermia sistémica cutánea difusa.",
+        "C": "Síndrome de Sjögren.",
+        "D": "Esclerosis sistémica cutánea limitada."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-11",
+      "topic": "Común"
+    },
+    {
+      "number": 12,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "La Inmunoglobulina (Ig) A es el único isotipo presente en la saliva.",
+        "B": "La Ig G es la principal clase de anticuerpo de neutralización en las mucosas.",
+        "C": "La Ig M dirige la acción de los eosinófilos contra parásitos y larvas de insectos.",
+        "D": "La Ig G es el isotipo predominante en el suero."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-12",
+      "topic": "Común"
+    },
+    {
+      "number": 13,
+      "stem": "En el estudio de inmunofenotipo mediante citometría de flujo en una muestra de médula ósea, ¿qué población celular se considera más indiferenciada?:",
+      "options": {
+        "A": "Linaje-Negativo CD34+ HLA-DR+.",
+        "B": "Linaje-Negativo CD34+ CD38-/+débil.",
+        "C": "Linaje-Negativo CD34+ CD45-.",
+        "D": "Todos son progenitores al mismo nivel de diferenciación."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-13",
+      "topic": "Común"
+    },
+    {
+      "number": 14,
+      "stem": "Según la Ley 7/2007, de 4 de abril, para la Igualdad entre Hombres y Mujeres, y de Protección con- tra la Violencia de Género en la Región de Murcia, ¿con qué frecuencia se deberá aprobar el Plan de Igualdad de Oportunidades entre Mujeres y Hombres?:",
+      "options": {
+        "A": "Cada ejercicio presupuestario.",
+        "B": "Cada dos años.",
+        "C": "Con motivo de cambios en el Gobierno regional.",
+        "D": "En cada legislatura."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-14",
+      "topic": "Común"
+    },
+    {
+      "number": 15,
+      "stem": "Indique la opción que no se corresponde con mediadores lipídicos de la inflamación:",
+      "options": {
+        "A": "Leucotrienos.",
+        "B": "Tromboxanos.",
+        "C": "Factor activador de plaquetas.",
+        "D": "Bradiquinina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-15",
+      "topic": "Común"
+    },
+    {
+      "number": 16,
+      "stem": "Elija la opción correcta. El trastorno autosómico recesivo caracterizado por la falta de reclutamiento del leucocito, particularmente el neutrófilo en los lugares de infección, periodontitis intensa, infecciones recurrentes desde el principio de la vida y una incapacidad de producir pus, es:",
+      "options": {
+        "A": "Deficiencias en la adhesión del leucocito.",
+        "B": "IDCG ligada al cromosoma X.",
+        "C": "Deficiencia de RAG2.",
+        "D": "Síndrome de linfocito desnudo."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-16",
+      "topic": "Común"
+    },
+    {
+      "number": 17,
+      "stem": "¿Mediante qué tecnología se realiza habitualmente el seguimiento de la enfermedad mínima residual en la Leucemia Mieloide Crónica Cromosoma-filadelfia positiva?:",
+      "options": {
+        "A": "Citometría de flujo.",
+        "B": "RT-PCR cuantitativa.",
+        "C": "Citología e histología.",
+        "D": "RT-PCR anidada (nested PCR)."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-17",
+      "topic": "Común"
+    },
+    {
+      "number": 18,
+      "stem": "Un test positivo para autoanticuerpos anti-acuaporina 4 (anti-AQP4) es diagnóstico de:",
+      "options": {
+        "A": "Esclerosis múltiple (síndrome aislado ocular).",
+        "B": "Neuritis óptica (NO).",
+        "C": "Encefalitis vírica.",
+        "D": "Trastornos del espectro de neuromielitis óptica (NMOSD)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-18",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 19,
+      "stem": "Indique la respuesta correcta respecto a sistema complemento:",
+      "options": {
+        "A": "La opsonización es el mecanismo por el que los microorganismos son fagocitados.",
+        "B": "Las anafilotoxinas son sustancias quimiotácticas.",
+        "C": "Las moléculas del complemento se sintetizan exclusivamente en el hígado.",
+        "D": "Es un componente del sistema inmunitario adaptativo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-19",
+      "topic": "Común"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué alelo no se asocia a artritis reumatoide por NO poseer el “epitopo compartido” en los residuos 70-74 de la tercera región hipervariable de la cadena DRB1?:",
+      "options": {
+        "A": "DRB1*01:01",
+        "B": "DRB1*14:02",
+        "C": "DRB1*10:01",
+        "D": "DRB1*07:01"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-20",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 21,
+      "stem": "Indique cuál de los siguientes autoanticuerpos anti-gangliósidos son de utilidad diagnóstica en el síndrome de Miller- Fisher:",
+      "options": {
+        "A": "Anti-GQ1b.",
+        "B": "Anti-GT1b.",
+        "C": "Anti-GD1b.",
+        "D": "Anti-GQ1a."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-21",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 22,
+      "stem": "¿Cuál es el patógeno productor de diarrea más frecuente en niños menores de 2 años?:",
+      "options": {
+        "A": "Helicobacter pylori.",
+        "B": "Campylobacter jejuni.",
+        "C": "Rotavirus.",
+        "D": "Giardia lamblia."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-22",
+      "topic": "Común"
+    },
+    {
+      "number": 23,
+      "stem": "Indique el tipo de enlace que no participa en la interacción del antígeno con el anticuerpo:",
+      "options": {
+        "A": "Puentes de hidrógeno.",
+        "B": "Van der Waals.",
+        "C": "Electrostáticos.",
+        "D": "Covalentes."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-23",
+      "topic": "Común"
+    },
+    {
+      "number": 24,
+      "stem": "La molécula CD28:",
+      "options": {
+        "A": "Participa en la coestimulación de las células T.",
+        "B": "Permite a los linfocitos T producir IL-1 y no IL-2.",
+        "C": "Interacciona con las moléculas HLA-I.",
+        "D": "Se expresa sólo en las células T activadas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-24",
+      "topic": "Común"
+    },
+    {
+      "number": 25,
+      "stem": "En la región HLA es cierto que:",
+      "options": {
+        "A": "Los alelos DRB1*01 y DRB1*08 van acompañados de un gen DRB5.",
+        "B": "Los alelos DRB1*04,*07,*09 van acompañados de un gen DRB3.",
+        "C": "Los alelos DRB1*16 van acompañados de un gen DRB5.",
+        "D": "Los alelos DRB1*10 van acompañados de un gen DRB4."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-25",
+      "topic": "Común"
+    },
+    {
+      "number": 26,
+      "stem": "Indique cuál de los siguientes resultados analíticos es diagnóstico de mieloma múltiple (no silente) en ausencia de signos CRAB y la presencia en médula ósea de un 10% de células plasmáticas monoclonales, de acuerdo a los criterios diagnósticos actualmente recomendados por el “International Myeloma Working Group”:",
+      "options": {
+        "A": "Cociente involucrada/no involucrada >=10 y Cadena Ligera involucrada >=100 mg/L.",
+        "B": "Cociente involucrada/no involucrada >=100 y Cadena Ligera involucrada >=10 mg/dL.",
+        "C": "Cociente involucrada/no involucrada >=100 y Cadena Ligera involucrada >=100 mg/dL.",
+        "D": "Cociente involucrada/no involucrada >=10 y Cadena Ligera involucrada >=10 mg/dL."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-26",
+      "topic": "Común"
+    },
+    {
+      "number": 27,
+      "stem": "Señale qué patrón de inmunofluorescencia indirecta sobre células HEp2 se puede observar en un paciente con anticuerpos anti-DNA topoisomerasa I:",
+      "options": {
+        "A": "Tinción moteada fina del nucleoplasma de las células en interfase.",
+        "B": "Tinción moteada fina de la cromatina condensada en células en metafase.",
+        "C": "Tinción perinucleolar de células en interfase.",
+        "D": "Todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-27",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 28,
+      "stem": "¿Cuál de los siguientes marcadores para citometría de flujo combinado con CD3 y CD4 utilizaría para descartar clonalidad en los linfocitos T CD4+ de un paciente con sospecha de linfoma cutáneo tipo Síndrome de Sezary?:",
+      "options": {
+        "A": "KIR2DL1.",
+        "B": "TCR-alfa/betta.",
+        "C": "TCR-gamma/delta.",
+        "D": "TCR-cβ1."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-28",
+      "topic": "Común"
+    },
+    {
+      "number": 29,
+      "stem": "Indique la respuesta correcta respecto a sistema complemento:",
+      "options": {
+        "A": "Las tres vías de activación difieren en los factores desencadenantes.",
+        "B": "Las tres vías de activación difieren en las consecuencias de la misma.",
+        "C": "La activación por la vía alternativa se produce por presencia de complejos antígeno-anticuerpo.",
+        "D": "Los microorganismos no pueden interferir en la activación del complemento."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-29",
+      "topic": "Común"
+    },
+    {
+      "number": 30,
+      "stem": "En la monitorización de fármacos biológicos en la práctica clínica, es FALSA la información:",
+      "options": {
+        "A": "Existe asociación entre niveles de fármaco y respuesta clínica.",
+        "B": "Nos permite identificar a los pacientes en los que la terapia biológica es innecesaria.",
+        "C": "La aparición de inmunogenicidad aumenta la respuesta terapéutica a los fármacos biológicos.",
+        "D": "Esta práctica puede repercutir en un importante ahorro económico ya que se evita el tratamiento de pacientes con dosis innecesarias de fármaco biológico."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-30",
+      "topic": "Común"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué patología de las siguientes suele asociarse frecuentemente a un C4 bajo?:",
+      "options": {
+        "A": "Crioglobulinemia mixta tipo II.",
+        "B": "Vasculitis ANCA-positivo.",
+        "C": "Artritis reumatoide.",
+        "D": "Ninguna de las anteriores."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-31",
+      "topic": "Común"
+    },
+    {
+      "number": 32,
+      "stem": "Indique la molécula que participa exclusivamente en la vía alternativa de activación de complemento:",
+      "options": {
+        "A": "Proteína MASP.",
+        "B": "Proteína C4.",
+        "C": "Factor B.",
+        "D": "Proteína de unión a manosas (MBP)."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-32",
+      "topic": "Común"
+    },
+    {
+      "number": 33,
+      "stem": "Indique la respuesta correcta respecto a las células linfoides innatas (ILC):",
+      "options": {
+        "A": "Las ILC-3 participan fundamentalmente en infecciones por bacterias extracelulares y hongos.",
+        "B": "Las ILC-1 participan fundamentalmente en infecciones causadas por parásitos.",
+        "C": "Las ILC-2 participan fundamentalmente en infecciones por bacterias intracelulares y parásitos.",
+        "D": "Las ILC-2 participan fundamentalmente en infecciones virales."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-33",
+      "topic": "Común"
+    },
+    {
+      "number": 34,
+      "stem": "En un paciente de 2 años de edad en el que la determinación de anticuerpos IgA e IgG antitransglutaminasa tisular son negativos, ¿qué estudio de los siguientes está indicado realizar para descartar celiaquía?:",
+      "options": {
+        "A": "Anticuerpos IgA antiendomisio.",
+        "B": "Anticuerpos IgG antiendomisio.",
+        "C": "Anticuerpos antireticulina.",
+        "D": "Anticuerpos IgG antigliadina deaminada."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-34",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 35,
+      "stem": "Señale en cuál de las siguientes patologías es más probable que sean detectados niveles anormalmente altos de anticuerpos anti-saccharomyces cerevisiae:",
+      "options": {
+        "A": "Enfermedad de Crohn.",
+        "B": "Granulomatosis eosinofílica con poliangeitis.",
+        "C": "Granulomatosis con poliangeitis.",
+        "D": "Colitis ulcerosa."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-35",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 36,
+      "stem": "En relación a las moléculas co-estimuladoras de los linfocitos T, se puede afirmar que:",
+      "options": {
+        "A": "ICOS, 4-1BB, y OX40 son co-receptores activadores.",
+        "B": "CTLA-4, PD1 y CD226 son co-receptores inhibidores.",
+        "C": "El ligando del co-receptor activador CD27 es CD70.",
+        "D": "A y C son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-36",
+      "topic": "Común"
+    },
+    {
+      "number": 37,
+      "stem": "Paciente de 3 meses ingresado por neumonía por Pneumocystis Jirovecci, muguet de repetición, incapacidad para ganar peso y linfopenia. El diagnóstico probable es:",
+      "options": {
+        "A": "Síndrome de Inmunodeficiencia Variable Común.",
+        "B": "Deficiencia de IgA.",
+        "C": "Enfermedad Granulomatosa Crónica.",
+        "D": "Inmunodeficiencia Combinada Grave."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-37",
+      "topic": "Común"
+    },
+    {
+      "number": 38,
+      "stem": "Indique cuál de estas células no corresponde a un macrófago:",
+      "options": {
+        "A": "Células de Kuppfer.",
+        "B": "Células de la microglía.",
+        "C": "Células de Langerhans.",
+        "D": "Células mesangiales."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-38",
+      "topic": "Común"
+    },
+    {
+      "number": 39,
+      "stem": "Acude de urgencia al centro de salud un niño de 15 meses de edad que durante la cena, tras ingerir un bocado de tortilla, presenta de forma súbita enrojecimiento facial de predominio perioral, lesiones habonosas en tronco y extremidades y tos. A su llegada al centro de salud se encuentra consciente y se objetiva rinorrea acuosa abundante, y signos de dificultad respiratoria (tiraje supraesternal, hipoventilación bilateral sin sibilancias y relleno capilar inferior a 2 segundos). De las siguientes afirmaciones, señale la respuesta CORRECTA:",
+      "options": {
+        "A": "Lo prioritario es canalizar una vía venosa.",
+        "B": "La metilprednisolona por vía intramuscular es el tratamiento de elección.",
+        "C": "Se debe administrar sin más dilación adrenalina por vía intramuscular.",
+        "D": "Se debe recomendar a los padres su traslado a un Servicio de Urgencias Hospitalarias."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-39",
+      "topic": "Común"
+    },
+    {
+      "number": 40,
+      "stem": "El aumento de riesgo en presencia del haplotipo DRB1*04:01-DQA1*03:01-DQB1*03:02 se da en:",
+      "options": {
+        "A": "Esclerosis múltiple.",
+        "B": "Artritis Reumatoide.",
+        "C": "Lupus eritematoso sistémico.",
+        "D": "Diabetes Mellitus tipo I."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-40",
+      "topic": "Común"
+    },
+    {
+      "number": 41,
+      "stem": "En un paciente con síndrome nefrótico podemos descartar con toda seguridad (100%) una nefropatía membranosa primaria si son negativos los:",
+      "options": {
+        "A": "Anticuerpos anti-membrana basal glomerular.",
+        "B": "Anticuerpos anti-receptor de la fosfolipasa A2.",
+        "C": "Anticuerpos anti-THSD7A.",
+        "D": "En ninguno de los casos anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-41",
+      "topic": "Común"
+    },
+    {
+      "number": 42,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "Las Inmunoglobulinas (Ig) G1 y G3 participan en la citotoxicidad mediada por anticuerpos desarrollada por las células NK.",
+        "B": "El componente secretor de la Ig As es parte del receptor FcRn.",
+        "C": "El receptor poli-Ig se emplea en el paso de Ig G de la madre al feto.",
+        "D": "La Ig D se expresa mayoritariamente en las superficies epiteliales."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-42",
+      "topic": "Común"
+    },
+    {
+      "number": 43,
+      "stem": "SEÑALE LA RESPUESTA CORRECTA. ¿Cuáles de las siguientes son instituciones comunitarias?:",
+      "options": {
+        "A": "El Consejo Europeo, El Parlamento Europeo, El Consejo de la UE, La Comisión, El Tribunal de Jus- ticia de la UE y el Tribunal de Cuentas Europeo.",
+        "B": "El Consejo Europeo, El Parlamento de Europa y Tribunal Mayor.",
+        "C": "El Consejo de la UE, El Parlamento de Europa y la Comisión parlamentaria.",
+        "D": "Todas son verdaderas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-43",
+      "topic": "Común"
+    },
+    {
+      "number": 44,
+      "stem": "De las siguientes, ¿cuál es la causa más frecuente de lupus eritematoso sistémico?:",
+      "options": {
+        "A": "Déficit parcial de C4.",
+        "B": "Déficit parcial de C1q.",
+        "C": "Déficit parcial de C2.",
+        "D": "Déficit parcial de C3."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-44",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 45,
+      "stem": "Un paciente con la mutación MYD88 L265P como única alteración genética en sus leucocitos, ¿con qué patología es probable que se presente en nuestros servicios?:",
+      "options": {
+        "A": "Macroglobulinemia de Waldestrom.",
+        "B": "Infecciones de repetición.",
+        "C": "Neutropenia severa.",
+        "D": "Hipogammaglobulinemia."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-45",
+      "topic": "Común"
+    },
+    {
+      "number": 46,
+      "stem": "Infliximab y Adalimumab son fármacos biológicos:",
+      "options": {
+        "A": "Que bloquean el TNF (factor de necrosis tumoral).",
+        "B": "La estructura de Adalimumab es la de IgG1 humana e Infliximab es una proteína de fusión dimérica totalmente humana, producida por tecnología de ADN recombinante en un sistema de expresión de 164 células de mamífero.",
+        "C": "La frecuencia de aparición de anticuerpos anti-fármaco es la misma para los dos fármacos citados.",
+        "D": "Todas las anteriores son ciertas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-46",
+      "topic": "Común"
+    },
+    {
+      "number": 47,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "Para cada Inmunoglobulina (Ig) E hay un total de 12 regiones determinantes de complementariedad.",
+        "B": "Las regiones hipervariables o regiones determinantes de complementariedad de las Ig están próximas en la secuencia de aminoácidos.",
+        "C": "Para cada Ig A secretada hay un total de 18 regiones hipervariables.",
+        "D": "En los dominios de plegamiento de las Ig las regiones hipervariables quedan protegidas del contacto físico con el antígeno."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-47",
+      "topic": "Común"
+    },
+    {
+      "number": 48,
+      "stem": "Los anticuerpos antiendomisio detectados mediante inmunofluorescencia indirecta sobre portas de esófago de mono van dirigidos frente a:",
+      "options": {
+        "A": "Péptidos de Gliadina.",
+        "B": "Péptidos de Gliadina deaminada.",
+        "C": "Transglutaminasa tisular.",
+        "D": "Reticulina."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-48",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 49,
+      "stem": "En una inmunodeficiencia combinada grave con cifras mantenidas de linfocitos B (IDCG T-B+), ¿qué alteración genética tiene menor probabilidad de ser encontrada?:",
+      "options": {
+        "A": "Mutaciones de ADA (Adenosina Desaminasa).",
+        "B": "Mutaciones de JAK3 (Janus kinase 3).",
+        "C": "Mutaciones de CD45 (Protein Tyrosine Phosphatase Receptor Type C).",
+        "D": "Mutaciones de CD3e (CD3 epsilon)."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-49",
+      "topic": "Común"
+    },
+    {
+      "number": 50,
+      "stem": "Si C3=normal, C4=normal, vía clásica=normal, vía alternativa=0, significa que:",
+      "options": {
+        "A": "Hay un déficit genético de C6.",
+        "B": "Hay un déficit de factores de la vía común (C5-C9) por consumo excesivo.",
+        "C": "Es probable que haya un déficit de Factor B.",
+        "D": "Ninguno de los anteriores."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-50",
+      "topic": "Común"
+    },
+    {
+      "number": 51,
+      "stem": "Indique la respuesta correcta respecto los antígenos T-independientes (T-I):",
+      "options": {
+        "A": "Se puede producir cambio de isotipo en la repuesta B que inducen.",
+        "B": "Generan memoria inmunológica.",
+        "C": "Los de tipo 2 inducen la agregación masiva del receptor de células B y la activación del linfocito B.",
+        "D": "Se puede producir hipermutación somática en la respuesta B que inducen."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-51",
+      "topic": "Común"
+    },
+    {
+      "number": 52,
+      "stem": "¿Con qué receptor NO se ha descrito que HLA-G interaccione para ejercer efectos inmunomoduladores?:",
+      "options": {
+        "A": "KIR2DL4 (CD158d).",
+        "B": "LILRB1 (ILT2/CD85j).",
+        "C": "LILRB2 (ILT4/CD85d).",
+        "D": "CD94/NKG2A."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-52",
+      "topic": "Común"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué efecto se produce en el tratamiento con inmunoglobulinas intravenosas?:",
+      "options": {
+        "A": "Presencia de anticuerpos anti-idiotipo que neutralizan auto-anticuerpos patogénicos.",
+        "B": "Disminuyen la maduración, función y diferenciación de las células dendríticas.",
+        "C": "No poseen efectos anti-inflamatorios.",
+        "D": "Estimulan la acción del complemento."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-53",
+      "topic": "Común"
+    },
+    {
+      "number": 54,
+      "stem": "Señale cuál de las siguientes patologías se relaciona con un defecto de regulación de la vía alternativa del complemento:",
+      "options": {
+        "A": "Degeneración macular asociada a la edad.",
+        "B": "Esclerosis múltiple.",
+        "C": "Artritis reumatoide.",
+        "D": "Crioglobulinemia mixta."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-54",
+      "topic": "Común"
+    },
+    {
+      "number": 55,
+      "stem": "¿Cuál de los siguientes pares receptor/ligando no es un target anti-check-point en terapia anti- tumoral?:",
+      "options": {
+        "A": "PD-1/PD-L1.",
+        "B": "LAG-3/B7RP1.",
+        "C": "TIM-3/Galectina-9.",
+        "D": "CTLA4/CD80."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-55",
+      "topic": "Común"
+    },
+    {
+      "number": 56,
+      "stem": "Indique cuál de las siguientes opciones representa un mecanismo efector de inmunidad celular:",
+      "options": {
+        "A": "Neutralización de toxinas, virus o bacterias.",
+        "B": "Formación de inmunocomplejos.",
+        "C": "Activación del sistema de Complemento.",
+        "D": "Lisis de células infectadas por virus."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-56",
+      "topic": "Común"
+    },
+    {
+      "number": 57,
+      "stem": "¿Cuál de los siguientes NO es una indicación para Eculizumab en la HPN?:",
+      "options": {
+        "A": "Primer episodio trombótico con compromiso vital.",
+        "B": "Dolor abdominal de repetición.",
+        "C": "Trombosis de repetición.",
+        "D": "Elevado requerimiento de trasfusiones por hemólisis."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-57",
+      "topic": "Común"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué papel juega el interferón (IFN)-gamma en la respuesta inmune antitumoral?:",
+      "options": {
+        "A": "Induce la expresión de quimioquinas.",
+        "B": "Efectos antiproliferativos.",
+        "C": "Inhibe a las células T reguladoras.",
+        "D": "Todas las anteriores son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-58",
+      "topic": "Común"
+    },
+    {
+      "number": 59,
+      "stem": "Indique la respuesta correcta respecto a sistema complemento:",
+      "options": {
+        "A": "La vía clásica fue descubierta después de la alternativa.",
+        "B": "La C3 convertasa de la vía alternativa es C3bBb.",
+        "C": "La única vía de activación del complemento que genera el complejo de ataque a membrana (MAC) es la vía clásica.",
+        "D": "La C5 convertasa de la vía alternativa es C4b2a3b."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-59",
+      "topic": "Común"
+    },
+    {
+      "number": 60,
+      "stem": "¿Cuál de los siguientes NO es un hallazgo descrito en la enfermedad injerto contra huésped agu- da?:",
+      "options": {
+        "A": "Náuseas.",
+        "B": "Liquen plano.",
+        "C": "Aumento de bilirrubina.",
+        "D": "Eritema generalizado."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-60",
+      "topic": "Común"
+    },
+    {
+      "number": 61,
+      "stem": "Paciente de 3 años, en sus antecedentes personales destacan: 3 episodios de otitis media aguda, 1 meningitis Meningocócica y 2 neumonías, una de lóbulo medio y otra de lóbulo superior izquierdo, plaquetas pequeñas al nacimiento. Ha ingresado en 3 ocasiones por púrpura trombopénica, en tres ocasiones los anticuerpos antiplaquetas fueron negativos y en la médula ósea se observan megacariocitos normales. Varios varones de la familia materna habían fallecido en la infancia por procesos infecciosos, plaquetas pequeñas y trombocitopenia. En la exploración física presenta lesiones típicas de dermatitis atópica. En el estudio inmunológico: IgA 420 mg/dl, IgE: 90 U/ml, IgM 129 4 mg/dl, IgG 568 mg/dl. Sugiere un eventual diagnóstico de:",
+      "options": {
+        "A": "Hipogammaglobulinemia transitoria de la infancia.",
+        "B": "Síndrome de Wiskott-Aldrich.",
+        "C": "Síndrome de Hiper IgE.",
+        "D": "Inmunodeficiencia combinada severa ligada al X."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-61",
+      "topic": "Común"
+    },
+    {
+      "number": 62,
+      "stem": "Indique en cuál de las siguientes patologías es más frecuente detectar un patrón C-ANCA mediante Inmunofluorescencia indirecta:",
+      "options": {
+        "A": "Colitis ulcerosa.",
+        "B": "Enfermedad de Crohn.",
+        "C": "Granulomatosis con poliangeitis.",
+        "D": "Poliangeitis microscópica."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-62",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 63,
+      "stem": "Los autoanticuerpos anti-MuSK son de utilidad clínica en el diagnóstico de:",
+      "options": {
+        "A": "La mayoría de los casos de miastenia gravis ocular.",
+        "B": "La mayoría de los casos de miastenia gravis generalizada.",
+        "C": "Miastenia gravis en pacientes con test negativo para autoanticuerpos anti-receptor de la acetilcolina 255 muscular (AChR).",
+        "D": "Miastenia gravis en pacientes con test positivo para autoanticuerpos anti-receptor de la acetilcolina muscular (AChR)."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-63",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 64,
+      "stem": "¿Cuál de estas afirmaciones respecto a las células NK uterinas es cierta?:",
+      "options": {
+        "A": "Muestran un fenotipo similar a las células NK de sangre periférica.",
+        "B": "Son los leucocitos infiltrantes más abundantes en el útero en las primeras etapas del embarazo.",
+        "C": "Juegan un papel decisivo ejerciendo citotoxicidad de las células alogénicas del trofoblasto para limitar su invasión.",
+        "D": "Expresan elevados niveles de CD16 y bajos niveles de CD56."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-64",
+      "topic": "Común"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué afirmación es correcta respecto a los Programas de Formación según la Ley de Ordenación de Profesiones Sanitarias?:",
+      "options": {
+        "A": "Se publicarán en el Boletín Oficial del Estado.",
+        "B": "Los Programas de Formación serán autorizados por el Ministro de Educación.",
+        "C": "El acceso a la formación sanitaria especializada se efectuará por libre designación.",
+        "D": "La oferta de plazas de las convocatorias se fijará en función de la especialidad, su complejidad y el menor coste."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-65",
+      "topic": "Común"
+    },
+    {
+      "number": 66,
+      "stem": "Indique la respuesta correcta respecto a las células linfoides innatas (CLI):",
+      "options": {
+        "A": "Tienen morfología mieloide.",
+        "B": "No expresan marcadores mieloides.",
+        "C": "Tienen memoria inmunológica.",
+        "D": "Expresan receptor de células T (TCR) en membrana."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-66",
+      "topic": "Común"
+    },
+    {
+      "number": 67,
+      "stem": "Las infecciones en los enfermos con Asplenia, incluyen sepsis por encapsulados, además de otros microorganismos capaces de inducir la hemólisis. Entre los microorganismos causantes de infección en este grupo de pacientes se encuentran:",
+      "options": {
+        "A": "S. Pneumoniae, Nocardia y Cryptococcus.",
+        "B": "S. Pneumoniae, N. Gonorrea y N. meningitidis.",
+        "C": "S. Pneumoniae, H. influenzae, babesia y protozoos.",
+        "D": "S. Pneumoniae, Histoplasma Capsulatum, Salmonella."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-67",
+      "topic": "Común"
+    },
+    {
+      "number": 68,
+      "stem": "Indique la población celular que corresponda a células presentadoras de antígeno con expresión constitutiva de moléculas coestimuladoras y del complejo mayor de histocompatibilidad (MHC):",
+      "options": {
+        "A": "Células dendríticas.",
+        "B": "Linfocitos B.",
+        "C": "Queratinocitos.",
+        "D": "Macrófagos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-68",
+      "topic": "Común"
+    },
+    {
+      "number": 69,
+      "stem": "Indique cuál de los siguientes autoanticuerpos no se asocia a hepatitis autoinmune tipo 1:",
+      "options": {
+        "A": "Anticuerpos anti-nucleares.",
+        "B": "Anticuerpos anti-LKM1.",
+        "C": "Anticuerpos anti-antígeno soluble hepático (SLA/LP).",
+        "D": "Anticuerpos anti-actina F."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-69",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 70,
+      "stem": "Fundamentalmente, ¿en qué se diferencia el receptor inhibidor KIR3DL1 del activador KIR3DS1?: (KIR: Killer-cell immunoglobulin-like receptor)",
+      "options": {
+        "A": "En su localización cromosómica.",
+        "B": "En su estructura molecular en la porción extracelular.",
+        "C": "En su estructura molecular en la porción intracelular.",
+        "D": "En su asociación a otros receptores, como por ejemplo de la familia NK2G."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-70",
+      "topic": "Común"
+    },
+    {
+      "number": 71,
+      "stem": "¿Cuál de estos marcadores es más frecuentemente de utilidad para diferenciar células plasmáticas de médula ósea sanas de células plasmáticas tumorales?:",
+      "options": {
+        "A": "CD138.",
+        "B": "CD27.",
+        "C": "CD269.",
+        "D": "CD38."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-71",
+      "topic": "Común"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué deficiencia del complemento hay que sospechar en un paciente de adolescente de 15 años con meningitis por meningococo NO B serogrupo Y?:",
+      "options": {
+        "A": "Deficiencia de C2 del complemento.",
+        "B": "Deficiencia de C8.",
+        "C": "Deficiencia de C5.",
+        "D": "Deficiencia de Properdina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-72",
+      "topic": "Común"
+    },
+    {
+      "number": 73,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "La vaina linfoide periarteriolar (PAL) se encuentra en la pulpa roja del bazo.",
+        "B": "El conducto torácico vierte la linfa a la sangre por la vena subclavia izquierda.",
+        "C": "En los centros germinales de los ganglios linfáticos los linfocitos B están en reposo.",
+        "D": "En los folículos primarios de los ganglios linfáticos hay linfocitos T activados."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-73",
+      "topic": "Común"
+    },
+    {
+      "number": 74,
+      "stem": "¿En cuál de los siguientes contextos clínicos NO está recomendado el uso de gammaglobulina intravenosa?:",
+      "options": {
+        "A": "Tratamiento sustitutivo en inmunodeficiencias humorales.",
+        "B": "Prevención de la gammapatía monoclonal de significado incierto (MGUS).",
+        "C": "Tratamiento del síndrome de Kawasaki.",
+        "D": "Manejo de patología neurológicas inflamatoria/autoinmune (Sd. Guillan-Barré, esclerosis múltiple)."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-74",
+      "topic": "Común"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué afirmación es correcta en relación a la expansión clonal de los linfocitos T?:",
+      "options": {
+        "A": "Tiene lugar en el timo.",
+        "B": "Requiere la interacción de CTLA4 con B7.1 y B7.2.",
+        "C": "Requiere coestimulación mediada por CD28.",
+        "D": "Acontece fundamentalmente en el centro germinal."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-75",
+      "topic": "Común"
+    },
+    {
+      "number": 76,
+      "stem": "C3=normal, C4=normal, C1inh funcional=normal y C1q=normal, este perfil analítico es compatible con el diagnóstico de:",
+      "options": {
+        "A": "Angioedema idiopático.",
+        "B": "Angioedema hereditario tipo I.",
+        "C": "Angioedema hereditario tipo II.",
+        "D": "Ninguno de los anteriores."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-76",
+      "topic": "Común"
+    },
+    {
+      "number": 77,
+      "stem": "Indique la afirmación incorrecta:",
+      "options": {
+        "A": "El contacto inicial de un linfocito T virgen con del endotelio vascular está mediado por la L-Selectina.",
+        "B": "Las vénulas de endotelio alto (HEV) expresan moléculas de adhesión de forma constitutiva.",
+        "C": "La recirculación de los linfocitos implica a las mismas moléculas de adhesión que el asentamiento o “homing”.",
+        "D": "Las selectinas son las responsables del primer contacto entre leucocitos y células endoteliales."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-77",
+      "topic": "Común"
+    },
+    {
+      "number": 78,
+      "stem": "Señale cuál de las paraproteínas siguientes es la más probable si el proteinograma muestra un pico monoclonal en la región beta2:",
+      "options": {
+        "A": "IgD.",
+        "B": "IgM.",
+        "C": "IgA.",
+        "D": "IgG."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-78",
+      "topic": "Común"
+    },
+    {
+      "number": 79,
+      "stem": "Indique la respuesta correcta:",
+      "options": {
+        "A": "Un linfocito B maduro puede reconocer dos epítopos diferentes de forma simultánea.",
+        "B": "Un individuo deficiente en TdT tiene una menor diversidad de linfocitos B maduros.",
+        "C": "Un individuo deficiente en RAG tiene una menor diversidad de linfocitos T maduros y no produce 428 linfocitos B.",
+        "D": "Un linfocito B maduro no puede expresar dos receptores de célula B (BCR) diferentes de forma simultánea."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-79",
+      "topic": "Común"
+    },
+    {
+      "number": 80,
+      "stem": "Señale a qué patología se asocian los anticuerpos anti-BMZ (basal membrane zone) detectados mediante inmunofluorescencia indirecta sobre esófago de mono:",
+      "options": {
+        "A": "Penfigoide de membranas mucosas.",
+        "B": "Penfigoide gestationis.",
+        "C": "Penfigoide cicatricial.",
+        "D": "A todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-80",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 81,
+      "stem": "Indique la afirmación correcta:",
+      "options": {
+        "A": "La respuesta Th2 de los linfocitos T CD4+ induce activación de los eosinófilos.",
+        "B": "La respuesta Th1 de los linfocitos T CD4+ induce la producción de anticuerpos IgE por linfocitos B. 466",
+        "C": "La respuesta Th2 de los linfocitos T CD4+ induce la activación de los neutrófilos.",
+        "D": "La respuesta Th1 de los linfocitos T CD4+ induce la supresión de la actividad de los macrófagos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-81",
+      "topic": "Común"
+    },
+    {
+      "number": 82,
+      "stem": "Un hombre de 45 años consulta por síndrome diarreico y fiebre, entre sus antecedentes 3 neumonías en la edad adulta. ¿Cuál de los siguientes estudios debemos solicitar?:",
+      "options": {
+        "A": "Inmunoglobulinas séricas, test de capacidad de producción de anticuerpos.",
+        "B": "Test de fagocitosis y metabolismo oxidativo de los neutrófilos.",
+        "C": "Estudio del repertorio y clonalidad de los linfocitos T (alfa/beta).",
+        "D": "Test de apoptosis en linfocitos circulantes."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-82",
+      "topic": "Común"
+    },
+    {
+      "number": 83,
+      "stem": "La especificidad diagnóstica de los anticuerpos anticardiolipinas aumenta si en los tests correspondientes se utiliza como antígeno:",
+      "options": {
+        "A": "Únicamente cardiolipina.",
+        "B": "Cardiolipina + calreticulina.",
+        "C": "Cardiolipina + Difosfatidil-glicerol.",
+        "D": "Cardiolipina + Beta2-glicoproteína I."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-83",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 84,
+      "stem": "El efecto anti-tumoral y/o anti-leucémico del trasplante haploidéntico de progenitores hematopoyéticos se basa en:",
+      "options": {
+        "A": "Maximizar la compatibilidad entre los receptores KIR que portan donante y receptor.",
+        "B": "Inducir una situación de “Missing-self” entre donante y receptor, donde al enfermo le falten ligandos 328 HLA-I reconocidos por las células NKs del donante.",
+        "C": "Evitar disparidades en HLA-C entre donante y receptor.",
+        "D": "Inducir una situación de “Missing-self” entre donante y receptor, donde al donante le falten ligandos HLA-I reconocidos por las células NKs del enfermo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-84",
+      "topic": "Común"
+    },
+    {
+      "number": 85,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "La hematopoyesis se produce en el bazo.",
+        "B": "En la pulpa roja del bazo se encuentra el tejido linfoide más concentrado.",
+        "C": "La hemocatéresis se produce en la médula ósea.",
+        "D": "Las células madre hematopoyéticas generan las células sanguíneas en el adulto."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-85",
+      "topic": "Común"
+    },
+    {
+      "number": 86,
+      "stem": "¿En la secuencia de co-estimulación entre la célula T y la APC, es correcto decir que:",
+      "options": {
+        "A": "Se requiere co-expresión de B7-1 (CD80) y B7-2 (CD86) en la APC para que interaccionen simultáneamente con CTLA-4 y CD28, respectivamente, y desencadenen una respuesta T efectiva.",
+        "B": "La interacción de CD28 del linfocito T con su ligando B7-2 (CD86) en la APC sería la interacción 366 que inicialmente acompaña a la señal antígeno-específica para inducir una estimulación efectiva.",
+        "C": "La interacción de CTLA-4 con sus ligandos B7 up-regula la expresión de CD28 para estimular aún más la respuesta T.",
+        "D": "A, B y C son ciertas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-86",
+      "topic": "Común"
+    },
+    {
+      "number": 87,
+      "stem": "La Inmunodeficiencia humoral de origen secundario, por producción disminuida de inmunoglobulinas funcionales que se observa en el mieloma múltiple o la leucemia linfoide crónica, se asocia con frecuencia a la infección por cualquiera de los siguientes microorganismos, EXCEPTO:",
+      "options": {
+        "A": "Neisseria Meningitidis.",
+        "B": "Haemophilus influenzae.",
+        "C": "Mycobacterium tuberculosis.",
+        "D": "Giardia Lamblia."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-87",
+      "topic": "Común"
+    },
+    {
+      "number": 88,
+      "stem": "Los anticuerpos anti-SRP se asocian preferentemente a:",
+      "options": {
+        "A": "Miopatía necrotizante inmunomediada (IMNM).",
+        "B": "Polimiositis (PM).",
+        "C": "Dermatomiositis (DM).",
+        "D": "Miositis por cuerpos de inclusión (IBM)."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-88",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 89,
+      "stem": "La acción antitumoral de los leucocitos tiene lugar a través de:",
+      "options": {
+        "A": "La producción de especies reactivas de oxígeno.",
+        "B": "La expresión de TRAIL.",
+        "C": "La producción de IFN-gamma.",
+        "D": "A, B, y C son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-89",
+      "topic": "Común"
+    },
+    {
+      "number": 90,
+      "stem": "Según el artículo 10 de la Ley General de Sanidad, son derechos respecto a las distintas adminis- traciones sanitarias:",
+      "options": {
+        "A": "El respecto a la personalidad, dignidad humana e intimidad.",
+        "B": "La confidencialidad de toda la información relacionada con su proceso y su estancia en instituciones 008 sanitarias.",
+        "C": "A que se le asigne un médico.",
+        "D": "Todas las respuestas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-90",
+      "topic": "Común"
+    },
+    {
+      "number": 91,
+      "stem": "¿Cuál es el desequilibrio de unión más estrecho entre estos genes HLA?:",
+      "options": {
+        "A": "HLA-B y HLA-C.",
+        "B": "HLA-B y HLA-DPB1.",
+        "C": "HLA-DRB1 y DPB1.",
+        "D": "HLA-A y HLA-C."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-91",
+      "topic": "Común"
+    },
+    {
+      "number": 92,
+      "stem": "¿Cuál de estas inmunodeficiencias NO tiene el trasplante de progenitores de médula ósea como indicación principal de tratamiento?:",
+      "options": {
+        "A": "Síndrome de Wiskott-Aldrich (WAS).",
+        "B": "Deficiencia de adhesión de leucocitos tipo I (LAD).",
+        "C": "Enfermedad granulomatosa crónica (CGD).",
+        "D": "Síndrome linfoproliferativo autoinmune (ALPS)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-92",
+      "topic": "Común"
+    },
+    {
+      "number": 93,
+      "stem": "En la vacunación, ¿cuál de las siguientes respuestas es incorrecta?:",
+      "options": {
+        "A": "La gran ventaja de las vacunas microbianas atenuadas es que desencadenan las respuestas inmu- nitarias innatas y adaptativas de la misma forma que lo haría el microorganismo patógeno.",
+        "B": "Las vacunas proteínicas purificadas estimulan la aparición de linfocitos T cooperadores y de res- 174 puestas de anticuerpos y generan una respuesta potente de Linfocitos T citotóxicos.",
+        "C": "Las vacunas de antígenos polisacárido bacterianos tienden a desencadenar respuestas de anti- cuerpos de afinidad baja.",
+        "D": "La principal preocupación de las vacunas víricas o bacterianas atenuadas es la seguridad."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-93",
+      "topic": "Común"
+    },
+    {
+      "number": 94,
+      "stem": "¿Cuál es la función principal de las células denominadas Asesinas Naturales (células NK)?:",
+      "options": {
+        "A": "Fagocitar células tumorales y células infectadas por virus.",
+        "B": "Destruir células tumorales y células infectadas por virus.",
+        "C": "Secretar sustancias que activan el complemento (C’).",
+        "D": "Eliminar parásitos extracelulares."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-94",
+      "topic": "Común"
+    },
+    {
+      "number": 95,
+      "stem": "Paciente de 35 años, mientras paseaba por el campo y tras la picadura de una abeja, presenta urticaria, eritema, disnea y shock. ¿Cuál es el tratamiento más resolutivo para este paciente?:",
+      "options": {
+        "A": "La administración de un antihistamínico.",
+        "B": "La administración de adrenalina intramuscular.",
+        "C": "La administración de un corticoide inhalado.",
+        "D": "La administración endovenosa de teofilina."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-95",
+      "topic": "Común"
+    },
+    {
+      "number": 96,
+      "stem": "¿Cuál de las siguientes afirmaciones sobre la citometría de flujo es falsa?:",
+      "options": {
+        "A": "Se utiliza de forma habitual en el diagnóstico de tumores sólidos.",
+        "B": "Es muy útil para estudiar la composición celular de distintos líquidos biológicos.",
+        "C": "Se basa en un sistema óptico, fluídico y electrónico.",
+        "D": "La dispersión lateral de la luz es proporcional a la complejidad o granularidad celular."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-96",
+      "topic": "Común"
+    },
+    {
+      "number": 97,
+      "stem": "Una célula con el fenotipo CD3+, CD4+, CD5-, CD19-, y CD21- podría ser:",
+      "options": {
+        "A": "Un linfocito B.",
+        "B": "Un linfocito T.",
+        "C": "Un macrófago.",
+        "D": "Una célula dendrítica."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-97",
+      "topic": "Común"
+    },
+    {
+      "number": 98,
+      "stem": "Es un haplotipo HLA caucasoide muy frecuente en las poblaciones de toda Europa:",
+      "options": {
+        "A": "A*29-B*44-DRB1*03",
+        "B": "A*01-B*08-DRB1*03",
+        "C": "A*33-B*14-DRB1*08",
+        "D": "A*02-B*14-DRB1*01"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-98",
+      "topic": "Común"
+    },
+    {
+      "number": 99,
+      "stem": "El tampón usado en el estudio funcional de la vía alternativa del complemento debe contener:",
+      "options": {
+        "A": "Calcio y magnesio.",
+        "B": "EGTA y magnesio.",
+        "C": "EGTA y calcio.",
+        "D": "EDTA y magnesio."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-99",
+      "topic": "Común"
+    },
+    {
+      "number": 100,
+      "stem": "Una célula con fenotipo CD19+CD34+ es una célula:",
+      "options": {
+        "A": "Mieloide inmadura.",
+        "B": "B madura.",
+        "C": "B inmadura.",
+        "D": "Pluripotente sin linaje."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-100",
+      "topic": "Común"
+    },
+    {
+      "number": 101,
+      "stem": "El diagnóstico de angioedema hereditario es altamente improbable si la concentración sérica de:",
+      "options": {
+        "A": "C3 está dentro del rango de normalidad.",
+        "B": "C1q está dentro del rango de normalidad.",
+        "C": "C4 está dentro del rango de normalidad.",
+        "D": "C1inh está dentro del rango de normalidad."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-101",
+      "topic": "Común"
+    },
+    {
+      "number": 102,
+      "stem": "Indique la molécula que no participa en la vía de las lectinas de activación de complemento:",
+      "options": {
+        "A": "Proteína MASP.",
+        "B": "Proteína C4.",
+        "C": "Proteína C1.",
+        "D": "Proteína de unión a manosas (MBP)."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-102",
+      "topic": "Común"
+    },
+    {
+      "number": 103,
+      "stem": "Señale la afirmación FALSA en relación con la anemia de Fanconi:",
+      "options": {
+        "A": "Es característica la inestabilidad cromosómica.",
+        "B": "En caso de trasplante de progenitores hematopoyéticos, se debe reducir el régimen de acondicio- 149 namiento.",
+        "C": "Es la hipoplasia medular congénita más frecuente.",
+        "D": "Es característica la macrocitosis y persistencia de HbF en los pacientes asintomáticos."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-103",
+      "topic": "Común"
+    },
+    {
+      "number": 104,
+      "stem": "Indique cuál de las siguientes patologías se caracteriza por la presencia de altos títulos de anticuerpos anti-U1RNP70:",
+      "options": {
+        "A": "Enfermedad mixta del tejido conectivo.",
+        "B": "Enfermedad indiferenciada del tejido conectivo.",
+        "C": "Lupus eritematoso sistémico.",
+        "D": "Esclerosis sistémica."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-104",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 105,
+      "stem": "Indique la respuesta correcta respecto a los ganglios linfáticos:",
+      "options": {
+        "A": "La corteza es una zona rica en linfocitos T.",
+        "B": "Los folículos primarios presentan linfocitos B activados proliferando.",
+        "C": "Los centros germinales se encuentran en la paracorteza.",
+        "D": "En la médula hay linfocitos B activados."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-105",
+      "topic": "Común"
+    },
+    {
+      "number": 106,
+      "stem": "Según el artículo 1 de la Ley General de Sanidad, son titulares del derecho a la protección de la salud y a la atención sanitaria:",
+      "options": {
+        "A": "Todos los españoles y los ciudadanos de Europa.",
+        "B": "Todos los ciudadanos que estando en territorio nacional precisen asistencia sanitaria.",
+        "C": "Solo los ciudadanos españoles.",
+        "D": "Todos los españoles y los ciudadanos extranjeros que tengan establecida su residencia en el territo- rio nacional."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-106",
+      "topic": "Común"
+    },
+    {
+      "number": 107,
+      "stem": "Indique el patrón nuclear de inmunofluorescencia sobre sustrato HEp2 que se corresponde con anticuerpos anti-fibrilarina:",
+      "options": {
+        "A": "Nucleolar grumoso.",
+        "B": "Nucleolar granular.",
+        "C": "Nucleolar homogéneo.",
+        "D": "Perinucleolar."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-107",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 108,
+      "stem": "Indique la respuesta correcta respecto al número de leucocitos en sangre periférica de una persona sana:",
+      "options": {
+        "A": "Los neutrófilos son menos abundantes que los linfocitos.",
+        "B": "Las células NK son más abundantes que los linfocitos T.",
+        "C": "Los linfocitos B son más abundantes que los linfocitos T.",
+        "D": "Los linfocitos T citotóxicos son menos abundantes que los linfocitos T colaboradores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-108",
+      "topic": "Común"
+    },
+    {
+      "number": 109,
+      "stem": "En relación a un paciente con sospecha clínica de miastenia gravis generalizada y un test negativo para anticuerpos anti-receptor muscular de acetilcolina (AChR) podemos afirmar:",
+      "options": {
+        "A": "Es muy poco probable que tenga un timoma.",
+        "B": "Es muy probable que tenga un timoma.",
+        "C": "Se descarta el diagnóstico de miastenia gravis ocular.",
+        "D": "Se descarta el diagnóstico de miastenia gravis generalizada."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-109",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 110,
+      "stem": "Señale la respuesta correcta: Art.24 “La Asamblea Regional estará constituida por diputados ele- gidos por un período de cuatro años mediante…:",
+      "options": {
+        "A": "Sufragio universal y directo.",
+        "B": "Sufragio universal, libre y secreto.",
+        "C": "Sufragio universal.",
+        "D": "Sufragio universal, libre, igual, directo y secreto."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-110",
+      "topic": "Común"
+    },
+    {
+      "number": 111,
+      "stem": "En inmunofluorescencia indirecta sobre esófago de mono un patrón anti-desmosomas se asocia a:",
+      "options": {
+        "A": "Penfigoide bulloso.",
+        "B": "Pénfigo vulgaris.",
+        "C": "Penfigoide gestationis.",
+        "D": "Penfigoide cicatricial."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-111",
+      "topic": "Común"
+    },
+    {
+      "number": 112,
+      "stem": "Tras un trasplante mieloablativo de progenitores hematopoyéticos, ¿cuál de estas poblaciones leucocitarias juega un papel más relevante frente a las infecciones virales en los primeros meses post-trasplante?:",
+      "options": {
+        "A": "Células NK.",
+        "B": "Linfocitos T CD8+ citotóxicos.",
+        "C": "Interacción célula dendrítica / célula T CD4+ colaboradora.",
+        "D": "Células fagocíticas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-112",
+      "topic": "Común"
+    },
+    {
+      "number": 113,
+      "stem": "Indique el tipo celular que podría corresponder a una célula cuyo análisis de ADN revela que no se ha producido el reordenamiento de la región variable de las lnmunoglobulinas y el primer segmento génico de la región constante que aparece en sentido 5´-3´corresponde a Cµ:",
+      "options": {
+        "A": "Una célula plasmática secretora de IgM.",
+        "B": "Un linfocito B virgen.",
+        "C": "Un linfocito T.",
+        "D": "Linfocito B memoria."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-113",
+      "topic": "Común"
+    },
+    {
+      "number": 114,
+      "stem": "En el síndrome de Wiskott-Aldrich, ¿cuál de los siguientes enunciados es CORRECTO?:",
+      "options": {
+        "A": "Los pacientes con esta patología tienen una sensibilidad radiológica incrementada y riesgo de rotura cromosómica.",
+        "B": "Está causada por mutaciones en el gen IL2RG.",
+        "C": "La terapia génica ha sido altamente efectiva en algunos casos, y se reserva para aquellos casos que no responden o no son candidatos a TMO.",
+        "D": "El trasplante de progenitores hematopoyéticos es la única terapia curativa."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-114",
+      "topic": "Común"
+    },
+    {
+      "number": 115,
+      "stem": "En un estudio de inmunofenotipo mediante citometría de flujo, la intensidad media de fluorescencia (IMF) de un marcador inmunofenotípico es proporcional:",
+      "options": {
+        "A": "Al porcentaje de células positivas para dicho parámetro.",
+        "B": "A la concentración del reactivo utilizado para marcar.",
+        "C": "Al porcentaje de compensación frente al resto de marcadores.",
+        "D": "Al número de moléculas presentes en la célula para dicho marcador."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-115",
+      "topic": "Común"
+    },
+    {
+      "number": 116,
+      "stem": "El haplotipo HLA DRB1*03:01-DQA1*05:01-DQB1*02:01 está asociado a riesgo o susceptibilidad de padecer:",
+      "options": {
+        "A": "Enfermedad Celiaca.",
+        "B": "Síndrome de Sjögren.",
+        "C": "Diabetes Mellitus tipo I.",
+        "D": "Todas son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-116",
+      "topic": "Común"
+    },
+    {
+      "number": 117,
+      "stem": "Las células NK (Natural Killer):",
+      "options": {
+        "A": "Son capaces de reconocer determinantes antigénicos de células tumorales.",
+        "B": "Únicamente se encuentran en órganos linfoides.",
+        "C": "Únicamente se encuentran en sangre circulante.",
+        "D": "Poseen memoria inmunológica como los linfocitos T."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-117",
+      "topic": "Común"
+    },
+    {
+      "number": 118,
+      "stem": "¿De qué Área de Salud es hospital de referencia el Hospital Clínico Universitario Virgen de la Arrixaca?:",
+      "options": {
+        "A": "Área I.",
+        "B": "Área II y III.",
+        "C": "Área V.",
+        "D": "Área II."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-118",
+      "topic": "Común"
+    },
+    {
+      "number": 119,
+      "stem": "Las vacunas anti-alérgicas proceden mayoritariamente de:",
+      "options": {
+        "A": "Extractos naturales.",
+        "B": "Antígenos recombinantes.",
+        "C": "Viromas transformados.",
+        "D": "Anticuerpos específicos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-119",
+      "topic": "Común"
+    },
+    {
+      "number": 120,
+      "stem": "Cifras elevadas (>1.5% del total de linfocitos) de linfocitos T CD3+ TCRalfa/beta+ CD4- CD8- es característico ¿de qué inmunodeficiencia?:",
+      "options": {
+        "A": "Síndrome de Di George.",
+        "B": "Inmunodeficiencia combinada severa (SCID).",
+        "C": "Síndrome de disfunción inmune, poliendocrinopatía y enteropatía ligado a Cromosoma X (IPEX).",
+        "D": "Síndrome linfoproliferativo autoinmune (ALPS)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-120",
+      "topic": "Común"
+    },
+    {
+      "number": 121,
+      "stem": "Indique la respuesta correcta:",
+      "options": {
+        "A": "La lisis de las células diana por células NK está restringida por MHC.",
+        "B": "Las células NK expresan la maquinaria citolítica de manera inducible, no constitutiva.",
+        "C": "Las células sanas siempre expresan ligandos de receptores inhibidores de lisis de células NK.",
+        "D": "La respuesta de lisis de células infectadas por virus por células NK es posterior a la activación de los linfocitos T citotóxicos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-121",
+      "topic": "Común"
+    },
+    {
+      "number": 122,
+      "stem": "Una expansión de células CD34 positivas corresponde a una expansión de:",
+      "options": {
+        "A": "Células progenitoras de médula ósea.",
+        "B": "Células plasmáticas.",
+        "C": "Linfocitos T.",
+        "D": "Mastocitos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-122",
+      "topic": "Común"
+    },
+    {
+      "number": 123,
+      "stem": "Varón 23 años sin patología previa, que comienza con neumonías de repetición en un periodo de 6 meses y trombopenia. Tras descartar las causas secundarias de hipogammaglobulinemia, en la analítica se detecta: IgG 20 mg/dl, con descenso significativo de todas las subclases IgG, IgA < 6 mg/dl, IgM: 10 mg/dl, en el estudio de poblaciones linfocitarias destaca únicamente linfopenia B CD19+, en el estudio de subpoblaciones B de memoria se aprecia una parada madurativa en el estadio Naive, con un incremento significativo de la subpoblación B 21low: 21%, B 2 microglobulina 4 mg/dl. Proteinograma sérico policlonal con descenso de la fracción gamma y PBJ 141 negativa. Ausencia de Isohemaglutininas. ¿Qué diagnóstico le sugiere?:",
+      "options": {
+        "A": "Se trata de un déficit absoluto de IgA.",
+        "B": "Agammaglobulinemia ligada al cromosoma X.",
+        "C": "Inmunodeficiencia Común Variable.",
+        "D": "Déficit de subclases IgG."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-123",
+      "topic": "Común"
+    },
+    {
+      "number": 124,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "Las inmunoglobulinas ancladas a membrana del linfocito se llaman también receptores de células T.",
+        "B": "Una molécula de inmunoglobulina sólo puede unir una molécula de antígeno.",
+        "C": "El antígeno se une a la porción Fc de la inmunoglobulina.",
+        "D": "El epítopo es la parte del antígeno que contacta con la molécula de inmunoglobulina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-124",
+      "topic": "Común"
+    },
+    {
+      "number": 125,
+      "stem": "El registro español de donantes de médula REDMO no permite actualmente la inclusión de donantes voluntarios de médula en España con una edad superior a:",
+      "options": {
+        "A": "55 años.",
+        "B": "60 años.",
+        "C": "40 años.",
+        "D": "No hay edad límite."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-125",
+      "topic": "Común"
+    },
+    {
+      "number": 126,
+      "stem": "De un paciente con un resultado negativo para anticuerpos antinucleares mediante inmunofluorescencia indirecta sobre células HEP2 podemos afirmar:",
+      "options": {
+        "A": "Se descarta cualquier patología relacionada con anticuerpos antinucleares positivos.",
+        "B": "El paciente no padece de lupus eritematoso sistémico.",
+        "C": "El paciente no padece una enfermedad del tejido conectivo.",
+        "D": "Ninguna de las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-126",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 127,
+      "stem": "Indique la respuesta correcta:",
+      "options": {
+        "A": "El análisis de proliferación de linfocitos T se puede realizar con timidina tritiada.",
+        "B": "La fitohemaglutinina (PHA) se emplea en ensayos de actividad de eosinófilos.",
+        "C": "La dihidrorodamina 123 (DHR123) se emplea en ensayos funcionales de linfocitos.",
+        "D": "El forbol miristato acetato (PMA) y la ionomicina se emplean en ensayos de actividad de mastocitos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-127",
+      "topic": "Común"
+    },
+    {
+      "number": 128,
+      "stem": "Si las concentraciones séricas de C3 y C4 están dentro de la normalidad, la actividad funcional de la vía clásica=0 y la actividad funcional de la vía alternativa es normal, lo más probable es que estemos ante:",
+      "options": {
+        "A": "Un déficit de C2.",
+        "B": "Un déficit de C1q.",
+        "C": "Un déficit de C1s.",
+        "D": "Un déficit funcional de C4."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-128",
+      "topic": "Común"
+    },
+    {
+      "number": 129,
+      "stem": "El análisis del ADN de una célula revela que se ha producido el reordenamiento de la región variable de lnmunoglobulina y el primer segmento génico de la región constante que aparece en sentido 5´-3´corresponde a Cγ1 (gamma1). Indique la respuesta correcta:",
+      "options": {
+        "A": "Esa célula podría ser una célula plasmática secretora de IgA.",
+        "B": "Esa célula podría ser un linfocito B que podría hacer posteriormente un cambio de isotipo a IgM.",
+        "C": "Esa célula podría corresponder a un linfocito B memoria.",
+        "D": "Esa célula podría corresponder a un linfocito B virgen."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-129",
+      "topic": "Común"
+    },
+    {
+      "number": 130,
+      "stem": "En inmunofluorescencia indirecta sobre sustrato HEp2 una tinción moteada fina del nucleoplasma en interfase y ausencia de tinción de cromatina en metafase suele corresponder a:",
+      "options": {
+        "A": "Anticuerpos anti-SSA.",
+        "B": "Anticuerpos anti-DNA.",
+        "C": "Anticuerpos anti-histonas.",
+        "D": "Ninguno de los anteriores."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-130",
+      "topic": "Común"
+    },
+    {
+      "number": 131,
+      "stem": "Indique a qué población celular se refiere la teoría de la selección clonal de Burnet:",
+      "options": {
+        "A": "Los linfocitos.",
+        "B": "Los leucocitos.",
+        "C": "Los monocitos.",
+        "D": "Las células dendríticas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-131",
+      "topic": "Común"
+    },
+    {
+      "number": 132,
+      "stem": "Los estudios de quimerismo hematopoyético que se realizan tras un trasplante de progenitores hematopoyéticos:",
+      "options": {
+        "A": "Solo se realizan ante la sospecha de rechazo del injerto.",
+        "B": "Permiten valorar la intensidad de la reacción injerto contra huésped.",
+        "C": "Permiten predecir un fallo del injerto y una posible recaída de la enfermedad.",
+        "D": "Se utilizan principalmente para monitorizar la eficacia de la terapia inmunosupresora."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-132",
+      "topic": "Común"
+    },
+    {
+      "number": 133,
+      "stem": "Indique qué situación podría ser responsable de la elevación de triptasa total en suero:",
+      "options": {
+        "A": "Activación de linfocitos B.",
+        "B": "Activación de mastocitos.",
+        "C": "Activación de neutrófilos.",
+        "D": "Activación de linfocitos T."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-133",
+      "topic": "Común"
+    },
+    {
+      "number": 134,
+      "stem": "Para la selección de un donante idóneo de progenitores hematopoyéticos no relacionado, ¿qué metodología es actualmente imprescindible?:",
+      "options": {
+        "A": "HLA clase-I y clase-II de baja resolución.",
+        "B": "Quimerismo de donante y receptor.",
+        "C": "HLA clase-I y clase-II de alta resolución.",
+        "D": "Genética de receptores KIR y ligandos KIR."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-134",
+      "topic": "Común"
+    },
+    {
+      "number": 135,
+      "stem": "Marque el patrón nuclear de inmunofluorescencia sobre sustrato HEp2 que se corresponde con anticuerpos anti-RNA polimerasa III:",
+      "options": {
+        "A": "Nucleolar granular.",
+        "B": "Nuclear granular grueso.",
+        "C": "Nucleolar homogéneo.",
+        "D": "Nuclear homogéneo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-135",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 136,
+      "stem": "Según el Estatuto de Autonomía de la Región de Murcia, el Presidente de la Comunidad Autónoma:",
+      "options": {
+        "A": "Es elegido por la Asamblea Regional de entre sus miembros y nombrado por el Rey.",
+        "B": "Es propuesto por el Presidente de la Asamblea Regional y nombrado por el Pleno de la misma.",
+        "C": "Es nombrado por el Rey a propuesta del Presidente del Gobierno de España.",
+        "D": "Es nombrado por el Congreso de Diputados mediante Ley orgánica a propuesta de la Asamblea Regional de Murcia."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-136",
+      "topic": "Común"
+    },
+    {
+      "number": 137,
+      "stem": "Los anticuerpos en la aloinmunización HNA no están implicados en:",
+      "options": {
+        "A": "Lesión pulmonar aguda asociada a la transfusión.",
+        "B": "Reacción febril no hemolítica.",
+        "C": "Neutropenia neonatal aloinmune.",
+        "D": "Trombocitopenia neonatal aloinmune."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-137",
+      "topic": "Común"
+    },
+    {
+      "number": 138,
+      "stem": "Según el estado de conocimiento actual, frente a una solicitud de estudio inmunológico desde una unidad de reproducción asistida para una mujer con abortos de repetición, sin alteraciones anatómicas o clínicas, ¿qué estudios llevaría a cabo?: (HLA: human leuciyte antigens; KIR: killer-cell immunoglobulin-like receptor)",
+      "options": {
+        "A": "HLA de clase-I (ligandos KIR) en ambos progenitores y estudio genético de receptores KIR sólo en la madre.",
+        "B": "HLA de clase-I (ligandos KIR) en ambos progenitores.",
+        "C": "Estudio genético de receptores KIR en ambos progenitores.",
+        "D": "Estudio genético de receptores KIR y HLA de clase-I (ligandos KIR) sólo en el padre."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-138",
+      "topic": "Común"
+    },
+    {
+      "number": 139,
+      "stem": "Recién nacido de sexo femenino, tras 24 horas de vida presenta crisis convulsivas de tipo tónico. A la exploración se aprecian hipertelorismo, hipoplaxia maxilar, tronco arterioso común, fisura palatina, atresia esofágica y ausencia de timo. El recuento de Linfocitos TCD3+: 300 cel/ mm3, hipocalcemia. ¿Qué diagnóstico le sugiere en primer lugar?:",
+      "options": {
+        "A": "Citomegalovirus congénito.",
+        "B": "Toxoplasmosis congénita.",
+        "C": "Rubeola congénita.",
+        "D": "Posible Síndrome de Di George."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-139",
+      "topic": "Común"
+    },
+    {
+      "number": 140,
+      "stem": "El proceso por el que las células NK destruyen células diana en las que se han unido anticuerpos específicos a antígenos de dichas célula diana se denomina:",
+      "options": {
+        "A": "Citotoxicidad celular dependiente de anticuerpos.",
+        "B": "Opsonización.",
+        "C": "Linfolisis mediada por Fc.",
+        "D": "Muerte celular programada inducida."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-140",
+      "topic": "Común"
+    },
+    {
+      "number": 141,
+      "stem": "Entre los efectos indeseables de los inhibidores de la calcineurina NO se suele encontrar:",
+      "options": {
+        "A": "Nefrotoxicidad.",
+        "B": "Hipoglucemia.",
+        "C": "Hipertensión arterial.",
+        "D": "Síntomas neurológicos."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-141",
+      "topic": "Común"
+    },
+    {
+      "number": 142,
+      "stem": "El marcador de diferenciación CD45 nos permite discriminar:",
+      "options": {
+        "A": "Serie mieloide de la linfoide.",
+        "B": "Serie blanca del resto de series hematopoyéticas.",
+        "C": "Serie monocítica de la granulocítica.",
+        "D": "Células maduras de células inmaduras."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-142",
+      "topic": "Común"
+    },
+    {
+      "number": 143,
+      "stem": "Las determinaciones para evaluar la fijación de complemento de los anticuerpos anti-HLA por tecnología luminex son:",
+      "options": {
+        "A": "C4d.",
+        "B": "C1q y C3d.",
+        "C": "Ninguna es correcta.",
+        "D": "A y B son correctas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-143",
+      "topic": "Común"
+    },
+    {
+      "number": 144,
+      "stem": "Indique que situación podría ser responsable de la elevación de lactoferrina en plasma:",
+      "options": {
+        "A": "Activación de linfocitos B.",
+        "B": "Activación de mastocitos.",
+        "C": "Activación de neutrófilos.",
+        "D": "Activación de células dendríticas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-144",
+      "topic": "Común"
+    },
+    {
+      "number": 145,
+      "stem": "Señale a qué patología se asocia el patrón nuclear de inmunofluorescencia sobre HEp2 denominado “poros de la membrana nuclear/membrana nuclear granular”:",
+      "options": {
+        "A": "Polimiosistis.",
+        "B": "Esclerodermia sistémica cutánea.",
+        "C": "Colangitis biliar primaria.",
+        "D": "Enfermedad mixta del tejido conectivo."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-145",
+      "topic": "Común"
+    },
+    {
+      "number": 146,
+      "stem": "¿Quién nombra al Director Gerente del Servicio Murciano de Salud?:",
+      "options": {
+        "A": "El Consejero competente en materia de sanidad.",
+        "B": "El Presidente del Consejo de Gobierno.",
+        "C": "La Asamblea Regional.",
+        "D": "El Consejo de Gobierno."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-146",
+      "topic": "Común"
+    },
+    {
+      "number": 147,
+      "stem": "Frente a una solicitud de estudio inmunológico para seleccionar el mejor donante para un trasplante haploidéntico de progenitores hematopoyéticos, ¿qué estudios llevaría a cabo para aplicar los diversos modelos de selección actualmente reconocidos? (HLA: human leuciyte antigens; KIR: killer-cell immunoglobulin-like receptor):",
+      "options": {
+        "A": "HLA clase-I (ligandos KIR) en los donantes.",
+        "B": "Estudio genético de receptores KIR en paciente y donantes.",
+        "C": "HLA clase-I (ligandos KIR) y estudio genético de receptores KIR en paciente y donantes.",
+        "D": "El estudio genético de receptores KIR no es necesario realizarlo en los pacientes."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-147",
+      "topic": "Común"
+    },
+    {
+      "number": 148,
+      "stem": "Para diagnosticar un caso de rechazo agudo humoral en trasplante renal, generalmente hay que emplear para asegurarlo:",
+      "options": {
+        "A": "Detección de anticuerpos específicos al donante y biopsia con presencia de depósitos de C4d.",
+        "B": "Aumento de anticuerpos anti-cardiolipinas.",
+        "C": "Solo detectar anticuerpos específicos al donante.",
+        "D": "Cultivo de linfocitos B productores de anticuerpos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-148",
+      "topic": "Común"
+    },
+    {
+      "number": 149,
+      "stem": "Indique la respuesta correcta respecto a las siguientes afirmaciones:",
+      "options": {
+        "A": "Los haptenos son antígenos inmunógenos.",
+        "B": "Los antígenos son moléculas capaces de ser reconocidas por los receptores de células B o T.",
+        "C": "La avidez de la interacción antígeno-anticuerpo representa la fuerza de unión entre el epítopo y el 416 parátope.",
+        "D": "La afinidad representa la fuerza global de la interacción antígeno-anticuerpo cuando intervienen varios sitios de unión."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-149",
+      "topic": "Común"
+    },
+    {
+      "number": 150,
+      "stem": "Señale en cuál de las siguientes patologías es más frecuente encontrar autoanticuerpos anti- Factor B del complemento:",
+      "options": {
+        "A": "Glomerulonefritis postinfecciosa.",
+        "B": "Glomerulonefritis C3.",
+        "C": "Enfermedad por depósitos densos C3.",
+        "D": "Glomerulonefritis membranosa."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "murcia2018-150",
+      "topic": "Autoinmunidad"
+    }
+  ],
+  "cases": []
+}

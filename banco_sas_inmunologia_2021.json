@@ -1,0 +1,2686 @@
+{
+  "exam": "SAS FEA Inmunología 2021 Turno libre",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué Titulo de la vigente Constitución Española de 1978 se dedica a los derechos y deberes fundamentales?",
+      "options": {
+        "A": "El Título Preliminar.",
+        "B": "El Título II.",
+        "C": "El Título I.",
+        "D": "El título V."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-1",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 2,
+      "stem": "Todos los siguientes son derechos reconocidos en el Estatuto de Autonomía de Andalucía (Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía), EXCEPTO:",
+      "options": {
+        "A": "Se reconoce el derecho a declarar la voluntad vital anticipada que deberá respetarse, en los términos que establezca la ley.",
+        "B": "Todos tienen derecho a acceder a la formación profesional y a la educación permanente en los términos que establezca la ley.",
+        "C": "Las mujeres tienen derecho a una protección integral contra la violencia de género, que incluirá medidas preventivas, medidas asistenciales y ayudas públicas.",
+        "D": "Las personas mayores tienen derecho a recibir de los poderes públicos de Andalucía una pensión complementaria a la del Estado, en caso de que esta fuera la mínima."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-2",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 3,
+      "stem": "Entre los principios generales contemplados en el artículo 3 de la Ley General de Sanidad (Ley 14/1986, de 25 de abril) hay uno que se añadió con posterioridad a la aprobación del texto legal, en concreto en el año 2007. ¿Cuál es este principio general?",
+      "options": {
+        "A": "El principio de igualdad entre hombres y mujeres, evitando que, por sus diferencias físicas o por los estereotipos sociales asociados, se produzcan discriminaciones entre ellos en los objetivos y actuaciones sanitarias.",
+        "B": "El principio de que la política de salud estará orientada a la superación de los desequilibrios territoriales y sociales.",
+        "C": "El principio de extender las prestaciones sanitarias a los extranjeros residentes en España y a los inmigrantes en situación de desamparo.",
+        "D": "El principio de coordinación efectiva de las políticas y actuaciones públicas en materia de prestaciones sociales y asistenciales."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-3",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué establece nuestro vigente Estatuto de Autonomía de Andalucía sobre los decretos-leyes?",
+      "options": {
+        "A": "Que son medidas legislativas provisionales que requieren de la convalidación expresa por el Parlamento en los 90 días subsiguientes a su promulgación, siendo automáticamente derogados en caso contrario.",
+        "B": "Que son medidas de extraordinaria y urgente necesidad dictadas por el Consejo de Gobierno.",
+        "C": "Que podrán emplearse para la aprobación de los presupuestos de Andalucía, siempre que sean posteriormente aprobados en el Parlamento tras un debate y votación de totalidad.",
+        "D": "Todas las respuestas anteriores son correctas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-4",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 5,
+      "stem": "El reciente Decreto 156/2022, de 9 de agosto, por el que se establece la estructura orgánica de la Consejería de Salud y Consumo, ha establecido un nuevo órgano o centro directivo en el Servicio Andaluz de Salud, que se conoce por:",
+      "options": {
+        "A": "Dirección General de Familias, Cuidados Sociosanitarios y Atención a las Dependencias.",
+        "B": "Dirección General de Planificación de Recursos.",
+        "C": "Dirección General de Cuidados y Atención Sociosanitaria.",
+        "D": "Dirección General de Humanización, Planificación, Coordinación y Cuidados"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-5",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 6,
+      "stem": "¿Por qué normas legales se encuentra regulada la Agencia Española de Protección de Datos?",
+      "options": {
+        "A": "Ley Orgánica 3/2018, de 5 de diciembre.",
+        "B": "Real Decreto 389/2021, de 1 de junio.",
+        "C": "Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016.",
+        "D": "Todas las respuestas anteriores son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-6",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 7,
+      "stem": "¿A quién compete la creación, modificación o supresión de una categoría de personal estatutario, según establece el articulado del vigente Estatuto Marco (Ley 55/2003)?",
+      "options": {
+        "A": "Al Consejo Interterritorial del SNS.",
+        "B": "A la Comisión de Recursos Humanos del SNS.",
+        "C": "A cada Servicio de Salud en el ámbito territorial de sus competencias.",
+        "D": "Al Ministerio de Sanidad."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-7",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 8,
+      "stem": "Referido a la tarjeta sanitaria de Andalucía, ¿cuál de las siguientes respuestas es correcta?",
+      "options": {
+        "A": "La tarjeta sanitaria de Andalucía ha tenido varios modelos, por lo que habrá de asegurarse en su centro de salud que el que dispone es el vigente, ya que de lo contrario no se podrá acceder a la información que consta en la Base de Datos de personas usuarias.",
+        "B": "Cuando cambia la situación de la persona titular de una tarjeta (por ejemplo si cambia la aportación sobre los medicamentos que le corresponde) es necesario cambiar la tarjeta sanitaria.",
+        "C": "El centro de atención telefónica Salud Responde, disponible las 24 horas al día, 955 54 50 60, atiende las consultas sobre la tarjeta sanitaria de Andalucía.",
+        "D": "Las personas con cobertura sanitaria pública que residen en Andalucía deben disponer de tarjeta sanitaria, a partir de los 18 años."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-8",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 9,
+      "stem": "Si usted acude al Biobanco para llevar a cabo un estudio de investigación en el que precisa de determinadas muestras biológicas (MB), y le indican que tiene disponible una colección de MB que cumple sus criterios de selección pero que se trata de muestras anonimizadas, ello significará:",
+      "options": {
+        "A": "Que usted no tendrá permiso para ponerse en contacto con las personas fuente de esas MB, ya que en su momento no dieron su consentimiento para ello.",
+        "B": "Que usted no podrá identificar a las personas fuente de esas MB, puesto que los datos identificativos han sido disociados de manera permanente.",
+        "C": "Que son MB procedentes de personas que desean permanecer anónimas en el proceso de su utilización en investigación.",
+        "D": "Que son MB que no tienen ninguna información asociada a las mismas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-9",
+      "topic": "Común"
+    },
+    {
+      "number": 10,
+      "stem": "Según la Ley de Salud Pública de Andalucía (Ley 16/2011, de 23 de diciembre), a todo fenómeno de potencial riesgo para la salud de la población y/o de trascendencia social frente al que sea necesario desarrollar actuaciones de salud pública urgentes y eficaces, se denomina:",
+      "options": {
+        "A": "Crisis de salud pública.",
+        "B": "Emergencia sanitaria.",
+        "C": "Alerta sanitaria.",
+        "D": "Alarma de salud pública."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-10",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 11,
+      "stem": "¿Cómo se conoce el organismo del Sistema Nacional de Salud (SNS) en el que participan las 17 Comunidades Autónomas y el Ministerio de Sanidad, creado en el 2002 y adoptado en 2003 por el Consejo Interterritorial como instrumento para mejorar la calidad de la atención sanitaria en el SNS?",
+      "options": {
+        "A": "Medicina Basada en la Evidencia España.",
+        "B": "GuíaSalud.",
+        "C": "Colaboración Cochrane España.",
+        "D": "CASPe."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-11",
+      "topic": "Común"
+    },
+    {
+      "number": 12,
+      "stem": "Múltiples estudios realizados en los últimos veinte años nos han permitido conocer de manera bastante fiable la frecuencia y distribución de los efectos adversos asociados a la asistencia sanitaria. Una revisión y síntesis de los mismos se muestra en la Estrategia de Seguridad del Paciente del Sistema Nacional de Salud Período 2015-2020 (publicado por el MSSSI en 2016), donde se indica que la frecuencia en nuestro país -con cifras muy similares a las de países de nuestro entorno- se sitúa:",
+      "options": {
+        "A": "En torno al 5% de los pacientes atendidos en hospitales (hospitalización y urgencias) y al 1-2% de los pacientes atendidos en centros de atención primaria.",
+        "B": "En torno al 2% de los pacientes atendidos en hospitales (hospitalización y urgencias) y al 9-10% de los pacientes atendidos en centros de atención primaria.",
+        "C": "En torno al 20-25% de los pacientes atendidos en hospitales (hospitalización y urgencias) y al 10-12% de los pacientes atendidos en centros de atención primaria.",
+        "D": "En torno al 9-12% de los pacientes atendidos en hospitales (hospitalización y urgencias) y al 1-2% de los pacientes atendidos en centros de atención primaria."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-12",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 13,
+      "stem": "Referido a la voluntad vital anticipada, ¿cuál de las siguientes afirmaciones es correcta?",
+      "options": {
+        "A": "La Declaración de Voluntad Vital Anticipada es la manifestación oral ante notario realizada por una persona capaz que, consciente y libremente, expresa las opciones e instrucciones en materia sanitaria que deben respetarse en el caso de que concurran circunstancias clínicas en las cuales no pueda expresar personalmente su voluntad.",
+        "B": "El Registro de Voluntades Vitales Anticipadas de Andalucía (RVVAA) se crea al amparo de la ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, aunque la norma (Decreto) que debe regular su organización y funcionamiento está pendiente de desarrollarse.",
+        "C": "Sólo pueden declarar y registrar su voluntad vital anticipada las personas mayores de edad.",
+        "D": "En el RVVAA se permite designar a una persona de confianza, un/a representante, para que decida las preferencias sobre los cuidados y tratamientos sanitarios que uno recibirá cuando no pueda expresar personalmente su voluntad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-13",
+      "topic": "Común"
+    },
+    {
+      "number": 14,
+      "stem": "El artículo 21 de la Ley 2/2010 (Ley \"de Muerte Digna\" de Andalucía), establece los deberes de los profesionales sanitarios respecto a la limitación del esfuerzo terapéutico (LET), entre los que encuentran recogidos todos los siguientes, EXCEPTO:",
+      "options": {
+        "A": "Reconoce la LET como un ejercicio de buena práctica clínica, cuando se emplea en una situación clínica que lo aconseje y para evitar la obstinación terapéutica.",
+        "B": "Establece que la LET se llevará a cabo oído el criterio profesional del enfermero o enfermera responsable de los cuidados, y requerirá la opinión coincidente con la del médico o médica.",
+        "C": "Determina que la LET debe consensuarse con el paciente, debiendo éste firmar por escrito su consentimiento.",
+        "D": "Obliga a que tanto la justificación de la LET, como la identidad y opinión de los profesionales sanitarios que intervienen en el caso, queden registradas en la historia clínica."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-14",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué técnicas inferenciales permiten realizar afirmaciones sobre parámetros desconocidos de la población, a partir de la información contenida en una muestra?",
+      "options": {
+        "A": "Intervalos de confianza y contrastes de hipótesis.",
+        "B": "Estimaciones estocásticas y test paramétricos.",
+        "C": "Inferencias probabilísticas y pruebas robustas no paramétricas.",
+        "D": "Test de la binomial y prueba de Poisson."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-15",
+      "topic": "Temas Comunes"
+    },
+    {
+      "number": 16,
+      "stem": "Las defensinas son:",
+      "options": {
+        "A": "Un tipo receptor de patrones moleculares asociados a patógenos.",
+        "B": "Péptidos catiónicos con actividad antimicrobiana.",
+        "C": "Anticuerpos de alta afinidad contra patógenos extracelulares.",
+        "D": "Anticuerpos de isotipo IgM producidos por linfocitos B de la zona marginal del bazo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-16",
+      "topic": "Común"
+    },
+    {
+      "number": 17,
+      "stem": "El receptor Fc de baja afinidad FcγRIIIA (CD16a) se expresa en:",
+      "options": {
+        "A": "Células NK.",
+        "B": "Linfocitos B.",
+        "C": "Mastocitos.",
+        "D": "Células endoteliales."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-17",
+      "topic": "Común"
+    },
+    {
+      "number": 18,
+      "stem": "La proteína C reactiva:",
+      "options": {
+        "A": "Pertenece a la familia de las pentraxinas y reconoce fosforilcolina.",
+        "B": "Es una lectina que reconoce manosa y fucosa.",
+        "C": "Es un receptor tipo toll (TLR) que reconoce el LPS.",
+        "D": "Interviene en la reacción en cadena de la polimerasa (PCR)."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-18",
+      "topic": "Común"
+    },
+    {
+      "number": 19,
+      "stem": "Entre los estímulos que colaboran en la activación del inflamasoma Nlrp3 se encuentran todos los enumerados a continuación, EXCEPTO:",
+      "options": {
+        "A": "El aumento de la concentración intracelular de potasio.",
+        "B": "Las especies reactivas de oxígeno (ROS).",
+        "C": "La liberación de ADN mitocondrial.",
+        "D": "La liberación de catepsina de los lisosomas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-19",
+      "topic": "Común"
+    },
+    {
+      "number": 20,
+      "stem": "Entre las enfermedades relacionadas con la activación anómala del complemento, NO se encuentra:",
+      "options": {
+        "A": "El angioedema hereditario.",
+        "B": "La hemoglobinuria paroxística nocturna.",
+        "C": "El síndrome hemolítico-urémico.",
+        "D": "El síndrome linfoproliferativo autoinmune."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-20",
+      "topic": "Común"
+    },
+    {
+      "number": 21,
+      "stem": "Las células M, localizadas en el epitelio intestinal, son:",
+      "options": {
+        "A": "Células dendríticas presentes en las placas de Peyer.",
+        "B": "Células plasmáticas productoras de IgM.",
+        "C": "Células especializadas en la captación de antígenos de la luz intestinal.",
+        "D": "Células especializadas en la secreción de defensinas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-21",
+      "topic": "Común"
+    },
+    {
+      "number": 22,
+      "stem": "Las células dendríticas foliculares:",
+      "options": {
+        "A": "Expresan moléculas de la clase II del MHC.",
+        "B": "Expresan la proteína AIRE.",
+        "C": "Derivan de progenitores de la médula ósea.",
+        "D": "Presentan antígenos en su configuración nativa."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-22",
+      "topic": "Común"
+    },
+    {
+      "number": 23,
+      "stem": "Los péptidos presentados por las moléculas MHC de clase II suelen tener entre:",
+      "options": {
+        "A": "4 y 7 aminoácidos.",
+        "B": "35 y 45 aminoácidos.",
+        "C": "10 y 30 aminoácidos.",
+        "D": "10 y 100 aminoácidos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-23",
+      "topic": "Común"
+    },
+    {
+      "number": 24,
+      "stem": "Durante la activación del linfocito T virgen por el antígeno, las células presentadoras de antígenos generan señales coestimuladoras, que el linfocito recibe a través de la molécula de superficie:",
+      "options": {
+        "A": "CTLA-4.",
+        "B": "CD28.",
+        "C": "ZAP70.",
+        "D": "PD-1."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-24",
+      "topic": "Común"
+    },
+    {
+      "number": 25,
+      "stem": "La principal función de los linfocitos Th1 es:",
+      "options": {
+        "A": "Estimular las reacciones mediadas por IgE.",
+        "B": "Inhibir la respuesta inmune y la reacción inflamatoria.",
+        "C": "Activar los macrófagos para que fagociten y destruyan los microbios.",
+        "D": "Destruir las células infectadas mediante su actividad citotóxica."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-25",
+      "topic": "Común"
+    },
+    {
+      "number": 26,
+      "stem": "NO es un marcador utilizado para la identificación de los linfocitos T de memoria:",
+      "options": {
+        "A": "CD27.",
+        "B": "CD127 (cadena α del receptor de la IL-7).",
+        "C": "CD25 (cadena α del receptor de la IL-2).",
+        "D": "CD45RO."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-26",
+      "topic": "Común"
+    },
+    {
+      "number": 27,
+      "stem": "Con respecto a la fibrosis quística, se puede afirmar que:",
+      "options": {
+        "A": "Se trata de una inmunodeficiencia primaria por deficiencia de anticuerpos.",
+        "B": "Es una inmunodeficiencia primaria causada por disregulación inmune.",
+        "C": "Es una inmunodeficiencia primaria debida a un defecto de la fagocitosis.",
+        "D": "No se considera una inmunodeficiencia primaria."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-27",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 28,
+      "stem": "Mutaciones en los genes CD79A y CD79B son causa de:",
+      "options": {
+        "A": "Inmunodeficiencia combinada grave.",
+        "B": "Enfermedad autoinflamatoria.",
+        "C": "Neutropenia congénita.",
+        "D": "Agammaglobulinemia autosómica recesiva."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-28",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 29,
+      "stem": "En un 10% de los pacientes con Inmunodeficiencia Común Variable se detectan mutaciones en el gen:",
+      "options": {
+        "A": "UNC13D.",
+        "B": "SMARCAL1.",
+        "C": "DCLRE1C.",
+        "D": "TNFRS13B."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-29",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 30,
+      "stem": "En los pacientes con Inmunodeficiencia Combinada Grave, la forma de herencia más frecuente es:",
+      "options": {
+        "A": "Ligada a X recesiva.",
+        "B": "Autosómica dominante.",
+        "C": "Autosómica recesiva.",
+        "D": "Herencia digénica."
+      },
+      "case_id": null,
+      "correct": "ANULADA",
+      "type": "theory",
+      "reserve": false,
+      "annulled": true,
+      "id": "sas2021-30",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 31,
+      "stem": "En un paciente con inmunodeficiencia combinada grave, mediante citometría de flujo, la población linfoide mostró el inmunofenotipo: CD3(-), CD19(+), CD56(-), CD132(-). ¿Cuál es el diagnóstico del paciente?",
+      "options": {
+        "A": "Deficiencia de la cadena gamma común (IL-2RG).",
+        "B": "Deficiencia del receptor de la interleukina 7 (IL-7R).",
+        "C": "Deficiencia de JAK3.",
+        "D": "Deficiencia de RAG1/2."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-31",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué genes están implicados en la inmunodeficiencia causada por defectos en la expresión de MHC clase II?",
+      "options": {
+        "A": "TAP1, TAP2, TAPBP.",
+        "B": "CD45, CD3D, CD3E, STIM1.",
+        "C": "CIITA, RFXANK, RFX5, RFXAP.",
+        "D": "AID, UNG, CD40, CD40L."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-32",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 33,
+      "stem": "En un paciente de cuatro meses de edad, con inmunodeficiencia combinada grave, eritrodermia generalizada, linfadenopatía, hepatoesplenomegalia, alopecia, transaminasas elevadas, marcada eosinofilia e hipogammaglobulinemia con Ig E elevada, el diagnóstico es:",
+      "options": {
+        "A": "Síndrome de Job.",
+        "B": "Síndrome de Omenn.",
+        "C": "Síndrome de Netherton.",
+        "D": "Síndrome de Wiskott-Aldrich."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-33",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué inmunodeficiencia se debe en gran medida a un defecto en la respuesta de los linfocitos Th17?",
+      "options": {
+        "A": "Síndrome Hiper-IgM ligado a X.",
+        "B": "Síndrome Hiper-IgE autosómico dominante.",
+        "C": "Síndrome linfoproliferativo ligado a X.",
+        "D": "Linfohistiocitosis hemofagocítica."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-34",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué síndrome de inmunodeficiencia con autoinmunidad se produce por un defecto en el mecanismo de selección negativa de los clones de linfocitos T autorreactivos?",
+      "options": {
+        "A": "Síndrome IPEX.",
+        "B": "Deficiencia de CTLA4.",
+        "C": "Síndrome linfoproliferativo autoinmune.",
+        "D": "Síndrome APECED."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-35",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 36,
+      "stem": "Lanadelumab es un anticuerpo monoclonal que inhibe la actividad proteolítica de la calicreína plasmática. Se utiliza para el tratamiento de:",
+      "options": {
+        "A": "La fiebre mediterránea familiar.",
+        "B": "El angiodedema hereditario.",
+        "C": "Los síndromes linfoproliferativos autoinmunes.",
+        "D": "El síndrome APECED."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-36",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 37,
+      "stem": "Predisponen a la tripanosomiasis causada por Trypanosoma brucei, mutaciones en el gen:",
+      "options": {
+        "A": "MVK (mevalonato kinasa).",
+        "B": "APOL1 (apolipoproteína L1).",
+        "C": "ACTB (β-actina).",
+        "D": "AK2 (adenilato kinasa)."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-37",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 38,
+      "stem": "Las células infectadas por el VIH evaden la acción de los linfocitos T citotóxicos reduciendo la expresión en superficie de las moléculas de la clase I del MHC. El gen vírico responsable de esto es:",
+      "options": {
+        "A": "pol.",
+        "B": "nef.",
+        "C": "env.",
+        "D": "gag."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-38",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 39,
+      "stem": "La prueba de oxidación de la dihidrorrodamina (DHR) mediante citometría de flujo, es útil para el diagnóstico de:",
+      "options": {
+        "A": "La inmunodeficiencia combinada grave.",
+        "B": "La deficiencia de adhesión leucocitaria.",
+        "C": "La enfermedad granulomatosa crónica.",
+        "D": "Susceptibilidad a infecciones micobacterianas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-39",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 40,
+      "stem": "Mutaciones en el gen IKBKG (NEMO) NO están relacionadas con:",
+      "options": {
+        "A": "Displasia ectodérmica hipohidrótica con inmunodeficiencia.",
+        "B": "Linfohistiocitosis hemofagocítica familiar.",
+        "C": "Incontinentia pigmenti.",
+        "D": "Susceptibilidad a infecciones micobacterianas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-40",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 41,
+      "stem": "En un paciente con infecciones de repetición, defectos cardiacos, hipocalcemia e hipoplasia tímica, el diagnóstico es:",
+      "options": {
+        "A": "Síndrome de deleción 22q11.",
+        "B": "Síndrome de Griscelli tipo 2.",
+        "C": "Ataxia-telangiectasia.",
+        "D": "Síndrome de Chédiak-Higashi."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-41",
+      "topic": "Inmunodeficiencias"
+    },
+    {
+      "number": 42,
+      "stem": "Las respuestas de anticuerpos T-independientes:",
+      "options": {
+        "A": "Están mediadas en gran medida por los linfocitos B-2.",
+        "B": "Producen principalmente anticuerpos de isotipo IgG.",
+        "C": "Se generan, sobre todo, contra antígenos proteicos.",
+        "D": "Son importantes para la generación de los anticuerpos naturales."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-42",
+      "topic": "Común"
+    },
+    {
+      "number": 43,
+      "stem": "¿Cuál es la clasificación que se sigue utilizando para las reacciones de hipersensibilidad?",
+      "options": {
+        "A": "Abbas y Janeway.",
+        "B": "Richet y Portier.",
+        "C": "Gell y Coombs.",
+        "D": "Koch y Arthus."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-43",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 44,
+      "stem": "¿Cuál de los siguientes cuadros sería un ejemplo de hipersensibilidad tipo IVc, mediado por células citotóxicas CD8+, que provocan la apoptosis de los queratinocitos, con la participación de FAS, perforina y granzima B?",
+      "options": {
+        "A": "Reacción tuberculínica.",
+        "B": "Exantema maculopapular con eosinofilia.",
+        "C": "Síndrome de Stevens-Johnson.",
+        "D": "Dermatitis alérgica."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-44",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 45,
+      "stem": "Entre los mediadores mastocitarios secundarios de naturaleza lipídica se encuentran todos los siguientes, EXCEPTO:",
+      "options": {
+        "A": "Leucotrienos (LTB4, LTC4 y LTE4).",
+        "B": "Prostaglandinas (PGD2).",
+        "C": "Derivados de la fosfatidilcolina.",
+        "D": "IL-4."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-45",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 46,
+      "stem": "¿Cuál de las siguientes NO se considera una vía de administración de adrenalina en la anafilaxia?",
+      "options": {
+        "A": "Oral.",
+        "B": "Intramuscular.",
+        "C": "Intravenosa.",
+        "D": "Intratraqueal."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-46",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 47,
+      "stem": "En relación a la hipersensibilidad a AINEs, señalar la respuesta correcta:",
+      "options": {
+        "A": "Actualmente, los AINE son los fármacos más frecuentemente implicados en las reacciones de hipersensibilidad a medicamentos.",
+        "B": "Las reacciones a AINEs más frecuentes son las mediadas por el sistema inmunológico.",
+        "C": "Aunque el diagnóstico definitivo es el TEC, la existencia de antecedentes documentados de reacción anafiláctica previa a un AINE, puede ser una contraindicación para la realización de un TEC con el fármaco implicado.",
+        "D": "El diagnostico de las reacciones alérgicas a AINE se basa, fundamentalmente, en una detallada historia clínica, esencial para hacer una primera diferenciación entre reacciones selectivas y reacciones de intolerancia cruzada."
+      },
+      "case_id": null,
+      "correct": "ANULADA",
+      "type": "theory",
+      "reserve": false,
+      "annulled": true,
+      "id": "sas2021-47",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 48,
+      "stem": "En un paciente con un cuadro de angioedema y con antecedentes familiares, ¿qué determinaciones del sistema de complemento habría que realizar?",
+      "options": {
+        "A": "Niveles de C3b.",
+        "B": "Niveles de C3a.",
+        "C": "Niveles del inhibidor de C1-esterasa.",
+        "D": "Niveles de C5a."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-48",
+      "topic": "Hipersensibilidad"
+    },
+    {
+      "number": 49,
+      "stem": "¿En qué consiste el papel del sistema inmune durante el fenómeno de “inmunoedición” del cáncer?",
+      "options": {
+        "A": "Suprimir el crecimiento tumoral al destruir las células cancerosas o inhibir su crecimiento.",
+        "B": "Promover la progresión del tumor seleccionando células tumorales que sean más aptas para sobrevivir en un huésped inmunocompetente.",
+        "C": "Promover la progresión del tumor estableciendo condiciones dentro del microambiente tumoral que faciliten el crecimiento tumoral.",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-49",
+      "topic": "Común"
+    },
+    {
+      "number": 50,
+      "stem": "La expresión del antígeno tumoral HER2/neu en carcinomas de mama, es consecuencia de:",
+      "options": {
+        "A": "La sobreexpresión de una proteína oncogénica debido a amplificación genética.",
+        "B": "La desregulación de genes silenciados por mecanismos epigenéticos.",
+        "C": "Es un antígeno onco-fetal.",
+        "D": "Está relacionado con un virus oncogénico."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-50",
+      "topic": "Común"
+    },
+    {
+      "number": 51,
+      "stem": "Los biomarcadores predictivos podrían permitir un uso más preciso de los inhibidores de los puntos de control inmunitarios (ICI) en el tratamiento de cáncer avanzado. En relación al efecto de HLA-A*03 como biomarcador para predecir la respuesta a la inmunoterapia, todos los enunciados son ciertos EXCEPTO:",
+      "options": {
+        "A": "El efecto HLA-A*03 se observó en todos los agentes ICI y tipos de tumores, pero no en pacientes tratados con terapias alternativas.",
+        "B": "Los pacientes con HLA-A*03 tuvieron una supervivencia libre de progresión más corta que los no portadores.",
+        "C": "El efecto es más evidente en pacientes homocigotos HLA-A*03.",
+        "D": "Los pacientes con HLA-A*03 tuvieron una supervivencia libre de progresión más larga que los no portadores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-51",
+      "topic": "Común"
+    },
+    {
+      "number": 52,
+      "stem": "¿Cuál de los siguientes es un factor pronóstico adverso en la Leucemia Linfática Crónica?",
+      "options": {
+        "A": "Mutación MYD88.",
+        "B": "del(13q).",
+        "C": "Expresión de ZAP70 alta.",
+        "D": "Infiltración nodular en la biopsia ósea."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-52",
+      "topic": "Común"
+    },
+    {
+      "number": 53,
+      "stem": "Respecto al linfoma de Hodgkin clásico, señale la respuesta correcta:",
+      "options": {
+        "A": "Su fenotipo habitual es CD20+, CD30+, CD15+.",
+        "B": "Es una neoplasia clonal B.",
+        "C": "Todos los casos se asocian a EBV.",
+        "D": "La presentación más precoz y frecuente es la cutánea."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-53",
+      "topic": "Común"
+    },
+    {
+      "number": 54,
+      "stem": "De los siguientes marcadores, ¿cuál NO aparece nunca en la Macroglobulinemia de Waldenström?",
+      "options": {
+        "A": "CD20.",
+        "B": "CD103.",
+        "C": "CD5.",
+        "D": "CD79."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-54",
+      "topic": "Común"
+    },
+    {
+      "number": 55,
+      "stem": "En un paciente con “Síndrome de liberación de citocinas” tras una terapia con células CAR-T, ¿qué terapia inmunomoduladora elegiría?",
+      "options": {
+        "A": "anti-IL2.",
+        "B": "anti-IL6.",
+        "C": "anti-IL12.",
+        "D": "anti-IL17."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-55",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 56,
+      "stem": "Los mecanismos efectores empleados por los Acs para combatir las infecciones bacterianas extracelulares, son todas las siguientes, EXCEPTO:",
+      "options": {
+        "A": "Neutralización.",
+        "B": "Opsonización y fagocitosis mediada por el receptor Fc.",
+        "C": "Activación complemento por la vía clásica.",
+        "D": "Activación del complemento por IgA."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-56",
+      "topic": "Común"
+    },
+    {
+      "number": 57,
+      "stem": "¿Cuál de estos receptores NO sirve para detectar ácidos nucleicos?",
+      "options": {
+        "A": "TLR3.",
+        "B": "TLR5.",
+        "C": "TLR7.",
+        "D": "TLR8."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-57",
+      "topic": "Común"
+    },
+    {
+      "number": 58,
+      "stem": "Las células Th17 intervienen fundamentalmente en la eliminación de:",
+      "options": {
+        "A": "Infecciones intracelulares.",
+        "B": "Infecciones parasitarias.",
+        "C": "Infecciones extracelulares y fúngicas.",
+        "D": "Infecciones virales e intracelulares."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-58",
+      "topic": "Común"
+    },
+    {
+      "number": 59,
+      "stem": "En cuanto a los mecanismos de evasión inmunitaria de los parásitos, la resistencia adquirida al complemento se ha encontrado más frecuentemente en:",
+      "options": {
+        "A": "Esquistosomas.",
+        "B": "Entamoeba.",
+        "C": "Tripanosomas.",
+        "D": "Plasmodium."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-59",
+      "topic": "Común"
+    },
+    {
+      "number": 60,
+      "stem": "Según la Clasificación de Maastricht modificada (Madrid, 2011), ¿cuál es la definición de donante en asistolia controlada III?",
+      "options": {
+        "A": "Fallecimiento fuera del hospital. Incluye víctimas de una muerte súbita, traumática o no, acontecida fuera del hospital que, por razones obvias, no son reanimadas.",
+        "B": "A la espera de la parada cardíaca. Incluye pacientes a los que se aplica limitación del tratamiento de soporte vital tras el acuerdo entre el equipo sanitario y este con los familiares o representantes del paciente.",
+        "C": "Parada cardíaca en muerte encefálica. Incluye pacientes que sufren una parada cardíaca mientras se establece el diagnóstico de muerte encefálica o después de haber establecido dicho diagnóstico, pero antes de que sean llevados a quirófano.",
+        "D": "Reanimación infructuosa. Incluye pacientes que sufren una parada cardíaca y son sometidos a maniobras de reanimación que no resultan exitosas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-60",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 61,
+      "stem": "En el trasplante hematopoyético haploidéntico:",
+      "options": {
+        "A": "El riesgo de enfermedad injerto contra hospedador es muy elevado, por lo que precisa mayor grado de inmunosupresión.",
+        "B": "Las células NK se reconstituyen más lentamente que las células T.",
+        "C": "La alorrespuesta NK puede ocurrir cuando las células del huésped no presentan un determinado ligando de HLA de clase I para KIR inhibidores que sí está presente en el donante.",
+        "D": "La alorrespuesta NK desaparece a las 3 semanas del trasplante y las células NK del donante se hacen tolerantes."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-61",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 62,
+      "stem": "Cuando se realiza la tipificación de los genes HLA a nivel de alta resolución (definida como un conjunto de alelos que codifican la misma secuencia de proteínas para la región de unión de péptidos de una molécula HLA y que excluye los alelos que no se expresan como proteínas de la superficie celular) se deben resolver todas las ambigüedades resultantes de los polimorfismos ubicados dentro de:",
+      "options": {
+        "A": "Exones 2 y 3 para los genes HLA I y exón 2 para HLA II.",
+        "B": "Exón 2 para los genes HLA I y exones 2 y 3 para HLA II.",
+        "C": "Exón 3 para los genes HLA I y exones 2 y 3 para HLA II.",
+        "D": "Exones 2 y 3 para los genes HLA I y exón 3 para HLA II."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-62",
+      "topic": "Trasplante"
+    },
+    {
+      "number": 63,
+      "stem": "Según la clasificación ATG (Sistema de Clasificación Anatómica, Terapéutica, Química; acrónimo de Anatomical, Therapeutic, Chemical classification system) los sueros inmunes e inmunogliobulinas pertenecen al subgrupo:",
+      "options": {
+        "A": "J06.",
+        "B": "M02.",
+        "C": "T01.",
+        "D": "V09."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-63",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 64,
+      "stem": "Las vacunas compuestas por los componentes antigénicos aislados de un patógeno y no por el patógeno propiamente dicho, esté vivo o muerto, reciben el nombre de:",
+      "options": {
+        "A": "Vacunas combinadas.",
+        "B": "Vacunas conjugadas.",
+        "C": "Vacunas de subunidades.",
+        "D": "Variolización."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-64",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 65,
+      "stem": "Vedolizumab es un anticuerpo monoclonal humanizado de tipo IgG1 dirigido ¿contra qué integrina de linfocitos humanos?",
+      "options": {
+        "A": "Alfa1 beta2.",
+        "B": "Alfa3 beta5.",
+        "C": "Alfa4 beta7.",
+        "D": "Alfa7 beta2."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-65",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 66,
+      "stem": "Según la clasificación ATG (Sistema de Clasificación Anatómica, Terapéutica, Química; acrónimo de Anatomical, Therapeutic, Chemical classification system) los fármacos inmunosupresores pertenecen al subgrupo:",
+      "options": {
+        "A": "B01.",
+        "B": "E09.",
+        "C": "L04.",
+        "D": "T03."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-66",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 67,
+      "stem": "En relación a Trastuzumab, señalar la aseveración FALSA:",
+      "options": {
+        "A": "Es un anticuerpo monoclonal IgG1 humanizado.",
+        "B": "Es producido por células de mamífero (ovario de hámster chino) cultivadas en suspensión y purificadas por cromatografía de afinidad e intercambio iónico, incluyendo inactivación viral específica y procedimientos de eliminación.",
+        "C": "Está indicado para el tratamiento de pacientes adultos con cáncer de mama metastásico HER2 positivo.",
+        "D": "Para evitar un riesgo mayor de desarrollar insuficiencia cardiaca congestiva (New York Heart Association [NYHA]) clase II-IV, o disfunción cardiaca asintomática, se recomienda tratar previamente con antraciclinas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-67",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 68,
+      "stem": "En relación a las enterotoxinas producidas por la bacteria grampositiva Staphylococcus aureus, son ciertos todos los enunciados EXCEPTO:",
+      "options": {
+        "A": "La especificidad de las células T para diferentes enterotoxinas está codificada en la región J ó D del TCR.",
+        "B": "Las enterotoxinas se encuentran entre los mitógenos naturales más potentes conocidos de las células T.",
+        "C": "Las enterotoxinas se unen directamente a las cadenas beta de las moléculas del TCR situadas cerca, pero por fuera de las regiones de unión al antígeno (que determinan la complementariedad).",
+        "D": "Debido a que la frecuencia de células T que responden a las internas toxinas es mucho mayor que la frecuencia de células específicas para antígenos proteicos convencionales a las enterotoxinas se las denomina superantígenos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-68",
+      "topic": "Común"
+    },
+    {
+      "number": 69,
+      "stem": "El virus de Epstein Barr infecta a los linfocitos B y algunas células epiteliales, uniéndose específicamente a:",
+      "options": {
+        "A": "CD19.",
+        "B": "CD20.",
+        "C": "CD9.",
+        "D": "CD21."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-69",
+      "topic": "Común"
+    },
+    {
+      "number": 70,
+      "stem": "¿Cuál de estos receptores se asocia con la caspasa -1 para activar la IL-1β e IL-18?",
+      "options": {
+        "A": "TLR4.",
+        "B": "RIG-1.",
+        "C": "NLRP3.",
+        "D": "MDA-5."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-70",
+      "topic": "Común"
+    },
+    {
+      "number": 71,
+      "stem": "Señale la afirmación FALSA respecto a las vasculitis asociadas a ANCA:",
+      "options": {
+        "A": "El tratamiento biológico de elección es Rituximab.",
+        "B": "La biopsia renal presenta abundantes depósitos de C3 e IgG.",
+        "C": "La presentación clínica se produce generalmente a partir de la quinta década de la vida.",
+        "D": "La poliangeítis granulomatosa se asocia con déficit de α1-antitripsina."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-71",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 72,
+      "stem": "De las siguiente moléculas, elija las que tienen propiedades antiinflamatorias:",
+      "options": {
+        "A": "La interleucina 1 y el TNF alfa.",
+        "B": "La interleucina 4 y la interleucina 13.",
+        "C": "El leucotrieno B4 y las prostaglandinas.",
+        "D": "El óxido nítrico."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-72",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 73,
+      "stem": "¿Cuál de las siguientes afirmaciones es INCORRECTA?",
+      "options": {
+        "A": "La presencia de anticuerpos frente a Topoisomerasa I es altamente sugestiva de esclerodermia.",
+        "B": "En síndromes de solapamiento polimiositis-esclerodermia pueden detectarse anticuerpos anti-Ku.",
+        "C": "La presencia de anticuerpos frente a U1-RNP es altamente sugestiva de artritis idiopática juvenil.",
+        "D": "Los ANCA anti-PR3 aparecen en poliangeítis con granulomas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-73",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 74,
+      "stem": "Uno de los rasgos más característicos del lupus inducido por hidralazina es:",
+      "options": {
+        "A": "Presencia de anticuerpos anti-ribosomales.",
+        "B": "Presencia de anticuerpos anti-U1-RNP.",
+        "C": "Presencia de anticuerpos anti-histonas.",
+        "D": "Presencia de anticuerpos anti-DNA de cadena simple."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-74",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 75,
+      "stem": "¿Cuál de las siguientes autoanticuerpos aparece con más frecuencia en el síndrome de Miller-Fisher?",
+      "options": {
+        "A": "Anti-GT1b de isotipo IgM.",
+        "B": "Anti-GQ1b de isotipo IgG.",
+        "C": "Anti-GM1a de isotipo IgM.",
+        "D": "Anti-Gda de isotipo IgG."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-75",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 76,
+      "stem": "Indique la patología autoinmune debida a una respuesta específica de anticuerpos frente a antígenos tisulares propios:",
+      "options": {
+        "A": "Lupus eritematoso sistémico.",
+        "B": "Miastenia Gravis.",
+        "C": "Síndrome de Sjogren.",
+        "D": "Esclerodermia."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-76",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué patrón presentan los anticuerpos anti-PL-7 con la técnica de inmunofluorescencia indirecta sobre células HEp-2?",
+      "options": {
+        "A": "Nucleolar moteado.",
+        "B": "Perinuclear.",
+        "C": "Nuclear homogéneo.",
+        "D": "Citoplasmático."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-77",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 78,
+      "stem": "Indique en qué patología está demostrado un efecto beneficioso del tratamiento con gammaglobulina intravenosa (GGiV):",
+      "options": {
+        "A": "Síndrome antifosfolipido.",
+        "B": "Artritis reumatoide.",
+        "C": "Lupus eritematoso sistémico.",
+        "D": "Todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "ANULADA",
+      "type": "theory",
+      "reserve": false,
+      "annulled": true,
+      "id": "sas2021-78",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 79,
+      "stem": "Señale qué anticuerpo NO estaría incluido en el perfil de hepatitis autoinmune:",
+      "options": {
+        "A": "Anticuerpos anti-Ki/SL.",
+        "B": "Anticuerpos anti-músculo liso.",
+        "C": "Anticuerpos anti-LKM.",
+        "D": "Anticuerpos anti-LC1."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-79",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 80,
+      "stem": "¿En cuál de las siguientes patologías interviene la activación del inflamasoma?",
+      "options": {
+        "A": "Gota.",
+        "B": "Silicosis.",
+        "C": "Criopirinopatía.",
+        "D": "En todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-80",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 81,
+      "stem": "¿Cuál de los siguientes resultados está relacionado con el diagnóstico de esclerosis múltiple?",
+      "options": {
+        "A": "Anticuerpos antinucleares positivos en líquido cefalorraquídeo (LCR).",
+        "B": "Índice IgG = [IgG (LCR) / IgG (suero)] / [Albúmina (LCR) /Albúmina (suero)] elevado.",
+        "C": "Índice IgG = [IgG (LCR) / IgG (suero)] / [Albúmina (LCR) /Albúmina (suero)] bajo.",
+        "D": "Anticuerpos anti-GM1 positivos en LCR."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-81",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 82,
+      "stem": "En relación con la enfermedad celiaca, señale la afirmación correcta:",
+      "options": {
+        "A": ":  Es una enfermedad que afecta al intestino delgado, debido a la existencia de anticuerpos IgE dirigidos contra la gliadina.",
+        "B": "En la biopsia intestinal se encuentran lesiones de atrofia vellositaria, independiente de la ingesta de gluten.",
+        "C": "Hasta el 95% de los individuos portadores de HLA-DQ2 padecen enfermedad celiaca.",
+        "D": "El estudio de anticuerpos IgA anti-transglutaminasa tisular y el de IgA anti-endomisio son equivalentes en sensibilidad y especificidad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-82",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 83,
+      "stem": "Uno de los siguientes autoanticuerpos NO transfiere al feto la enfermedad asociada tras su paso por la placenta:",
+      "options": {
+        "A": "Anti-DNA nativo / lupus neonatal.",
+        "B": "Anti-receptor de acetil colina / miastenia gravis.",
+        "C": "Anti-receptor de la TSH / hipertiroidismo.",
+        "D": "Anti-desmogleína 3 / enfermedad ampollosa."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-83",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 84,
+      "stem": "Ante la sospecha de un síndrome neurológico paraneoplásico en un paciente con un carcinoma pulmonar de células en “grano de avena” que desarrolla una neuropatía sensorial, ¿cuál de los siguientes autoanticuerpos es más adecuado investigar?",
+      "options": {
+        "A": "Anti-PCNA.",
+        "B": "Anti-NuMa-1.",
+        "C": "Anti-Hu.",
+        "D": "Anti-CE-NPF."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-84",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 85,
+      "stem": "En un paciente con síndrome de persona rígida (stiff man) y carcinoma de mama, ¿cuál de los siguientes anticuerpos onconeuronales esperaría encontrar?",
+      "options": {
+        "A": "Anti-CV2.",
+        "B": "Anti-Hu.",
+        "C": "Anti-Anfifisina.",
+        "D": "Anti-Yo."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-85",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 86,
+      "stem": "En la nefropatía IgA (o enfermedad de Berger) son frecuentes los anticuerpos dirigidos específicamente frente a:",
+      "options": {
+        "A": "N-acetil-galactosamina.",
+        "B": "Galactosa.",
+        "C": "Ácido siálico.",
+        "D": "Antígenos del mesangio."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-86",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 87,
+      "stem": "Ciertos cristales exógenos y endógenos activan el inflamasoma por acción de:",
+      "options": {
+        "A": "Especies reactivas de oxígeno.",
+        "B": "Proteína ASC.",
+        "C": "Catepsina.",
+        "D": "Criopirina."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-87",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 88,
+      "stem": "En el síndrome periódico asociado al receptor del factor de necrosis tumoral (TRAPS) es cierto que:",
+      "options": {
+        "A": "Los episodios inflamatorios duran de uno a tres días.",
+        "B": "Se detectan mutaciones en el gen NLRP3.",
+        "C": "Hay una disminución de la actividad mevalonato quinasa.",
+        "D": "Hay riesgo de desarrollo de amiloidosis."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-88",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 89,
+      "stem": "¿Cuál de los siguientes biomarcadores NO está incluido en los criterios de clasificación del lupus eritematoso sistémico (LES) según el SLICC 2012?",
+      "options": {
+        "A": "Anticuerpos anti-nucleares (ANA) positivos.",
+        "B": "Hipocomplementemia.",
+        "C": "Trombocitosis.",
+        "D": "Test de Coombs directo positivo."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-89",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 90,
+      "stem": "¿Cuál de los siguientes autoanticuerpos se ha relacionado con dermatomiositis y afectación pulmonar rápidamente progresiva?",
+      "options": {
+        "A": "Anti-MDA-5.",
+        "B": "Anti-PL7.",
+        "C": "Anti-SAE1.",
+        "D": "Anti-Ki."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-90",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 91,
+      "stem": "¿Cuál de los siguientes autoanticuerpos se ha relacionado con dermatomiositis y cáncer en adultos?",
+      "options": {
+        "A": "Anti-Pm-Scl.",
+        "B": "Anti-Jo1.",
+        "C": "Anti-NXP-2.",
+        "D": "Anti-TIF-1 gamma."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-91",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 92,
+      "stem": "¿Cuál de las siguientes NO es una característica de la vasculitis anti-C1q?",
+      "options": {
+        "A": "Aumento de C4 sérico.",
+        "B": "Urticaria.",
+        "C": "Glomerulonefritis.",
+        "D": "Inflamación ocular."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-92",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 93,
+      "stem": "Respecto del factor reumatoide (FR), señale la afirmación INCORRECTA:",
+      "options": {
+        "A": "Generalmente se detecta desde la fase de inicio de la artritis reumatoide.",
+        "B": "Es un autoanticuerpo dirigido frente a fracción Fc de la IgG.",
+        "C": "No es específico de la artritis reumatoide y puede encontrarse en sujetos sanos.",
+        "D": "Se detecta hasta en un 80% de pacientes con artritis reumatoide."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-93",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 94,
+      "stem": "Respecto de la enfermedad de Crohn, sólo una de las siguientes afirmaciones es correcta:",
+      "options": {
+        "A": "Se asocia a síndrome de Blau, un tipo de inmunodeficiencia asociada a mutaciones en el gen NLRP3.",
+        "B": "Se asocia a variantes del gen CARD15.",
+        "C": "Más de un 70% de casos presentan anticuerpos anti-pANCA atípicos.",
+        "D": "Menos de un 30% de los casos presentan anticuerpos anti-saccharomyces cerevisae (ASCA)."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-94",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 95,
+      "stem": "¿Cuál de las siguientes afirmaciones es correcta?",
+      "options": {
+        "A": "La vasculitis crioglobulinémica suele cursar con hipocomplementemia.",
+        "B": "Las vasculitis asociadas a anticuerpos anti-citoplasma de neutrófilos (ANCA) se caracterizan por gran abundancia de depósitos de inmunoglobulinas en los vasos.",
+        "C": "Los ANCA con especificidad para MPO se asocian con granulomatosis con poliangeitis en la mayoría de los casos.",
+        "D": "Las vasculitis asociadas a ANCA se caracterizan por vasculitis necrotizante de grandes vasos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-95",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 96,
+      "stem": "¿Cuál de los siguientes supuestos tiene una puntuación de cero en los criterios de clasificación de la artritis reumatoide de la ACR/EULAR 2010?",
+      "options": {
+        "A": "Factor reumatoide (FR) y anticuerpos anti-péptidos citrulinados (ACPA) negativos.",
+        "B": "FR positivo alto o ACPA positivos altos.",
+        "C": "Afectación de 2-10 articulaciones grandes.",
+        "D": "Afectación de 1-3 articulaciones pequeñas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-96",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 97,
+      "stem": "Elija entre las siguientes proteínas aquella que es un componente del inflamasoma NALRP3:",
+      "options": {
+        "A": "ASC.",
+        "B": "NLRP3.",
+        "C": "Procaspasa-1.",
+        "D": "Todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-97",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 98,
+      "stem": "Respecto al pénfigo clásico, señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "Puede ser mediado por anticuerpos de isotipo IgG, IgA e IgE.",
+        "B": "Las desmogleínas/cadherinas (Dsg1-4) son dianas frecuentes de los anticuerpos asociados a esta enfermedad.",
+        "C": "Es frecuente que los pacientes presenten anticuerpos anti-colinérgicos que interfieren en las interacciones entre los queratinocitos.",
+        "D": "El colágeno VII es la diana de los anticuerpos en las formas suprabasales."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-98",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 99,
+      "stem": "Se cree que el principal mecanismo inmunológico efector responsable de la destrucción del enterocito en la “atrofia vellositaria” que caracteriza a la enfermedad celiaca está mediado por:",
+      "options": {
+        "A": "Inflamación por depósito de anticuerpos anti-transglutaminasa y fijación del complemento.",
+        "B": "Por apoptosis debida a la inducción de caspasas producida por la activación de receptores de tipo TLR en los enterocitos por acción directa del gluten deamidado.",
+        "C": "La acción de los linfocitos T intra-epiteliales citotóxicos.",
+        "D": "La acción de los linfocitos T CD4 específicos de gluten."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-99",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 100,
+      "stem": "Los autoanticuerpos circulantes frente a antígenos específicos de la piel son de gran utilidad en una de estas patologías; indique la correcta:",
+      "options": {
+        "A": "Vitíligo.",
+        "B": "Dermatitis Herpetiforme.",
+        "C": "Pénfigo.",
+        "D": "Lupus cutáneo subagudo."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-100",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 101,
+      "stem": "Sobre este diagnóstico se puede afirmar que:",
+      "options": {
+        "A": "La ausencia de linfocitos T confirma la IDCG.",
+        "B": "La ausencia de linfocitos T por sí sola no confirma la IDCG, debe acompañarse de ausencia, o números muy reducidos, de linfocitos B.",
+        "C": "Los niveles de la IgG descartan una IDGC.",
+        "D": "Si en el paciente se hubiera detectado un número normal de linfocitos T, se habría descartado una IDCG."
+      },
+      "case_id": "sas2021-c1",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-101"
+    },
+    {
+      "number": 102,
+      "stem": "En el caso de que se tratara de una IDCG, se podría descartar:",
+      "options": {
+        "A": "La deficiencia de RAG1.",
+        "B": "La deficiencia de RAG2.",
+        "C": "La deficiencia de JAK3.",
+        "D": "La deficiencia de Artemis."
+      },
+      "case_id": "sas2021-c1",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-102"
+    },
+    {
+      "number": 103,
+      "stem": "La determinación de la actividad adenosina desaminasa en eritrocitos confirmó una IDCG por déficit de ADA. Ya se sospechaba este tipo concreto de IDCG debido a otra característica observada en el paciente:",
+      "options": {
+        "A": "La ausencia de sombra tímica.",
+        "B": "Displasia costocondral.",
+        "C": "Hipersensibilidad a radiaciones ionizantes.",
+        "D": "Microcefalia."
+      },
+      "case_id": "sas2021-c1",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-103"
+    },
+    {
+      "number": 104,
+      "stem": "Para el tratamiento de esta inmunodeficiencia NO se emplea:",
+      "options": {
+        "A": "El trasplante alogénico de células madre hematopoyéticas.",
+        "B": "La terapia sustitutiva con ADA pegilada.",
+        "C": "La terapia génica con vectores víricos.",
+        "D": "Un anticuerpo monoclonal humanizado anti-deoxiadenosina."
+      },
+      "case_id": "sas2021-c1",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-104"
+    },
+    {
+      "number": 105,
+      "stem": "En cuanto al estudio genético, lo más probable es encontrar en el gen ADA del paciente:",
+      "options": {
+        "A": "Una mutación en hemicigosis, heredada de la madre.",
+        "B": "Una mutación en homocigosis.",
+        "C": "Dos mutaciones en heterocigosis compuesta.",
+        "D": "Una mutación en heterocigosis, heredada de uno de los progenitores."
+      },
+      "case_id": "sas2021-c1",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-105"
+    },
+    {
+      "number": 106,
+      "stem": "¿Cuál es la principal sospecha diagnóstica?",
+      "options": {
+        "A": "Síndrome APECED.",
+        "B": "Síndrome de Omenn.",
+        "C": "Síndrome IPEX.",
+        "D": "Síndrome de Wikott-Aldrich."
+      },
+      "case_id": "sas2021-c2",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-106"
+    },
+    {
+      "number": 107,
+      "stem": "Este síndrome es producido por mutaciones en el gen:",
+      "options": {
+        "A": "FOXP3.",
+        "B": "AIRE.",
+        "C": "BTK.",
+        "D": "WAS."
+      },
+      "case_id": "sas2021-c2",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-107"
+    },
+    {
+      "number": 108,
+      "stem": "En esta inmunodeficiencia hay un defecto en el número o función de:",
+      "options": {
+        "A": "Linfocitos T reguladores.",
+        "B": "Linfocitos Th17.",
+        "C": "Linfocitos B.",
+        "D": "Linfocitos T citotóxicos."
+      },
+      "case_id": "sas2021-c2",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-108"
+    },
+    {
+      "number": 109,
+      "stem": "Manifestaciones clínicas similares ocurren en la:",
+      "options": {
+        "A": "Deficiencia de CD25 (IL-R2A).",
+        "B": "Deficiencia de elastasa (ELANE).",
+        "C": "Deficiencia de IL-7R.",
+        "D": "Deficiencia de IL-21R."
+      },
+      "case_id": "sas2021-c2",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-109"
+    },
+    {
+      "number": 110,
+      "stem": "La herencia del síndrome descrito en este paciente es:",
+      "options": {
+        "A": "Autosómica recesiva.",
+        "B": "Autosómica dominante.",
+        "C": "Ligada a X recesiva.",
+        "D": "Ligada a X dominante."
+      },
+      "case_id": "sas2021-c2",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-110"
+    },
+    {
+      "number": 111,
+      "stem": "¿Cuál es el diagnóstico de la niña?",
+      "options": {
+        "A": "Disqueratosis congénita.",
+        "B": "Síndrome de Shwachman-Diamond.",
+        "C": "Síndrome de Chédiak-Higashi.",
+        "D": "Síndrome de Netherton."
+      },
+      "case_id": "sas2021-c3",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-111"
+    },
+    {
+      "number": 112,
+      "stem": "Este síndrome es la segunda causa más frecuente de insuficencia pancreática exocrina congénita, siendo la primera:",
+      "options": {
+        "A": "El síndrome de Pearson.",
+        "B": "La fibrosis quística.",
+        "C": "El síndrome de Jeune.",
+        "D": "La deficiencia de SRP54."
+      },
+      "case_id": "sas2021-c3",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-112"
+    },
+    {
+      "number": 113,
+      "stem": "Si bien se han descrito mutaciones en los genes DNAJC21 y EFL1 en pacientes con características clínicas similares a las de nuestra paciente, el gen responsable de la gran mayoría los casos de este síndrome es un gen implicado en la biogénesis de los ribosomas, denominado:",
+      "options": {
+        "A": "ATM.",
+        "B": "SPINK5.",
+        "C": "SBDS.",
+        "D": "LYST."
+      },
+      "case_id": "sas2021-c3",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-113"
+    },
+    {
+      "number": 114,
+      "stem": "La existencia de un pseudogen con una homología del 97% con el gen implicado dificulta el estudio genético de este síndrome. El principal mecanismo responsable de la aparición de mutaciones en este gen es:",
+      "options": {
+        "A": "Microdeleción en 7q11.",
+        "B": "Conversión génica.",
+        "C": "Expansión de una repetición de trinucleótidos.",
+        "D": "La traslocación t(7;15) (p22;q26)."
+      },
+      "case_id": "sas2021-c3",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-114"
+    },
+    {
+      "number": 115,
+      "stem": "Con respecto al tratamiento ¿cuál de las siguientes terapias NO está indicada en este caso?",
+      "options": {
+        "A": "Factor estimulante de colonias de granulocitos (G-CFS).",
+        "B": "Enzimas pancreáticas y vitaminas liposolubles.",
+        "C": "Terapia con Abatacept.",
+        "D": "Trasplante alogénico de progenitores hematopoyéticos."
+      },
+      "case_id": "sas2021-c3",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-115"
+    },
+    {
+      "number": 116,
+      "stem": "¿Cuál es la principal sospecha diagnóstica?",
+      "options": {
+        "A": "Complicación del cuadro infeccioso.",
+        "B": "Shock anafiláctico con alta sospecha de sensibilización a fármacos.",
+        "C": "Reagudización de su rinitis estacional.",
+        "D": "Shock cardiogénico secundario a infarto de pared posterior."
+      },
+      "case_id": "sas2021-c4",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-116"
+    },
+    {
+      "number": 117,
+      "stem": "Al paciente se le solicitan una serie de pruebas complementarias, que muestran los siguientes resultados: IgE específica a Amoxicilina, Ampicilina, Penicilina G y Penicilina V: en niveles no detectables. TC (Prick e Intradermorreación): PPL (Peniciloil polilisina), MDM (mezcla determinantes menores), Penicilina y Amoxicilina: Negativo. Test de activación de basófilos a Amoxicilina: Negativo. Test de activación con naproxeno: Positivo. Test de exposición controlada Amoxicilina 1gr: Negativo. Test de exposición controlada a Ácido Acetilsalicílico 1gr: Negativo. Según estos resultados podríamos afinar más en el diagnóstico. ¿Cuál de los siguientes enunciados es correcto?",
+      "options": {
+        "A": "No se descarta alergia a Penicilina.",
+        "B": "No se descarta alergia amoxicilina pero sí al resto de penicilinas.",
+        "C": "La sospecha es de hipersensibilidad a ácidos propiónicos.",
+        "D": "No se descarta hipersensibilidad selectiva a otros AINEs."
+      },
+      "case_id": "sas2021-c4",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-117"
+    },
+    {
+      "number": 118,
+      "stem": "Con los datos que tenemos hasta ahora, ¿qué recomendación NO se atrevería dar a este paciente?",
+      "options": {
+        "A": "Puede tomar Penicilina, con el mismo riesgo que la población general de presentar reacción alérgica tras su uso.",
+        "B": "Evitar todos los propiónicos en todas sus formas (comprimidos, cremas, gotas óticas...).",
+        "C": "Respecto a los AINES no propiónicos, puede tomarlos con el mismo riesgo que la población general de presentar reacción alérgica tras su uso.",
+        "D": "En caso de requerirlo, por algún cuadro febril, puede usar Ibuprofeno, con el mismo riesgo que la población general de presentar reacción alérgica tras su uso."
+      },
+      "case_id": "sas2021-c4",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-118"
+    },
+    {
+      "number": 119,
+      "stem": "¿Cuál de las asociaciones presentes en los enunciados siguientes NO es correcta?",
+      "options": {
+        "A": "Tras la toma de Amoxicilina y Naproxeno presentó a los 15 minutos (menos de una hora) un cuadro que podemos definir de reacción inmediata e indica mayor riesgo de reacción severa, el prurito palmo-plantar aparece con frecuencia al inicio de la anafilaxia y el edema facial es un síntoma de reacción con AINES",
+        "B": "En el estudio de posible alergia a penicilinas, se pide la IgE específica. Esta determinación no tiene ningún valor en este contexto porque la reacción fue hace 2 meses y los niveles se habrán negativizado.",
+        "C": "El “Gold Standard” para descartar hipersensibilidad a Amoxicilina es el Test de Exposición Controlada (TEC) con el fármaco involucrado. Hay que dar la misma dosis que cuando ocurrió la reacción. Como es negativo, la paciente no es alérgica a la amoxicilina.",
+        "D": "Para ver si el cuadro es propio del grupo del Naproxeno o es extensible a la posible toma de todos los AINES, se hace TEC con AAS a altas dosis (el más potente de los AINES), es decir, 1 gr. Como es negativo, es \"selectivo\" solo al grupo del Naproxeno, pudiendo tomar el resto de AINES."
+      },
+      "case_id": "sas2021-c4",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-119"
+    },
+    {
+      "number": 120,
+      "stem": "En el juicio diagnóstico podríamos enumerar diferentes cuadros. De los siguientes, ¿Cuál NO parece probable?",
+      "options": {
+        "A": "Rinitis persistente moderada.",
+        "B": "Asma bronquial persistente leve por alergia al polen de gramíneas.",
+        "C": "Síndrome de alergia oral a frutas por sensibilización a profilinas.",
+        "D": "Asma bronquial persistente grave por sensibilización a profilinas."
+      },
+      "case_id": "sas2021-c5",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-120"
+    },
+    {
+      "number": 121,
+      "stem": "Los enunciados siguientes, respecto al tratamiento recomendado, serían todos correctos, EXCEPTO:",
+      "options": {
+        "A": "Para la rinitis: Corticoides nasales diarios + antihistamínico oral diario.",
+        "B": "Para el asma: Corticoides inhalados a dosis bajas diarios + broncodilatador de rescate.",
+        "C": "Para la alergia a frutas: no es necesario realizar evitación total de la manzana. Podría consumirse al horno, en confitura o tras un choque térmico.",
+        "D": "Etiológico: estaría contraindicado proponer al paciente recibir tratamiento con inmunoterapia."
+      },
+      "case_id": "sas2021-c5",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-121"
+    },
+    {
+      "number": 122,
+      "stem": "En cuanto a las enfermedades producidas por aeroalérgenos, señale el enunciado INCORRECTO:",
+      "options": {
+        "A": "Las enfermedades alérgicas respiratorias más frecuentes en nuestro medio son la rinitis y el asma bronquial.",
+        "B": "Los aeroalérgenos son la tercera causa más frecuente de las enfermedades alérgicas en todo el mundo, tras las alimentarias y medicamentos.",
+        "C": "La guía ARIA clasifica las rinitis según su duración y gravedad.",
+        "D": "La guía GEMA clasifica el asma en función de la gravedad clínica y del grado de control."
+      },
+      "case_id": "sas2021-c5",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-122"
+    },
+    {
+      "number": 123,
+      "stem": "En relación a las alergias a alimentos vegetales, señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "Las alergias a alimentos vegetales son los síndromes de reactividad cruzada más frecuentemente asociados a la polinosis.",
+        "B": "En España, la alergia a frutas rosáceas (manzana, melocotón, ciruela, cereza…) es la alergia a alimentos vegetales más frecuente.",
+        "C": "En los pacientes sensibilizados exclusivamente a LTP es frecuente que se manifieste con síntomas locales. Los pacientes sensibilizados únicamente a la profilina, presentan más frecuentemente clínica sistémica. Estos pacientes sensibilizados a profilina, presentan reacciones con la fruta fresca y procesada.",
+        "D": "La alergia a rosáceas puede resultar de una sensibilización a las LTP o a las profilinas."
+      },
+      "case_id": "sas2021-c5",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-123"
+    },
+    {
+      "number": 124,
+      "stem": "El diagnóstico más probable sería:",
+      "options": {
+        "A": "ITU (infección tracto urinario).",
+        "B": "Cáncer de vejiga.",
+        "C": "Cáncer de riñón.",
+        "D": "Acidosis tubular renal."
+      },
+      "case_id": "sas2021-c6",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-124"
+    },
+    {
+      "number": 125,
+      "stem": "¿Cuál sería la causa más probable?",
+      "options": {
+        "A": "Staphylococcus saprophyticus.",
+        "B": "Escherichia coli.",
+        "C": "Klebsiella pneumoniae.",
+        "D": "Carcinoma de células escamosas."
+      },
+      "case_id": "sas2021-c6",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-125"
+    },
+    {
+      "number": 126,
+      "stem": "Si se decidiera hacer un urocultivo, habríamos tenido que tomar en cuenta todas las recomendaciones siguientes, EXCEPTO:",
+      "options": {
+        "A": "Actualmente no se recomienda la realización sistemática de urocultivo en mujeres con cistitis aguda no complicada, ya que la etiología y el patrón de sensibilidad a antibióticos de los uropatógenos más frecuentes es fácilmente predecible.",
+        "B": "La recomendación actual es prescribir tratamiento antibiótico empírico según el patrón de sensibilidad local de Staphylococcus saprophyticus.",
+        "C": "Por el contrario, en las ITUs complicadas, el espectro etiológico es mucho más amplio y los agentes causales presentan con mayor frecuencia resistencia a los antibióticos más habituales, por lo que el urocultivo y el antibiograma resultan fundamentales para optimizar el tratamiento.",
+        "D": "No existe una norma general sobre el medio de cultivo que hay que usar para cultivar la orina."
+      },
+      "case_id": "sas2021-c6",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-126"
+    },
+    {
+      "number": 127,
+      "stem": "Señalar la FALSA respecto a la identificación directa mediante MALDI-TOF:",
+      "options": {
+        "A": "Se necesita: 1. Suficiente volumen de la muestra, 2. Suficiente inóculo de microorganismo, 3. No ser excesivamente purulentas o viscosas, 4. Población monomicrobiana. La muestra de orina es una de las pocas muestras que suele cumplir la mayoría de las condiciones.",
+        "B": "La orina es una de las muestras más comunes en el laboratorio de Microbiología Clínica. Por este motivo, son necesarias las técnicas de cribado previo a la aplicación de MALDI-TOF. Los principales métodos que se han usado para este objetivo son la tinción de Gram y la citometría de flujo.",
+        "C": "Debido al elevado número de orinas positivas, así como el tiempo que se requiere para el análisis directo mediante MALDI-TOF, actualmente la identificación directa en la mayoría de los laboratorios se aplicaría a las muestras de pacientes en cuyo caso el diagnóstico rápido supone un beneficio clínico importante, como pueden ser los pacientes con sospecha de sepsis de origen urinario, pacientes graves con pielonefritis, o pacientes hospitalizados con sospecha de ITU por bacterias multirresistentes.",
+        "D": "El problema de la identificación directa mediante MALDI-TOF es que sólo sirve para detectar bacterias que no crecen en cultivo."
+      },
+      "case_id": "sas2021-c6",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-127"
+    },
+    {
+      "number": 128,
+      "stem": "Teniendo en cuenta todos estos datos ¿cuál es la sospecha clínica más probable?",
+      "options": {
+        "A": "Lupus eritematoso sistémico.",
+        "B": "Hepatitis autoinmune tipo II.",
+        "C": "Miopatía necrotizante autoinmune.",
+        "D": "Miopatía por cuerpos de inclusión."
+      },
+      "case_id": "sas2021-c7",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-128"
+    },
+    {
+      "number": 129,
+      "stem": "En función de la respuesta correcta del apartado anterior, indique qué dato, entre los siguientes, apoyaría este diagnóstico:",
+      "options": {
+        "A": "Presencia de depósitos lineales de inmunoglobulinas en células mesangiales.",
+        "B": "Expresión aumentada de MHC de clase I en la biopsia.",
+        "C": "Marcada inflamación de hepatocitos.",
+        "D": "Elevación de los niveles de anticuerpos anti-DNAdc."
+      },
+      "case_id": "sas2021-c7",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-129"
+    },
+    {
+      "number": 130,
+      "stem": "¿Qué característica es muy representativa de esta patología?",
+      "options": {
+        "A": "Sobreactivación de fibroblastos.",
+        "B": "Fibras necróticas con regeneración.",
+        "C": "Infiltrado plasmocítico.",
+        "D": "Presencia de cuerpos de inclusión."
+      },
+      "case_id": "sas2021-c7",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-130"
+    },
+    {
+      "number": 131,
+      "stem": "¿Cuál de los siguientes autoanticuerpos es más probable que presente la paciente?",
+      "options": {
+        "A": "Anti-Pm-Scl.",
+        "B": "Anti-PL-7.",
+        "C": "Anti-HMGCoAR.",
+        "D": "Anti-SSB."
+      },
+      "case_id": "sas2021-c7",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-131",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 132,
+      "stem": "En relación con este tipo de miopatías, indique el tratamiento de elección inicial:",
+      "options": {
+        "A": "Corticoides a dosis altas.",
+        "B": "Fármacos biológicos tipo Rituximab.",
+        "C": "Antibioterapia de amplio espectro.",
+        "D": "Gammaglobulina intravenosa."
+      },
+      "case_id": "sas2021-c7",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-132"
+    },
+    {
+      "number": 133,
+      "stem": "En el caso expuesto, ¿qué orientación diagnóstica es la más probable?",
+      "options": {
+        "A": "Artritis reumatoide.",
+        "B": "Síndrome autoinflamatorio.",
+        "C": "Urticaria crónica recurrente.",
+        "D": "Fiebre de origen desconocido."
+      },
+      "case_id": "sas2021-c8",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-133"
+    },
+    {
+      "number": 134,
+      "stem": "Según los datos clínicos, indique cuál de los siguientes síndromes es el más probable:",
+      "options": {
+        "A": "Sarcoidosis de inicio precoz.",
+        "B": "Síndrome de Hiper-IgD y Fiebre periódica.",
+        "C": "Fiebre Mediterránea Familiar.",
+        "D": "Síndrome PAPA."
+      },
+      "case_id": "sas2021-c8",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-134"
+    },
+    {
+      "number": 135,
+      "stem": "Indique qué gen está relacionado con la enfermedad más probable:",
+      "options": {
+        "A": "NLRC4.",
+        "B": "MVK.",
+        "C": "MEFV.",
+        "D": "TNFRSF1A."
+      },
+      "case_id": "sas2021-c8",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-135"
+    },
+    {
+      "number": 136,
+      "stem": "Señale qué dominio de la proteína relacionada con la enfermedad más probable interacciona con Caspasa-1:",
+      "options": {
+        "A": "B30.2.",
+        "B": "GHMP-KINASA.",
+        "C": "NOD.",
+        "D": "bZIP."
+      },
+      "case_id": "sas2021-c8",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-136"
+    },
+    {
+      "number": 137,
+      "stem": "Indique el tratamiento de elección más habitual para la enfermedad más probable:",
+      "options": {
+        "A": "Anti-TNF.",
+        "B": "Colchicina.",
+        "C": "AINEs.",
+        "D": "Bloqueantes de IL-6."
+      },
+      "case_id": "sas2021-c8",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-137"
+    },
+    {
+      "number": 138,
+      "stem": "En relación con el caso clínico expuesto, indique la respuesta correcta:",
+      "options": {
+        "A": "Cuadro infeccioso bacteriano.",
+        "B": "Polimialgia reumática.",
+        "C": "Enfermedad autoinflamatoria VEXAS.",
+        "D": "Mieloma múltiple."
+      },
+      "case_id": "sas2021-c9",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-138"
+    },
+    {
+      "number": 139,
+      "stem": "¿Qué gen está implicado en el desarrollo de esta enfermedad?",
+      "options": {
+        "A": "CARB3.",
+        "B": "UBA1.",
+        "C": "CTLA4.",
+        "D": "TRAP."
+      },
+      "case_id": "sas2021-c9",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-139"
+    },
+    {
+      "number": 140,
+      "stem": "En relación con esta enfermedad, señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "Hallazgo frecuente de dermatosis neutrofílica.",
+        "B": "Hallazgo excepcional de vasculitis leucocitoclástica.",
+        "C": "Alteración de los mecanismos de ubiquitinación.",
+        "D": "La fiebre es un síntoma habitual."
+      },
+      "case_id": "sas2021-c9",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-140"
+    },
+    {
+      "number": 141,
+      "stem": "¿Qué tipo de variantes genéticas aparecen característicamente en esta patología?",
+      "options": {
+        "A": "Deleciones del cromosoma X.",
+        "B": "Traslocaciones autosómicas.",
+        "C": "Mutaciones somáticas.",
+        "D": "Mutaciones germinales."
+      },
+      "case_id": "sas2021-c9",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-141"
+    },
+    {
+      "number": 142,
+      "stem": "Señale cuál de las siguientes variantes en el gen relacionado con la enfermedad ha sido asociada más frecuentemente con la misma:",
+      "options": {
+        "A": "p.S56 en el exón-7.",
+        "B": "p.R92 en el exón-5.",
+        "C": "p.W42 en el exón-6.",
+        "D": "p.M41 en el exón-3."
+      },
+      "case_id": "sas2021-c9",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-142"
+    },
+    {
+      "number": 143,
+      "stem": "Indicar la respuesta INCORRECTA sobre las muestras y test a emplear:",
+      "options": {
+        "A": "Las muestras más adecuadas son las de tracto respiratorio (TR). Se aconsejará la obtención de la muestra de vías altas y/o de vías bajas.",
+        "B": "Las muestras de tracto respiratorio superior más usadas en nuestro medio son el exudado-frotis nasofaríngeo y el orofaríngeo.",
+        "C": "La mayor parte de los test de diagnóstico de Ags comerciales están aprobadas para exudado-frotis nasofaríngeo (FNF) y/o nasal bilateral (cornete medio).",
+        "D": "El rendimiento de la toma nasal es mayor que el del exudado-frotis nasofaríngeo, por lo que en el entorno hospitalario es conveniente emplear exclusivamente la toma nasal."
+      },
+      "case_id": "sas2021-c10",
+      "correct": "D",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-143"
+    },
+    {
+      "number": 144,
+      "stem": "En relación al SARS-CoV-2, son ciertos los siguientes enunciados EXCEPTO:",
+      "options": {
+        "A": "Pertenece al género Betacoronavirus (subgénero Sarbecovirus).",
+        "B": "Es un virus envuelto con un ARN bicatenario de polaridad negativa.",
+        "C": "El genoma codifica, además de proteínas no estructurales necesarias para su ciclo biológico, cuatro proteínas estructurales principales: la espícula (S), la envoltura (E), la membrana (M) y la nucleocápside (N).",
+        "D": "Es miembro de la familia Coronaviridae."
+      },
+      "case_id": "sas2021-c10",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-144"
+    },
+    {
+      "number": 145,
+      "stem": "En relación al diagnóstico del SARS-CoV-2, es cierto que:",
+      "options": {
+        "A": "El diagnóstico se basa en la detección del virus en las muestras biológicas (ARN y/o antígeno) o la detección de anticuerpos específicos.",
+        "B": "A pesar de la necesidad de un nivel 3 de bioseguridad, el aislamiento vírico en cultivo celular ha sido una técnica utilizada de forma habitual en el diagnóstico.",
+        "C": "A pesar de que la nucleoproteína es una proteína asociada al genoma viral y se expresa abundantemente durante la infección y juega un papel importante en la transcripción del ARN y su replicación, no parece una buena diana para el diagnóstico. Sólo es útil la proteína S.",
+        "D": "El perfil de Acs del paciente que ha pasado la infección y del vacunado son idénticos."
+      },
+      "case_id": "sas2021-c10",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-145"
+    },
+    {
+      "number": 146,
+      "stem": "En cuanto al transporte y conservación de una muestra para diagnóstico de SARS- CoV-2, indicar la INCORRECTA:",
+      "options": {
+        "A": "En aquellas muestras que requieran para su envío al laboratorio donde se van a procesar circuitos de transporte externos, se utilizarán embalajes y etiquetados correspondientes, según la normativa de transporte de sustancias infecciosas categoría B (triple embalaje, norma UN3373).",
+        "B": "Es obligatoria la utilización de sistemas de tubos neumáticos.",
+        "C": "Hasta su envío al laboratorio o su procesamiento, las muestras se pueden mantener refrigeradas (2-8ºC), entre 48 h y 5 días, según el origen.",
+        "D": "En caso de demora excesiva, las muestras pueden congelarse a -70ºC."
+      },
+      "case_id": "sas2021-c10",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-146"
+    },
+    {
+      "number": 147,
+      "stem": "¿Cuál es el diagnóstico clínico inicial de sospecha?",
+      "options": {
+        "A": "Anafilaxia por picadura de abeja.",
+        "B": "Anafilaxia por picadura de avispa.",
+        "C": "No es anafilaxia, ya que no cumple criterios: gravedad, más de dos órganos involucrados y aparición brusca, aguda.",
+        "D": "Tromboembolismo pulmonar."
+      },
+      "case_id": "sas2021-c11",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-147"
+    },
+    {
+      "number": 148,
+      "stem": "En cuanto a los tratamientos propuestos, ¿cuál de las siguientes se consideraría que es la medida más acertada?",
+      "options": {
+        "A": "La evitación alergénica es la única terapia necesaria.",
+        "B": "El cambio de afición sería suficiente.",
+        "C": "Inmunoterapia con veneno de himenópteros y recomendar desde la primera visita la adrenalina autoinyectable (bolígrafo), que el paciente se debe administrar intramuscular en el muslo si fuera necesario tras picadura.",
+        "D": "Adrenalina 0,3 mg i.m. cada 24h durante tres meses."
+      },
+      "case_id": "sas2021-c11",
+      "correct": "C",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-148"
+    },
+    {
+      "number": 149,
+      "stem": "Se realiza Intradermorreacción (ID) seriada con extracto de veneno. ¿A qué daría más probablemente positiva?",
+      "options": {
+        "A": "Apis mellifera.",
+        "B": "Polistes dominula.",
+        "C": "Vespula spp.",
+        "D": "Ninguna de las anteriores."
+      },
+      "case_id": "sas2021-c11",
+      "correct": "A",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-149"
+    },
+    {
+      "number": 150,
+      "stem": "Del tratamiento indicado para suministrar en urgencias, cite cuál asociación NO es correcta:",
+      "options": {
+        "A": "Adrenalina, ya que es el recomendado en la anafilaxia.",
+        "B": "Dexclorfeniramina, ya que es un analgésico y antiinflamatorio para quitar el dolor.",
+        "C": "Metilprednisolona, ya que es un corticoide usado como antiinflamatorio y para evitar la reacción bifásica.",
+        "D": "Salbutamol nebulizado, ya que es un broncodilatador, para los síntomas respiratorios."
+      },
+      "case_id": "sas2021-c11",
+      "correct": "B",
+      "type": "clinical",
+      "reserve": false,
+      "annulled": false,
+      "id": "sas2021-150"
+    },
+    {
+      "number": 151,
+      "stem": "¿Cuál de los siguientes autoanticuerpos se ha relacionado con encefalitis límbica en mujeres jóvenes con teratomas ováricos y alteraciones psiquiátricas entre los síntomas iniciales?",
+      "options": {
+        "A": "Anti-Hu.",
+        "B": "Anti-Titina.",
+        "C": "Anti-NMDAR.",
+        "D": "Anti-CV2."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "sas2021-151",
+      "topic": "Autoinmunidad"
+    },
+    {
+      "number": 152,
+      "stem": "Según la clasificación ATG (Sistema de Clasificación Anatómica, Terapéutica, Química; acrónimo de Anatomical, Therapeutic, Chemical classification system) los fármacos antineoplásico e inmunomoduladores pertenecen al grupo:",
+      "options": {
+        "A": "G.",
+        "B": "L.",
+        "C": "N.",
+        "D": "P."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "sas2021-152",
+      "topic": "Tratamientos"
+    },
+    {
+      "number": 153,
+      "stem": "Los iccosomas están relacionados con:",
+      "options": {
+        "A": "La selección negativa de los linfocitos T en el timo.",
+        "B": "La destrucción de las bacterias fagocitadas por los macrófagos.",
+        "C": "La maduración de afinidad de los anticuerpos.",
+        "D": "La carga de péptidos en las moléculas MHC clase II."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "sas2021-153",
+      "topic": "Común"
+    }
+  ],
+  "cases": [
+    {
+      "id": "sas2021-c1",
+      "number": 1,
+      "intro": "Lactante de dos meses de edad que desde el primer mes de vida presenta lesiones aftosas en cavidad oral y zona perianal, escasa ganancia ponderal, fiebre intermitente y diarrea persistente. El hemograma reveló linfocitopenia profunda. En el inmunofenotipo no se detectaron linfocitos CD3+ y los linfocitos CD19+ eran <1%. Los niveles de IgM, IgA e IgE eran indetectables, y la IgG de 500 mg/dl. Isohemaglutininas indetectables. Complemento con valores normales. Antecedentes familiares: familia de origen norteafricano, los padres son consanguíneos (primos hermanos). Un hermano fallecido a los 5 meses de vida por deshidratación en cuadro de gastroenteritis. La principal sospecha diagnóstica es la inmunodeficiencia combinada grave (IDCG).",
+      "questions": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "id": "sas2021-c2",
+      "number": 2,
+      "intro": "Paciente varón que debutó al mes de vida con diarrea crónica e infecciones recurrentes. Producto del segundo embarazo de padres no consanguíneos. Historia familiar con múltiples varones lactantes fallecidos, por línea materna. Al mes de vida inició con diarrea crónica y deterioro progresivo de su estado nutricional con retraso de crecimiento, infecciones respiratorias, de vías urinarias y bacteremias asociadas a catéter. Presentaba hiperglucemias mayores de 260 mg/dl, diagnosticándose diabetes mellitus neonatal. A nivel cutáneo presentaba una erupción pruriginosa generalizada. Los niveles de IgE en sangre estaban elevados, los de IgG, IgA e IgM eran normales. En el hemograma se detectó hipereosinofilia. El volumen plaquetario medio era normal. En el inmunofenotipo no se observaron alteraciones en el número de las poblaciones linfocitarias T, B Y NK. Se realizó estudio endoscópico que mostró aplanamiento marcado de la mucosa duodenal y en colon mucosa congestiva e hiperémica; en las biopsias identificó atrofia severa de vellosidades, ausencia de células de Paneth y de células caliciformes, lámina propia con aumento del infiltrado linfocitario y con células apoptóticas.",
+      "questions": [
+        106,
+        107,
+        108,
+        109,
+        110
+      ]
+    },
+    {
+      "id": "sas2021-c3",
+      "number": 3,
+      "intro": "Niña de 5 años de edad, a la espera de trasplante alogénico de progenitores hematopoyéticos por hipoplasia-aplasia medular. Nacimiento pretérmino a 34 semanas de gestación. Padres sanos, no consanguíneos. Infecciones frecuentes con necesidad de ingresos hospitalarios en muchas de ellas. Bronquiolitis aguda a los 2 meses de edad. Exantema súbito a los 5 meses. Celulitis tobillo a los 11 meses. Bronquitis y otitis media de repetición y neumonía a los 16 meses. Herpes orofaríngeo y bronquitis a los 3 años. Presentaba citopenias desde el diagnóstico (a los dos meses) mayoritariamente neutropenia aunque también ha requerido transfusiones de hematíes y plaquetas. En frotis de sangre periférica se observó neutropenia severa. Las deposiciones eran blandas, pegajosas y de olor rancio debido a insuficiencia pancreática. En el último estudio radiológico se observó disostosis metafisiaria y condrodisplasia metafisiaria de huesos largos.",
+      "questions": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "id": "sas2021-c4",
+      "number": 4,
+      "intro": "Varón de 25 años que refiere hace 4 meses amigdalitis y cuadro febril. Tomó simultáneamente, Amoxicilina 1gr (1 comprimido) y un comprimido de Naproxeno 550 mg. Tras la primera dosis de ambos presentó a los 15 minutos, prurito palmo-plantar, habones en tronco y extremidades, edema facial y oral, náuseas y disnea junto con mareo. Es trasladada rápidamente a Urgencias donde se objetiva TA: 70/40 mmHg. AR: murmullo vesicular con algún sibilante espiratorio diseminado. Sat 02: 94%. Se le administró Adrenalina 0.3 im, sueroterapia, oxigeno con gafas nasales, Metilprednisolona 80 mg y Polaramine 1 ampolla im. Mejoría en 2 horas. Refiere que después ha tomado Paracetamol y Nolotil sin incidencias. AP: No Diabetes. No HTA. No dislipemia. No fuma ni bebe. Rinitis estacional (Abril-Mayo) desde hace 8 años, que controla con la toma de antihistamínico durante la primavera.",
+      "questions": [
+        116,
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "id": "sas2021-c5",
+      "number": 5,
+      "intro": "Mujer de 22 años, que presenta desde hace 6 años, durante los meses de Abril a Junio, rinorrea acuosa, salvas de estornudos y picor nasal casi diarios que producen interferencia del sueño y dificultad para realizar su vida normal. En los últimos dos años refiere presentar opresión torácica y disnea nocturna al menos una vez a la semana, y sibilantes tras realizar esfuerzos físicos. Ha realizado tratamiento con antihistamínicos orales y broncodilatador (Salbutamol) con mejoría clínica parcial. No refiere pico febril ni ha utilizado vasoconstrictores nasales. Desde el último año ha notado que cuando toma manzana presenta, de forma inmediata, intenso picor en la boca y leve edema de labios que ceden espontáneamente en pocos minutos. No tiene sensación nauseosa ni epigastralgia. En alguna ocasión ha tolerado manzana asada con o sin piel. Como antecedentes personales no tiene enfermedades destacables ni realiza ningún otro tratamiento salvo el comentado anteriormente. No fuma. Trabaja de administrativa y tiene un perro. No tiene alergias medicamentosas. Su madre es asmática. Tiene dos hermanos sanos. Exploración física: Mucosa nasal pálida con moco acuoso. No anomalía estructural del tabique nasal. AC: tonos rítmicos, sin soplos. AR: murmullo vesicular con algún sibilante espiratorio diseminado. Se realizaron las siguientes pruebas complementarias: - Prick-test con aeroalérgenos habituales (pólenes, epitelios, hongos, ácaros), con frutas (manzana) y con panalérgenos (profilina y LTP de melocotón): positivo a polen de gramíneas (Lolium), manzana y profilina. - Espirometría basal con prueba broncodilatadora: patrón normal con prueba broncodilatadora positiva. - Determinación de IgE específica en suero a alérgeno completo: Ballico: 23 KU/L, manzana: 10 KU/L, y diagnóstico molecular con IgEe a Mal d 4 (profilina manzana): 8 KU/L, Phl p 12: 13 KU/L (profilina de phleum).",
+      "questions": [
+        120,
+        121,
+        122,
+        123
+      ]
+    },
+    {
+      "id": "sas2021-c6",
+      "number": 6,
+      "intro": "Mujer de 25 años con aparición de típica sintomatología irritativa: disuria, urgencia, tenesmo vesical y polaquiuria (síndrome miccional).",
+      "questions": [
+        124,
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "id": "sas2021-c7",
+      "number": 7,
+      "intro": "Mujer de 61 años que ingresa por pérdida de peso de 13 Kg en 3-4 meses, debilidad muscular generalizada, con reflejos osteotendinosos (ROT) conservados. Refiere epigastralgia frecuente e hiporexia, edemas en manos y tobillos desde hace unas semanas y en ocasiones hormigueo en los dedos con tumefacción, sin relacionarlo con el frío. Antecedentes de dislipemia e hipertensión arterial (HTA), sin Diabetes Mellitus (DM). Sin alergias medicamentosas conocidas. En tratamiento domiciliario con Losartán, Ivabradina y Atorvastatina. Datos analíticos: Elevación de los siguientes parámetros: creatinin fosfoquinasa (CPK) 7.000 UI/L, lactato deshidrogenasa (LDH) 2.800 UI/L, aspartato aminotransferasa (AST), 172 UI/L, y alanina aminotransferasa (ALT) 214 UI/L. Hemograma, coagulación, bioquímica básica, fólico, vitamina B12 y marcadores tumorales sin hallazgos valorables. Pruebas Complementarias: La electromiografía (EMG) mostraba un patrón de afectación miopática difusa con características que orientan a tipo inflamatorio. La biopsia revelaba un patrón miopático en miembro superior derecho (deltoides, bíceps y extensor común de los dedos) y de ambos miembros inferiores (cuádriceps y tibial anterior bilateralmente y gemelo interno derecho). Resultados relacionados con patología autoinmune: IgG 1.900 mg/dL, C3 104 mg/dL; C4 10.7 mg/dL En el estudio de auto-anticuerpos se observa patrón anti-células parietales gástricas (anti-CPG) positivo 1/160 con anti-factor intrínseco (anti-FI) negativo. Resto del estudio realizado negativo o con valores normales: ANA, anti- ADNdc, anti-U1RNP, anti Sm, anti SSA/Ro, anti SSB/La, anti Jo-1, anti Scl-70, anti- fosfolípidos, anti-antimitocondriales, anti-LKM, anti-transglutaminasa IgA, anti-músculo liso y ANCA y anti-CCP y factor reumatoide (10.4 UI/mL). Con los resultados de la EMG y biopsia, se amplió estudio de autoanticuerpos para investigar un perfil de miositis: Mi-2a, Mi-2b, TIF1-g, MDA-5, NXP2, SAE1, Ku, Pm-Scl-100, Pm-Scl-75, Jo-1, cN1A, SRP, PL-7, PL-12, EJ, OJ, SSA/Ro52. Todos los resultados fueron negativos.",
+      "questions": [
+        128,
+        129,
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "id": "sas2021-c8",
+      "number": 8,
+      "intro": "Mujer de 18 años de edad que presenta historia de artralgias de miembros inferiores desde la niñez, con episodios febriles recurrentes de hasta 40ºC, de 1 a 3 días de duración, que ceden espontáneamente, acompañados de dolor en hipocondrio derecho y desarrollo de eritema tipo erisipeloide. Entre dichos episodios la paciente se encuentra asintomática. Como antecedentes de interés refiere que su hermano menor presentaba una sintomatología similar aunque más leve. Se descartan procesos infecciosos, autoinmunes y neoplásicos.",
+      "questions": [
+        133,
+        134,
+        135,
+        136,
+        137
+      ]
+    },
+    {
+      "id": "sas2021-c9",
+      "number": 9,
+      "intro": "Paciente varón de 69 años que acude a consulta por presentar, desde hace unos meses, síntomas de artralgias inflamatorias con tumefacción de tobillos, rodillas y carpos. Síndrome constitucional, pérdida ponderal no cuantificada, cuadro catarral reciente y ha tenido tumefacción intermitente de pabellones auriculares, mejorada con esteroides prescritos por su médico de atención primaria. Actualmente afebril. En la exploración se observa ojo rojo bilateral intermitente (escleritis) y lesiones cutáneas numulares no fotosensibles que persisten desde hace 3-4 años. El tratamiento con Prednisona mejoró los síntomas que recurrieron al disminuir la dosis. Pruebas diagnósticas: Biopsia del pabellón auricular izquierdo que reveló inflamación pericondral y cambios degenerativos en el cartílago. Ante la persistencia de los síntomas inflamatorios se aumentó la dosis de Prednisona por un diagnóstico presuntivo de policondritis recidivante, y se inició terapia semanal con Metotrexato. El paciente presentó inicialmente macrocitosis, y posteriormente trombocitopenia y linfopenia. Se realizó biopsia de médula ósea observándose componente hipercelular de predominio mieloide, vacuolas y síndrome mielodisplásico. Datos analíticos incluidos los relacionados con patología autoinmune: Los valores de velocidad de sedimentación globular (VSG), 89 mm/ h (rango de referencia de 0 a 13) y proteína C reactiva (PCR), 73,6 mg/L (valor de referencia < 8,0) estaban elevados. El estudio de autoinmunidad fue negativo incluido ANA, ANCA, CCP, y antifosfolípidos.",
+      "questions": [
+        138,
+        139,
+        140,
+        141,
+        142
+      ]
+    },
+    {
+      "id": "sas2021-c10",
+      "number": 10,
+      "intro": "Paciente que consulta a su médico por padecer fiebre, escalofríos y tos seca. Se decide tomar una muestra para descartar SARS-CoV-2.",
+      "questions": [
+        143,
+        144,
+        145,
+        146
+      ]
+    },
+    {
+      "id": "sas2021-c11",
+      "number": 11,
+      "intro": "Varón de 38 años, apicultor aficionado. Vive en medio rural y trabaja en una empresa de fitosanitarios, aunque con mucha frecuencia al campo. Refiere que, en dos ocasiones, a los 5 minutos tras picadura de avispa o abeja (no ha podido ver el himenóptero al no llevar sus gafas, aunque sí ha notado que le ha dejado aguijón), presenta malestar general, prurito palmoplantar muy intenso y faríngeo, edema lingual, congestión nasal, rinorrea acuosa, inyección conjuntival, disnea y opresión torácica. No mareo ni lesiones cutáneas. En esta ocasión es rápidamente trasladado a un Servicio de Urgencias, donde no se observan lesiones cutáneas, llegando con una SatO2 94% a/a, y TA normal. Se administra tratamiento con Adrenalina 0.3 i.m., Dexclorfeniramina 1 ampolla, Metilprednisolona 80 mg y Salbutamol nebulizado. Mejoría parcial en 30 minutos. Alta a las 12 horas asintomático. Otros antecedentes: Fumador de 5 cigarrillos/día. Resto sin interés.",
+      "questions": [
+        147,
+        148,
+        149,
+        150
+      ]
+    }
+  ]
+}
