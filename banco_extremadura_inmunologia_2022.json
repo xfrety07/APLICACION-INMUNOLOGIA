@@ -39,7 +39,7 @@
     },
     {
       "number": 3,
-      "stem": "SSegúnú    lla LLey GGenerall dde SSanidad,id d   llas ÁÁreas dde SSaludl d se ddelimitaránli   it  á   tteniendoi  d  en cuenta,t  entret otros, los siguientes factores:",
+      "stem": "Según la Ley General de Sanidad, las Áreas de Salud se delimitarán teniendo en cuenta, entre otros, los siguientes factores:",
       "options": {
         "A": "Climatológicos.",
         "B": "Demográficos.",
@@ -147,12 +147,12 @@
     },
     {
       "number": 9,
-      "stem": "SSeñaleñ  l   lla respuestat FALSAFALSA. ElEl personall estatutariot t  t    i dde llos serviciosi  i  dde saludl d ostentat   t   llos siguientesi    i   t derechos colectivos:",
+      "stem": "Señale la respuesta FALSA. El personal estatutario de los servicios de salud ostenta los siguientes derechos colectivos:",
       "options": {
         "A": "A disponer de servicios de prevención y de órganos representativos en materia de seguridad laboral.",
         "B": "A la huelga.",
         "C": "A la libre sindicación.",
-        "D": "A ser informado de  las funciones, tareas, cometidos, programación funcional y objetivos asignados a su unidad, centro o institución, y de los sistemas establecidos para la evaluación del cumplimiento de los mismos."
+        "D": "A ser informado de las funciones, tareas, cometidos, programación funcional y objetivos asignados a su unidad, centro o institución, y de los sistemas establecidos para la evaluación del cumplimiento de los mismos."
       },
       "page": 3,
       "correct": "D",
@@ -239,7 +239,7 @@
       "number": 14,
       "stem": "En el Sistema Sanitario Público de Extremadura se garantizan, entre otros, los siguientes derechos:",
       "options": {
-        "A": "AA lla utilizacióntili   ió dde llos procedimientosdi   i   t  dde reclamaciónl      ió  y sugerencias,i    asíí como a recibiribi respuestast por escrito, siempre de acuerdo con los plazos que reglamentariamente se establezcan.",
+        "A": "A la utilización de los procedimientos de reclamación y sugerencias, así como a recibir respuestas por escrito, siempre de acuerdo con los plazos que reglamentariamente se establezcan.",
         "B": "Al libre acceso al Defensor de los Usuarios del Sistema Sanitario Público de Extremadura.",
         "C": "A participar en las actividades sanitarias a través de los cauces legalmente establecidos.",
         "D": "Todas las respuestas anteriores son correctas."
@@ -312,7 +312,7 @@
       "stem": "¿Cuál de las siguientes situaciones puede encuadrarse como una reacción de Hipersensiblidad del sistema inmune innato?:",
       "options": {
         "A": "Shock séptico asociado a infección por bacterias Gram negativas.",
-        "B": "SíSíndromed     dde didistresst     respiratorioi  t    i agudod  asociadoi d  a iinfecciones.f      i",
+        "B": "Síndrome de distress respiratorio agudo asociado a infecciones.",
         "C": "Coagulación intravascular diseminada asociada a infección por bacterias Gram negativas.",
         "D": "Todas las anteriores son correctas."
       },
@@ -579,7 +579,7 @@
     },
     {
       "number": 33,
-      "stem": "¿C¿Cuálál dde llas siguientesi    i   t    ffuncionesi   NONO es iinducidad   id  por iinterferónt   f  ó   titipo II en su acciónió  antiviral?:ti  i  l?",
+      "stem": "¿Cuál de las siguientes funciones NO es inducida por interferón tipo I en su acción antiviral?:",
       "options": {
         "A": "Aumento en la expresión de moléculas del MHC.",
         "B": "Activación de la actividad NK.",
@@ -651,11 +651,11 @@
     },
     {
       "number": 37,
-      "stem": "segmentos génicos en línea germinal que se unen y generan diversidad en la unión. Señale la respuesta FALSA:",
+      "stem": "La diversidad del repertorio de Linfocitos B se crea mediante combinaciones aleatorias de segmentos génicos en línea germinal que se unen y generan diversidad en la unión. Señale la respuesta FALSA:",
       "options": {
         "A": "El número de segmentos V es mayor para las cadenas pesadas.",
         "B": "La diversificación en la unión N es más frecuente en las cadenas pesadas.",
-        "C": "LLa TdTTdT eliminali   i   nucleótidosl ótid  dde llas secuenciasi  en lílínea germinali    l en llos extremost     dde llos segmentost génicos que se recombinan.",
+        "C": "La TdT elimina nucleótidos de las secuencias en línea germinal en los extremos de los segmentos génicos que se recombinan.",
         "D": "Se pueden añadir secuencias nuevas de nucleótidos, no presentes en línea germinal, en las uniones."
       },
       "page": 9,
@@ -835,7 +835,7 @@
       "options": {
         "A": "Se recomienda vacunar a la embarazada de la Tosferina en el primer trimestre.",
         "B": "Se recomienda vacunar a la embarazada de la Tosferina a partir de la semana 36.",
-        "C": "SSe recomiendai  d  vacunar a lla embarazadab    d dde lla TTosferinaf    i   entret     lla semana 1212 y 2424.",
+        "C": "Se recomienda vacunar a la embarazada de la Tosferina entre la semana 12 y 24.",
         "D": "Se recomienda vacunar a la embarazada de la Tosferina entre la semana 27 y 36."
       },
       "page": 11,
@@ -925,7 +925,7 @@
       "options": {
         "A": "Se han descrito fenómenos autoinmunes en todas las IDPs aunque con distinto grado de asociación.",
         "B": "La enfermedad autoinmune puede ser la manifestación inicial de la IDP tanto en niños como en adultos.",
-        "C": "Las citopenias, fundamentalmente  la anemia hemolítica y  la trombopenia, representan  la complicacióncomplicación autoinmuneautoinmune másmás frecuentefrecuente enen variasvarias IDPsIDPs.",
+        "C": "Las citopenias, fundamentalmente la anemia hemolítica y la trombopenia, representan la complicación autoinmune más frecuente en varias IDPs.",
         "D": "La aparicición de fenómenos autoinmunes es la segunda manifestación manifestación clínica en importancia en las IDPs tras los procesos infecciosos."
       },
       "page": 12,
@@ -998,7 +998,7 @@
         "A": "SCID T- B- NK -",
         "B": "SCID T- B- NK +",
         "C": "SCID T- B+ NK-",
-        "D": "SCID T- B+ NK + ¿En qué grupo incluiría el Síndrome PAPA (Pioderma, Artritis Piogénica estéril, Acné quístico"
+        "D": "SCID T- B+ NK +"
       },
       "page": 13,
       "correct": "C",
@@ -1011,7 +1011,7 @@
     },
     {
       "number": 57,
-      "stem": "grave) dentro de las enfermedades autoinflamatorias?:",
+      "stem": "¿En qué grupo incluiría el Síndrome PAPA (Pioderma, Artritis Piogénica estéril, Acné quístico grave) dentro de las enfermedades autoinflamatorias?:",
       "options": {
         "A": "Grupo I. Inflamasomopatias.",
         "B": "Grupo II. Enfermedades mediadas por NF-kB.",
@@ -1104,7 +1104,7 @@
       "stem": "En el año 2011 fue aprobado por la FDA un fármaco dirigido contra uno de los \"puntos de control\" (checkpoint blockade) de la respuesta inmune, con indicación frente al melanoma metastásico. Señale la respuesta CORRECTA:",
       "options": {
         "A": "Ipilimumab frente a CTLA-4",
-        "B": "NiNivolumabl   b ffrentet  a lla iinteracciónt      ió PDPD-1/PDL-11/PDL 1",
+        "B": "Nivolumab frente a la interacción PD-1/PDL-1",
         "C": "Atezolizumab frente a CTLA-4",
         "D": "Pembrolizumab frente a CTLA-4"
       },
@@ -1232,7 +1232,7 @@
         "A": "C2b",
         "B": "C3a",
         "C": "C4a",
-        "D": "C5a Ante un recién nacido que desarrolla una infección severa y diseminada por la vacuna BCG y"
+        "D": "C5a"
       },
       "page": 15,
       "correct": "D",
@@ -1245,7 +1245,7 @@
     },
     {
       "number": 70,
-      "stem": "defectos en la formación de granulomas, posiblemente nos encontremos ante qué mutación:",
+      "stem": "Ante un recién nacido que desarrolla una infección severa y diseminada por la vacuna BCG y defectos en la formación de granulomas, posiblemente nos encontremos ante qué mutación:",
       "options": {
         "A": "Deficiencia de Tyk2 (Autosómica Recesiva).",
         "B": "Pérdida de función de STAT1 (Autosómica Dominante).",
@@ -1283,7 +1283,7 @@
       "number": 72,
       "stem": "La principal vía de coestimulación de los linfocitos T deriva de la unión de la molécula CD28 con sus ligandos en las Células Presentadoras de Antígeno (APC). Señale la respuesta FALSA:",
       "options": {
-        "A": "LLos estimuladoresti      l d    másá potentest   t  dde llas CélCélulasl  TT naivei  son llas CélCélulasl  DDendríticasd íti   maduras.d",
+        "A": "Los estimuladores más potentes de las Células T naive son las Células Dendríticas maduras.",
         "B": "Los linfocitos T CD4 aumentan la expresión de las moléculas CD80 y CD86 en las APC, a través de la vía de CD40.",
         "C": "La expresión de CD80 y CD86 deriva de la acción de las citocinas producidas en la respuesta inmune innata.",
         "D": "CD80 y CD86 son heterodímeros de membrana con dos dominios Ig-Like intracelulares."
@@ -1374,7 +1374,7 @@
       "stem": "Señale la respuesta FALSA respecto a la Diabetes tipo 1:",
       "options": {
         "A": "Los anticuerpos más relevantes para su diagnóstico son: anti descarboxilasa del ácido glutámico 65, anti-antígeno asociado al insulinoma 2, anti-insulina, anti-transportador de ZINC.",
-        "B": "LLos anticuerposti       producend     una ddestrucciónt     ió  dde llas célulasél  l  bbetat  pancreáticas,áti        llo que originai  i   una deficiencia absoluta de insulina.",
+        "B": "Los anticuerpos producen una destrucción de las células beta pancreáticas, lo que origina una deficiencia absoluta de insulina.",
         "C": "Los anticuerpos pueden aparecer años antes del inicio de la enfermedad (periodo prodrómico).",
         "D": "Se asocia con los haplotipos DR/DQ de riesgo: DR3-DQA1*0501-DQB1*0201 y DR4-DQA1*0301- DQB1*0302."
       },
@@ -1555,8 +1555,8 @@
       "options": {
         "A": "En la tecnología NGS las lecturas de tipo paired end se generan mediante la fragmentación del ADN en pequeños segmentos (<300pb) de los cuales se secuencia el final de ambos extremos.",
         "B": "En la tecnología NGS, la cobertura puede definirse como la parte estimada del genoma que ha sido secuenciada.",
-        "C": "En la tecnología NGS, la profundidad de cobertura (depth of coverage, o simplemente, coverage) define  al número de veces que cada base del genoma está presente en  los reads de secuenciación producidos.",
-        "D": "TTantot   ell sistemai t    dde secuenciacióni  ió  dde  IIonTorrentT       t (Th(Thermo FiFisher),h   ) como ell dde SSecuenciacióni  ió SMRT (single molecule real time sequencing), desarrollado por Pacific Biosciences, utilizan marcadores fluorescentes como base para la diferenciación de nucleótidos."
+        "C": "En la tecnología NGS, la profundidad de cobertura (depth of coverage, o simplemente, coverage) define al número de veces que cada base del genoma está presente en los reads de secuenciación producidos.",
+        "D": "Tanto el sistema de secuenciación de IonTorrent (Thermo Fisher), como el de Secuenciación SMRT (single molecule real time sequencing), desarrollado por Pacific Biosciences, utilizan marcadores fluorescentes como base para la diferenciación de nucleótidos."
       },
       "page": 19,
       "correct": "D",
@@ -1641,10 +1641,10 @@
     },
     {
       "number": 92,
-      "stem": "La diferenciación de los Linfocitos Th en diferentes subtipos está dirigida por las citocinas producidas  por  las APCs  y  otras  células  inmunitarias  presentes en  el momento  del reconocimiento y activación. Señale la respuesta FALSA:",
+      "stem": "La diferenciación de los Linfocitos Th en diferentes subtipos está dirigida por las citocinas producidas por las APCs y otras células inmunitarias presentes en el momento del reconocimiento y activación. Señale la respuesta FALSA:",
       "options": {
         "A": "La diferenciación a cada subtipo la inducen los tipos de microorganismos que cada subtipo es más eficaz en eliminar.",
-        "B": "LLa difdiferenciacióni  ió  a TH1TH1 estátá didirigidai id  sobreb   ttodod  por llas citocinasit    i    IFNIFN-gamma e ILIL-2.2",
+        "B": "La diferenciación a TH1 está dirigida sobre todo por las citocinas IFN-gamma e IL-2.",
         "C": "La diferenciación a TH2 y TH17 es inhibida por el IFN-gamma.",
         "D": "La producción de INFgamma por los linfocitos T aumenta gracias a la acción de la IL-12 y la IL-18."
       },
@@ -1857,12 +1857,12 @@
     },
     {
       "number": 104,
-      "stem": "El método tradicional para separar células linfocitarias para criopreservación o para estudios funcionales posteriores ha sido la separación en gradiente de densidad con Ficoll-Paque. ¿Qué densidad caracteriza de forma muy aproximada a este medio de separación de  células mononucleares?:",
+      "stem": "El método tradicional para separar células linfocitarias para criopreservación o para estudios funcionales posteriores ha sido la separación en gradiente de densidad con Ficoll-Paque. ¿Qué densidad caracteriza de forma muy aproximada a este medio de separación de células mononucleares?:",
       "options": {
         "A": "1.077 g/ml",
         "B": "1.096 g/ml",
         "C": "1.075 mg/ml",
-        "D": "1.196 g/ml ¿Cuál fue la primera y más reconocida aproximación terapéutica antitumoral, basada en el"
+        "D": "1.196 g/ml"
       },
       "page": 22,
       "correct": "A",
@@ -1875,12 +1875,12 @@
     },
     {
       "number": 105,
-      "stem": "concepto de \"bloqueo de puntos de control\" (checkpoint blockade)?:",
+      "stem": "¿Cuál fue la primera y más reconocida aproximación terapéutica antitumoral, basada en el concepto de \"bloqueo de puntos de control\" (checkpoint blockade)?:",
       "options": {
         "A": "Bloqueo de TAP1 y TAP2",
         "B": "Incremento de células Treg",
         "C": "Bloqueo de STAT-5",
-        "D": "Bloqueo de CTLA-4 En un ensayo de quimiotaxis de neutrófilos en cámara de Boyden, ¿cuál de los siguientes"
+        "D": "Bloqueo de CTLA-4"
       },
       "page": 22,
       "correct": "D",
@@ -1893,7 +1893,7 @@
     },
     {
       "number": 106,
-      "stem": "reactivos emplearía para poder medir la migración de células?:",
+      "stem": "En un ensayo de quimiotaxis de neutrófilos en cámara de Boyden, ¿cuál de los siguientes reactivos emplearía para poder medir la migración de células?:",
       "options": {
         "A": "Formil-metionil-leucil fenilalanina",
         "B": "IL-8",
@@ -1916,7 +1916,7 @@
         "A": "Gen AIRE",
         "B": "Gen del factor de complemento C9",
         "C": "Gen IL2Ralfa/beta",
-        "D": "GGen FFas/FasL/F  L"
+        "D": "Gen Fas/FasL"
       },
       "page": 23,
       "correct": "B",
@@ -2004,7 +2004,7 @@
       "stem": "¿Cuál de los siguientes datos se considera que indica una inmunodeficiencia primaria en niños menores de un año?:",
       "options": {
         "A": "Menos de 2.500 linfocitos por microlitro.",
-        "B": "MMenos dde 55.000000 LLeucocitosit  por microlitro.i     lit",
+        "B": "Menos de 5.000 Leucocitos por microlitro.",
         "C": "Se descarta si los linfocitos son superiores a 1.500 por microlitro.",
         "D": "Se descarta si los leucociitos son superiores a 6.000 por microlitro."
       },
@@ -2024,7 +2024,7 @@
         "A": "10–15 mg/kg mensuales",
         "B": "300–500 mg/kg semanales",
         "C": "100–150 mg/kg semanales",
-        "D": "20–50 mg/kg semanales Ante pacientes con enfermedades autoinmunes tratados con anti-TNF alfa, se debe hacer"
+        "D": "20–50 mg/kg semanales"
       },
       "page": 24,
       "correct": "C",
@@ -2037,7 +2037,7 @@
     },
     {
       "number": 114,
-      "stem": "particular vigilancia a la aparición de infecciones frente a:",
+      "stem": "Ante pacientes con enfermedades autoinmunes tratados con anti-TNF alfa, se debe hacer particular vigilancia a la aparición de infecciones frente a:",
       "options": {
         "A": "Reactivación de Virus herpes simple y Varicela Zoster.",
         "B": "Infecciones por Neumococo y Haemophilus.",
@@ -2095,7 +2095,7 @@
       "options": {
         "A": "Los genes RAG son específicos de los linfocitos y sus proteínas se expresan sobre todo en estadios de síntesis y están inactivadas en los estadios G0 y G1 del ciclo celular.",
         "B": "Artemis es una endonucleasa que abre las horquillas en los procesos de recombinación V(D)J en los extremos codificadores.",
-        "C": "MMutacionest    i    en AArtemist      i son causa dde una IInmunodeficienciad  fi  i      i combinadabi  d  severa.",
+        "C": "Mutaciones en Artemis son causa de una Inmunodeficiencia combinada severa.",
         "D": "La adición o eliminación de nucleotidos P y nucleótidos N en los lugares de recombinación, suponen la mayor contribución a la diversidad de receptores para el Antígeno."
       },
       "page": 25,
@@ -2132,7 +2132,7 @@
         "A": "Adalimumab",
         "B": "Etanercept",
         "C": "Infliximab",
-        "D": "Golimumab ¿Cuál de  las siguientes sondas  utilizaría usted para detectar por FISH una  traslocación"
+        "D": "Golimumab"
       },
       "page": 25,
       "correct": "B",
@@ -2145,12 +2145,12 @@
     },
     {
       "number": 120,
-      "stem": "cromosómica frecuentemente involucrada en un caso de Mieloma Múltiple?:",
+      "stem": "¿Cuál de las siguientes sondas utilizaría usted para detectar por FISH una traslocación cromosómica frecuentemente involucrada en un caso de Mieloma Múltiple?:",
       "options": {
         "A": "t(9;22)(q34;q11)",
         "B": "t(11;14)(q13;q32)",
         "C": "t(1;14)(p32;q11)",
-        "D": "t(7;9)(q34;q32) Ante un paciente con múltiples verrugas por  el papiloma  virus, hipogammaglobulinemia,"
+        "D": "t(7;9)(q34;q32)"
       },
       "page": 25,
       "correct": "B",
@@ -2163,7 +2163,7 @@
     },
     {
       "number": 121,
-      "stem": "infecciones recurrentes y neutropenia severa, probablemente tenga la siguiente mutación:",
+      "stem": "Ante un paciente con múltiples verrugas por el papiloma virus, hipogammaglobulinemia, infecciones recurrentes y neutropenia severa, probablemente tenga la siguiente mutación:",
       "options": {
         "A": "Déficit de la G6PC3.",
         "B": "Deficit de WDR1.",
@@ -2186,7 +2186,7 @@
         "A": "Encefalitis autoinmune asociada a cáncer de mama.",
         "B": "Encefalitis autoinmune asociada a cáncer de ovario.",
         "C": "Encefalitis autoinmune asociada a cáncer de pulmón de células pequeñas.",
-        "D": "EEncefalitisf  liti autoinmunet  i         ttras iinfecciónf    ió  por citomegalovirus.it            l    i"
+        "D": "Encefalitis autoinmune tras infección por citomegalovirus."
       },
       "page": 26,
       "correct": "B",
@@ -2330,7 +2330,7 @@
         "A": "Methotrexate",
         "B": "Sulfasalazina",
         "C": "Azatioprina",
-        "D": "Ciclofosfamida La relación de absorbancias A260/280 se utiliza para evaluar la pureza de una muestra de ADN."
+        "D": "Ciclofosfamida"
       },
       "page": 27,
       "correct": "C",
@@ -2402,7 +2402,7 @@
         "A": "A*01:01:01 / B*08:01:01 / C*07:01:01 / DRB1*03:01:01 / DQB1*02:01:01",
         "B": "A*02:01:01 / B*14:02:01 / C*08:02:01 / DRB1*03:01:01 / DQB1*02:01:01",
         "C": "A*01:01:01 / B*08:01:01 / C*07:01:01 / DRB1*15:01:01 / DQB1*06:03:01",
-        "D": "A*02:01:01 / B*08:01:01 / C*07:01:01 / DRB1*11:01:01 / DQB1*03:01:01 Lactante masculino que debuta al mes de vida con diarrea crónica, retraso del crecimiento, infecciones respiratorias, urinarias y bacteriemias asociadas a catéter. Presentaba un eccema difuso y posteriormente desarrolló Diabetes Mellitus tipo I. Antecedentes familiares de múltiples"
+        "D": "A*02:01:01 / B*08:01:01 / C*07:01:01 / DRB1*11:01:01 / DQB1*03:01:01"
       },
       "page": 28,
       "correct": "A",
@@ -2415,7 +2415,7 @@
     },
     {
       "number": 135,
-      "stem": "lactantes menores de un año masculinos fallecidos por línea materna. En la analítica destaca IgE elevada (4.131 mg/dl). Probablemente se trate de un paciente con una mutación en:",
+      "stem": "Lactante masculino que debuta al mes de vida con diarrea crónica, retraso del crecimiento, infecciones respiratorias, urinarias y bacteriemias asociadas a catéter. Presentaba un eccema difuso y posteriormente desarrolló Diabetes Mellitus tipo I. Antecedentes familiares de múltiples lactantes menores de un año masculinos fallecidos por línea materna. En la analítica destaca IgE elevada (4.131 mg/dl). Probablemente se trate de un paciente con una mutación en:",
       "options": {
         "A": "ITCH (Deficiencia de ITCH).",
         "B": "IL2RA (Deficiencia de CD25).",
@@ -2456,7 +2456,7 @@
         "A": "KIR AA -- HLA C1",
         "B": "KIR AA -- HLA C2",
         "C": "KIR Bx -- HLA C1",
-        "D": "KIRKIR BBx -- HLAHLA C2C2 Según  el modelo de \"mismatch\" de  ligandos  KIR, en  cuál de  los  siguientes supuestos"
+        "D": "KIR Bx -- HLA C2"
       },
       "page": 29,
       "correct": "B",
@@ -2469,7 +2469,7 @@
     },
     {
       "number": 138,
-      "stem": "encontraríamos un \"mismatch alorreactivo\" teniendo en cuenta la asignación de ligandos KIR del binomio Paciente vs Donante:",
+      "stem": "Según el modelo de \"mismatch\" de ligandos KIR, en cuál de los siguientes supuestos encontraríamos un \"mismatch alorreactivo\" teniendo en cuenta la asignación de ligandos KIR del binomio Paciente vs Donante:",
       "options": {
         "A": "C2C2 vs C1C2",
         "B": "C1C2 vs C2C2",
@@ -2562,7 +2562,7 @@
       "stem": "El receptor para la IL6 activa a cuál de los siguientes factores de transcripción:",
       "options": {
         "A": "NFKB",
-        "B": "NFKBNFKB y AP1AP1",
+        "B": "NFKB y AP1",
         "C": "STAT-3",
         "D": "STAT-4"
       },
@@ -2739,7 +2739,7 @@
     },
     {
       "number": 153,
-      "stem": "EEs un dderechoh   iindividualdi id    l ddell personall estatutariot t  t    i dde llos serviciosi  i  dde salud:l d",
+      "stem": "Es un derecho individual del personal estatutario de los servicios de salud:",
       "options": {
         "A": "Derecho a la actividad sindical.",
         "B": "Derecho a disponer de servicios de prevención y de órganos representativos en materia de seguridad laboral.",
@@ -2753,7 +2753,7 @@
       "annulled": false,
       "case_id": null,
       "id": "extremadura2022-153",
-      "topic": "Común"
+      "topic": "Temas Comunes"
     },
     {
       "number": 154,
@@ -2813,10 +2813,10 @@
       "number": 157,
       "stem": "El control inadecuado de las respuestas inmunitarias frente a bacterias comensales en la mucosa intestinal es el mecanismo que subyace a la inflamación crónica del intestino delgado o grueso en la Enfermedad Inflamatoria intestinal (EII). ¿Cuál de las siguientes afirmaciones en relación con las alteraciones inmunitarias que pueden contribuir al desarrollo de la EII es FALSA?:",
       "options": {
-        "A": "Mutaciones con pérdida de función en NOD2 pueden originar pérdida de función de  la inmunidad innata frente a microorganismos intestinales y se asocian a un subgrupo de Enfermedad de Crohn.",
+        "A": "Mutaciones con pérdida de función en NOD2 pueden originar pérdida de función de la inmunidad innata frente a microorganismos intestinales y se asocian a un subgrupo de Enfermedad de Crohn.",
         "B": "Respuestas anómalas de TH17 y TH1.",
         "C": "Se han descrito polimorfismos en genes que codifican para el Receptor de IL-23 que se asocian a un mayor riesgo de EII.",
-        "D": "SSe hhan ddescritoit  polimorfismosli      fi     en genes que se asociani   a lla autofagiat  f    i como ffactorest    dde riesgoi para EII."
+        "D": "Se han descrito polimorfismos en genes que se asocian a la autofagia como factores de riesgo para EII."
       },
       "page": 33,
       "correct": "A",
@@ -2888,7 +2888,7 @@
         "A": "Síndrome de Shwachman-Diamond",
         "B": "Disgenesia reticular",
         "C": "Déficit de Adhesión Leucocitaria (LAD)",
-        "D": "Síndrome de Muckle Wells (CAPS) Señale la respuesta CORRECTA a propósito de las quimioquinas que están envueltas en la"
+        "D": "Síndrome de Muckle Wells (CAPS)"
       },
       "page": 34,
       "correct": "B",
@@ -2901,7 +2901,7 @@
     },
     {
       "number": 162,
-      "stem": "entrada del linfocito T al ganglio linfático a través de las HEVs:",
+      "stem": "Señale la respuesta CORRECTA a propósito de las quimioquinas que están envueltas en la entrada del linfocito T al ganglio linfático a través de las HEVs:",
       "options": {
         "A": "CCL19",
         "B": "CXCL12",
@@ -2919,7 +2919,7 @@
     },
     {
       "number": 163,
-      "stem": "EEn lla enfermedadf    d d celíaca,lí    ¿¿cuálál dde llos siguientesi    i   t  elementosl       t   patogénicost  é  i    parece estart  asociadoi d a la linfomagénesis?:",
+      "stem": "En la enfermedad celíaca, ¿cuál de los siguientes elementos patogénicos parece estar asociado a la linfomagénesis?:",
       "options": {
         "A": "La IL-15 producida en el epitelio intestinal.",
         "B": "El incremento de Zonulina.",

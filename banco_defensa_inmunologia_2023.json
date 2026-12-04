@@ -1,0 +1,2728 @@
+{
+  "exam": "Defensa 2023",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Cuál de los siguientes NO es un receptor de lectina tipo C?",
+      "options": {
+        "A": "SR-A",
+        "B": "CD91/calreticulina",
+        "C": "Dectina 1",
+        "D": "Receptor de manosa"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-1",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 2,
+      "stem": "Una de estas respuestas NO es una función de los neutrófilos.",
+      "options": {
+        "A": "Daño directo a agentes patógenos",
+        "B": "Induce la formación de ROS",
+        "C": "Regulación de proteasas",
+        "D": "Remodelado de tejido."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-2",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 3,
+      "stem": "Respecto a la estructura de las células M, elegir la VERDADERA:",
+      "options": {
+        "A": "Son nódulos de 30 a 40 folículos linfoides que se extienden hacia las capas musculares, que están justo por debajo de la lámina propia.",
+        "B": "Están dispersas en la submucosa.",
+        "C": "Son células epiteliales aplanadas que carecen de las microvellosidades que caracterizan al resto del epitelio mucoso.",
+        "D": "El antígeno transportado a través de la capa epitelial por células M en un sitio inductivo activa células B en los folículos linfoides subyacentes. Las células B activadas se diferencian hacia células plasmáticas productoras de IgE, que migran a lo largo de la lámina propia."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-3",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 4,
+      "stem": "¿Cuáles son moléculas coestimuladoras negativas de las células T",
+      "options": {
+        "A": "ICOS y CTLA-4",
+        "B": "ICOS",
+        "C": "CD28 e ICOS.",
+        "D": "CTLA-4, PD-1 y BTLA"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-4",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 5,
+      "stem": "Los linfocitos NK:",
+      "options": {
+        "A": "Distinguen las células infectadas y estresadas de las sanas",
+        "B": "Su función está regulada por un equilibrio entre señales generadas por receptores activadores y receptores inhibidores",
+        "C": "La mayoría de los linfocios NK expresan receptores inhibidores que reconocen moléculas del MHC de clase I, que son proteínas de la superficie celular expresadas normalmente por todas las células nucleadas sanas del cuerpo",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-5",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 6,
+      "stem": "¿De las siguientes respuestas respecto a anticuerpos cual es FALSA?",
+      "options": {
+        "A": "Su flexibilidad reside en la región bisagra entre CH1 y CH2 en ciertos isotipos.",
+        "B": "Los anticuerpos secretados y de membrana difieren en la secuencia de aminoácidos del extremo carboxilo termina,l de la región V de la cadena ligera.",
+        "C": "Los anticuerpos secretados y de membrana difieren en la secuencia de aminoácidos del extremo carboxilo terminal, de la región C de la cadena pesada",
+        "D": "La Ig A es secretada sobre todo como dímero, pero también puede ser como monómero o trímero."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-6",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 7,
+      "stem": "¿Cuáles son células de la estirpe de los fagocitos mononucleares?",
+      "options": {
+        "A": "Células de Kupffer",
+        "B": "Células de la microglia",
+        "C": "monocitos",
+        "D": "Todas son correctas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-7",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 8,
+      "stem": "Si desarrollamos un animal knock-out para el componente C4 del sistema del Complemento, ¿cuál de los siguientes procesos NO podrá efectuarse?:",
+      "options": {
+        "A": "Formación de anafilotoxinas.",
+        "B": "Formación del complejo de ataque a membrana (MAC).",
+        "C": "Formación de la C3 convertasa de la vía de las lectinas.",
+        "D": "Formación de la C3 convertasa de la vía alternativa."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-8",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 9,
+      "stem": "Con respecto al reconocimiento antigénico señale la respuesta FALSA:",
+      "options": {
+        "A": "Las Igs pueden reconocer a antígenos de forma soluble, intactos, generalmente de superficie.",
+        "B": "Tanto las Igs como los TCR contiene dominios de la superfamilia de las Inmunoglobulinas. (IgSF)",
+        "C": "Las Igs requieren de un antígeno unido a una molécula del complejo mayor de histocompatibilidad.",
+        "D": "Los TCR reconocen antígenos procesados por una célula APC."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-9",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 10,
+      "stem": "Sobre el leucotrieno LTC4 indica que es FALSO:",
+      "options": {
+        "A": "Producen Broncoconstricción prolongada, aumento de la Permeabilidad vascular y secreción de Moco.",
+        "B": "Se almacenan preformados en gránulos citoplasmáticos.",
+        "C": "Su síntesis está mediada por la Fosfolipasa A2.",
+        "D": "Derivan del Ácido Araquidónico."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-10",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 11,
+      "stem": "¿Cuál de los siguientes autoanticuerpos NO se asocia con dermatomiositis?:",
+      "options": {
+        "A": "anti-TIF1gamma",
+        "B": "anti-SAE",
+        "C": "anti-CN1a",
+        "D": "anti-MDA5"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-11",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 12,
+      "stem": "¿ En cuál de estos tejidos predomina la respuesta Th2?",
+      "options": {
+        "A": "Piel",
+        "B": "SNC",
+        "C": "Tejidos mucosos",
+        "D": "Todas son correctas"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-12",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 13,
+      "stem": "¿Cuál de las siguientes interacciones moleculares de la sinapsis inmunitaria entre linfocito T y una célula presentadora de antígeno es FALSA?",
+      "options": {
+        "A": "ICAM-1 y LFA-1",
+        "B": "CD2 y CD48",
+        "C": "B7 y CD28",
+        "D": "CD54 y CD2"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-13",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 14,
+      "stem": "¿Cómo ayudan los linfocitos T CD4+ a inducir y reclutar linfocitos T CD8+?",
+      "options": {
+        "A": "Los linfocitos T CD4+ interactúan con las células dendríticas que les ayudan a activarse, para estimular la respuesta eficaz de los linfocitos T CD8+.",
+        "B": "Las citocinas, incluida la IL-2, liberadas por los linfocitos T CD4+ también son necesarias para la división de los linfocitos T CD8+.",
+        "C": "Los linfocitos T CD4+ pueden reclutar linfocitos T CD8+ en las zonas de infección, mediante la liberación de quimiocinas y la inducción de la síntesis de quimiocinas por el endotelio.",
+        "D": "Todas las anteriores son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-14",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 15,
+      "stem": "¿Cuál es el mecanismo de acción del sirolimús?",
+      "options": {
+        "A": "Inhibe las señales transmitidas por la unión de la IL-2 al IL-2R",
+        "B": "Inhibe la producción de IL-2",
+        "C": "Inhibe la calcineurina",
+        "D": "Inhibe una enzima, la inosina monofosfato-deshidrogenasa, que es esencial para la síntesis de novo de las purinas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-15",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 16,
+      "stem": "Sobre las hepatitis autoinmunes:",
+      "options": {
+        "A": "Los anticuerpos anti-SLA presentes en las HAI tipo 1 y 2 no son detectables por IFI.",
+        "B": "Los anti-LKM1 y LC1, ambos son marcadores HAI tipo 2.",
+        "C": "Los anticuerpos anti-ML dirigidos contra estructuras del citoesqueleto.",
+        "D": "Todas las anteriores son CORRECTAS."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-16",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 17,
+      "stem": "La activación de la célula T implica varias vías de transducción. Indica de las siguientes qué molécula es una fosfatasa:",
+      "options": {
+        "A": "ZAP-70",
+        "B": "IP3",
+        "C": "ERK",
+        "D": "Calcineurina."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-17",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 18,
+      "stem": "En relación al Síndrome de Sjögren cual es FALSA:",
+      "options": {
+        "A": "El Ag Ro/SS-A de 52 kDa se ha identificado como una proteína enzimática E ligasa denominada TRIM21 que es un miembro de la familia TRIM.",
+        "B": "Los anticuerpos anti SS-A y SS-B suele ser inmunoglobulinas de tipo IgG2.",
+        "C": "Los Anti-Ro/SS-A de 60 kDa estos Ac se han reportado en aproximadamente el 32% de los pacientes con LES y pueden ser el resultado de fenómenos de spreading en la respuesta de Ac, dada la reactividad cruzada existente entre los antígenos SmD y Ro/SS-A de 60 kDa.",
+        "D": "El Ag La/SS-B es una fosfoproteína de 48 kDa implicada en la transcripción de la ARN polimerasa III."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-18",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 19,
+      "stem": "Respecto a una de las enfermedades ampollas denominada pénfigo, señale la respuesta VERDADERA:",
+      "options": {
+        "A": "Se caracterizan por la formación de ampollas intraepidérmicas debidas a una pérdida de unión entre las células intraepidérmicas (acantolisis).Además se caracteriza por la presencia de autoanticuerpos contra proteínas de los desmosomas de los queratinocitos, que conforman la unión intercelular.",
+        "B": "Se producen auto-Ac dirigidos contra 2 proteínas, la BP230 y la BP180.",
+        "C": "Ente este grupo se incluye la la dermatosis ampollosa IgA lineal (DAL).",
+        "D": "La cuantificación de los valores de Ac no es útil para la monitorización de la enfermedad."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-19",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 20,
+      "stem": "Respecto a los anticuerpos antitiroideos, señala la respuesta FALSA:",
+      "options": {
+        "A": "Los anticuerpos anti-tiroglobulina no son útiles en el cáncer diferenciado de tiroides.",
+        "B": "Se solicitan en el cribado en los abortos espontáneos junto con otros autoanticuerpos.",
+        "C": "Pueden asociarse a otras enfermedades autoinmunes: vitíligo, anemia perniciosa, diabetes tipo I.",
+        "D": "Los anticuerpos anti-TPO y los anticuerpos anti-TG se utilizan ante la sospecha de una enfermedad tiroidea autoinmune."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-20",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 21,
+      "stem": "Respecto a la Miastenia Gravis (MG):",
+      "options": {
+        "A": "Los Ac con mayor valor diagnóstico en la MG son los antirreceptor de acetil colina (Ac anti-AchR)",
+        "B": "En la MG también se producen Ac frente al músculo estriado (70%), sobre todo en MG asociada a timoma",
+        "C": "En un 30-40% de las formas seronegativas se producen Ac anti-MuSK (muscle- specific tyrosine kinase), por lo que su determinación tiene gran valor diagnóstico en casos de negatividad de los Ac anti-AchR y músculo estriado.",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-21",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 22,
+      "stem": "¿Cúal de las siguientes inmunodeficiencias NO pertenece a la clasificación de síndromes bien definidos?",
+      "options": {
+        "A": "Síndrome de Wiskott-Aldrich",
+        "B": "Síndrome de Chédiak-Higashi",
+        "C": "Síndrome de rotura de Nijmegen",
+        "D": "Síndrome Di George."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-22",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 23,
+      "stem": "¿Cúal de las siguientes deficiencias NO corresponde con una inmunodeficiencia combinada grave?",
+      "options": {
+        "A": "Deficiencias en las recombinasas RAG1 o RAG2",
+        "B": "Deficiencia de ADA ( adenosina desaminasa).",
+        "C": "Deficiencia de la cadena g común del receptor de la IL-2",
+        "D": "Deficiencia de Btk."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-23",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 24,
+      "stem": "¿Cuál NO es cierta respecto al Síndrome de hiper-IgE (Síndrome de Job)?",
+      "options": {
+        "A": "Se origina más a menudo por una mutación autosómica dominante en el gen STAT3.",
+        "B": "Tienen cifras más altas de lo normal de células TH17 circulantes.",
+        "C": "Reducción de células TREG inducidas en estos pacientes.",
+        "D": "Susceptibilidad de estos pacientes a C. albicans y S.aureus."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-24",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 25,
+      "stem": "¿Cuál NO es una actividad de la IL-12?",
+      "options": {
+        "A": "Factor de crecimiento para plasmacitomas, megacariocitos y células progenitoras de macrófago.",
+        "B": "Factor importante en la inducción de la diferenciación del subgrupo TH1 de células T auxiliares.",
+        "C": "Induce la producción de IFN-γ por células T y células NK",
+        "D": "Aumenta la actividad de céulas NK y células T citotóxicas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-25",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 26,
+      "stem": "El sufijo “-zumab” en el anticuerpo (Ac) monoclonal Omalizumab indica que:",
+      "options": {
+        "A": "Es un Ac de origen humano y no contiene residuos de proteína de origen de ratón",
+        "B": "Es un Ac humanizado que contiene <5% de proteína de ratón del Ac original",
+        "C": "Es un Ac humanizado que contiene entre 5 y 10 % de proteína de ratón del Ac original",
+        "D": "Es un Ac quimérico que contiene > 10% de proteína de ratón del Ac original."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-26",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 27,
+      "stem": "En un paciente con neuropatía desmielinizante sensitiva y/o motora (S Guillén Barré) qué anticuerpos esperaría encontrar:",
+      "options": {
+        "A": "anti-gangliósidos",
+        "B": "anti-Yo",
+        "C": "anti-acuoporina (AQP4)",
+        "D": "anti-MOG (glicoproteína de la mielina de los oligodendrocitos)"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-27",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 28,
+      "stem": "En un paciente con síndrome de persona rígida (de stiff man) y carcinoma de mama, cuál de los siguientes anticuerpos onconeuronales esperaría encontrar:",
+      "options": {
+        "A": "anti-CV2",
+        "B": "anti-Hu",
+        "C": "anti-Anfifisina",
+        "D": "anti-YO"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-28",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 29,
+      "stem": "¿Cúal de las siguientes NO es una célula productora de IL-24?",
+      "options": {
+        "A": "Células B",
+        "B": "Células de melanoma",
+        "C": "Melanocitos",
+        "D": "Células dendríticas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-29",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 30,
+      "stem": "La mayor diversidad en los receptores de los linfocitos T y B se genera en:",
+      "options": {
+        "A": "CDR1",
+        "B": "CDR2",
+        "C": "CDR3",
+        "D": "CDR4"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-30",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 31,
+      "stem": "Las células TH17 intervienen fundamentalmente en la eliminación de:",
+      "options": {
+        "A": "Infecciones intracelulares",
+        "B": "Infecciones parasitarias",
+        "C": "Infecciones extracelulares y fúngicas",
+        "D": "Infecciones virales"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-31",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 32,
+      "stem": "La inducción de diferenciación a los distintos subtipos funcionales de linfocitos CD4+, está condicionada a la presencia en el medio de determinadas citocinas. Señalar la asociación CORRECTA:",
+      "options": {
+        "A": "IL-12 e IFN-gamma inducen diferenciación a TH1.",
+        "B": "IL-5 e IFN-alfa ó -beta inducen diferenciación a TH2.",
+        "C": "IL-6 e IL-17 inducen diferenciación a TH17.",
+        "D": "TGF-beta e IL-6 inducen diferenciación a T-reguladoras"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-32",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 33,
+      "stem": "Respecto a las crioglobulinemias indique cual es FALSA.",
+      "options": {
+        "A": "La extracción de sangre se debe realizar a 37 °C (con jeringa caliente) y la muestra también se debe transportar al laboratorio a dicha temperatura",
+        "B": "Las crioglobulinemias tipo III están constituidas por un único tipo de Ig monoclonal",
+        "C": "Una de las limitaciones de la técnica, es la falta de estándares internacionales de referencia y la elevada variabilidad entre laboratorios.",
+        "D": "Lesiones cutáneas, púrpura, fenómeno de Raynaud son manifestaciones clínicas que constituyen indicación para la solicitud de las crioglobulinas."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-33",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 34,
+      "stem": "Respectos a los transplántes, señale la respuesta FALSA.",
+      "options": {
+        "A": "En el trasplante renal, cuanto mayor sea el número de alelos del MHC que son iguales entre el donante y el receptor mayor será la supervivencia del injerto.",
+        "B": "En los pacientes que necesitan aloinjertos, no se estudia la presencia de anticuerpos preformados contra moléculas del MHC del donante u otros antígenos de la superficie celular",
+        "C": "El emparejamiento del HLA-A, HLA-B y HLA-DR es el más importante para pronosticar la supervivencia de los aloinjertos renales. (El HLA-C no es tan polimórfico como el HLA-A o el HLA-B)",
+        "D": "Los fármacos que bloquean las vías coestimuladoras del linfocito T, reducen el rechazo agudo del aloinjerto."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-34",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 35,
+      "stem": "En la gastritis autoinmune, señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "Se genera hipogastrinemia",
+        "B": "Se detectan anticuerpos anti-CPG y/o anti-FI.",
+        "C": "Entre un 40-70% de pacientes con anemia perniciosa poseen anticuerpos anti-FI.",
+        "D": "La determinación de la gastrina es útil para el diagnóstico diferencial con otros tipos de gastritis."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-35",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 36,
+      "stem": "¿Cual de las siguientes asociaciones es INCORRECTA?",
+      "options": {
+        "A": "Anti-NMDAr ------- Encefalitis límbica",
+        "B": "Anti-m-GluR5------ Encefalitis límbica",
+        "C": "Anti-Tr (PCA-Tr) ---DCP (degeneración cerebelosa paraneoplásica)",
+        "D": "Anti-Yo (PCA-1) --- Neuropatía sensitiva"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-36",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 37,
+      "stem": "¿Cual es la diana de la IL-23?",
+      "options": {
+        "A": "Aumento de la expresión de la clase I del MHC",
+        "B": "Diferenciación y expansión de linfocitos TH17",
+        "C": "Cambio de isotipo a Ig E",
+        "D": "Ninguna es correcta."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-37",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 38,
+      "stem": "La diabetes autoinmune latente del adulto (LADA)",
+      "options": {
+        "A": "No es dependiente de insulina en el momento del diagnóstico",
+        "B": "Los anticuerpos anti-GAD son frecuentes.",
+        "C": "Los anticuerpos anti-Insulina en los niños <5 años presentan una positividad cercana al 100% antes del inicio de la clínica",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-38",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 39,
+      "stem": "¿Cual NO es una reacción de hipersensibilidad tipo IV?",
+      "options": {
+        "A": "Sensibilidad por contacto",
+        "B": "Las respuestas de hipersensibilidad de la lepra o la tuberculosis",
+        "C": "La respuesta exagerada a infecciones víricas como el sarampión",
+        "D": "La enfermedad de suero."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-39",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 40,
+      "stem": "Respecto a las inmunoglobulinas.",
+      "options": {
+        "A": "Los anticuerpos IgG4 frente a alérgenos, como los de los ácaros del polvo o el gato;se transfiere con mucha eficiencia a través de la placenta. En este proceso participan también la endocitosis y el transporte con receptores",
+        "B": "El sitio más importante de metabolismo de la IgE está dentro de los endosomas",
+        "C": "Los anticuerpos IgE son captados por el receptor de afinidad alta de los mastocitos y los basófilos",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-40",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 41,
+      "stem": "¿Cual de los siguientes mediadores inflamatorios producen aumento de la permeabilidad vascular y contracción del músculo liso?",
+      "options": {
+        "A": "Histamina, c5a",
+        "B": "Bradicinina",
+        "C": "Leucotrieno B4",
+        "D": "A y B son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-41",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 42,
+      "stem": "De las siguientes determinaciones de autoanticuerpos ¿Cuál no tiene ninguna indicación clínica?",
+      "options": {
+        "A": "Determinación de autoanticuerpos específicos de diabetes, en los familiares de primer grado de aquellos pacientes diabéticos; que tienen haplotipos HLA de riesgo asociados a esta enfermedad.",
+        "B": "Determinación de anticuerpos anti SSA en recién nacidos de madre con Lupus.",
+        "C": "Determinación de Acs. anti-transglutaminasa IgA en pacientes con hipertransaminasemia.",
+        "D": "Determinación de anticuerpos antinucleares en pacientes con Síndrome antifosfolípidico."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-42",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 43,
+      "stem": "En un niño con infecciones respiratorias de repetición, la causa más frecuente es",
+      "options": {
+        "A": "Fibrosis Quistica.",
+        "B": "Reflujo Gastroesofágico.",
+        "C": "Alergia y Asma.",
+        "D": "Hipogammaglobulinemia transitoria del lactante."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-43",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 44,
+      "stem": "¿Cuál de los siguientes es un mecanismo de acción patogénico en las enfermedades autoinmunes?:",
+      "options": {
+        "A": "Activación de receptores de la superficie celular.",
+        "B": "Formación de abscesos asépticos.",
+        "C": "Hiperinflamación por liberación masiva de citoquinas.",
+        "D": "Degranulación de mastocitos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-44",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 45,
+      "stem": "¿Cuál de las siguientes especificidades de autoanticuerpos NO es característica de los pénfigos autoinmunes?:",
+      "options": {
+        "A": "Anti-BP180",
+        "B": "Anti-receptor de acetilcolina alfa-9",
+        "C": "Anti-Dsg1",
+        "D": "Anti-Desmoplaquina"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-45",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 46,
+      "stem": "¿Cuál de las siguientes funciones NO es inducida por interferón tipo 1 en su acción antiviral?",
+      "options": {
+        "A": "Aumento en la expresión de moléculas del MHC.",
+        "B": "Activación de la actividad NK.",
+        "C": "Desaparición de los receptores para el virus.",
+        "D": "Bloqueo de la replicación viral."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-46",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 47,
+      "stem": "En una determinación de anticuerpos antinucleares (ANA) por inmunofluorescencia indirecta sobre células HEp-2, ante un patrón AC-8, 9 ó 10 (según nomenclatura de la ICAP) a título medio/alto, ¿por cuál de las siguientes propuestas se decantaría?:",
+      "options": {
+        "A": "Realizar perfil de anticuerpos específicos de miositis.",
+        "B": "Realizar perfil de anticuerpos específicos de esclerodermia.",
+        "C": "Realizar perfil de anticuerpos específicos de síndrome antisintetasa.",
+        "D": "Realizar perfil de anticuerpos específicos de enfermedad mixta del tejido conectivo (EMTC)"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-47",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 48,
+      "stem": "Señale, de las siguientes características, ¿cuál NO corresponde a las uveitis no infecciosas inmunomediadas",
+      "options": {
+        "A": "Evoluciona en brotes.",
+        "B": "Presentan una gran heterogeneidad clínica y patogénica.",
+        "C": "El estudio de citoquinas tanto séricas como intraoculares, no está indicado, en el diagnóstico.",
+        "D": "El estudio de poblaciones linfocitarias intraoculares puede ayudar al diagnóstico en uveitis asociadas a determinadas patologías, como el linfoma o la sarcoidosis."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-48",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 49,
+      "stem": "Señale la respuesta CORRECTA respecto al síndrome antifosfolipídico:",
+      "options": {
+        "A": "La triple positividad de los anticuerpos anti-fosfolipidos (anti cardiolipina+anti beta 2 glicoproteina I+antioagulante lúpico) tiene más riesgo de manifestaciones trombóticas que la positividad de uno solo de ellos.",
+        "B": "El síndrome antifosfolípido seronegativo, se sospecha ante la persistencia de trompopenia con acs. antifosfolípidos (criterio y extracriterio) negativos.",
+        "C": "El título, la persistencia y el isotipo de los anticuerpos antifosfolípido no influyen en el riesgo de trombosis.",
+        "D": "Todas las anteriores son correctas"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-49",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 50,
+      "stem": "¿Cuál de los siguientes patrones de bandas oligoclonales (BOC) es compatible con el diagnóstico de esclerosis múltiple?",
+      "options": {
+        "A": "Presencia de BOC en LCR y ausencia en suero.",
+        "B": "Presencia de BOC en LCR y suero, con el mismo número y distribución (Patrón en espejo).",
+        "C": "Presencia de bandas monoclonales en suero o LCR.",
+        "D": "Patrón en espejo con BOC adicionales en suero."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-50",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 51,
+      "stem": "¿Cuál de las siguientes técnicas se considera en general más específica en la detección de autoanticuerpos?:",
+      "options": {
+        "A": "Quimioluminiscencia.",
+        "B": "Western Blot.",
+        "C": "Tecnología Multiplex con autoantígenos unidos a micropartículas (microbeads)",
+        "D": "Cromatografía Lateral."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-51",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 52,
+      "stem": "Respecto a la asociación de enfermedades autoinmunes y las inmunodeficiencias primarias (IDPs), señale la respuesta FALSA:",
+      "options": {
+        "A": "Se han descrito fenómenos autoinmunes en todas las IDPs aunque con distinto grado de asociación.",
+        "B": "La enfermedad autoinmune puede ser la manifestación inicial de la IDP tanto en niños como en adultos.",
+        "C": "Las citopenias, fundamentalmente la anemia hemolítica y la trombopenia, representan la complicación autoinmune más frecuente en varias IDPs.",
+        "D": "La aparición de fenómenos autoinmunes es la segunda manifestación clínica en importancia en las IDPs tras los procesos infecciosos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-52",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 53,
+      "stem": "¿Cuál de las siguientes inmunodeficiencias NO se caracteriza por tener eosinofilia?",
+      "options": {
+        "A": "Deficiencia de ADA (adenosine deaminase deficiency).",
+        "B": "Deficiencia de STAT3.",
+        "C": "Deficiencia de CD40.",
+        "D": "LAD 1 (Déficit de Adhesión leucocitaria tipo I"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-53",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 54,
+      "stem": "En cuál de los siguientes Errores innatos de la Inmunidad NO existe una susceptibilidad aumentada a infecciones por micobacterias?:",
+      "options": {
+        "A": "Deficiencia de STAT-2.",
+        "B": "Deficiencia de GATA-2.",
+        "C": "Deficiencia en Receptor 1 de INF-gamma.",
+        "D": "Deficiencia en Receptor de IL-23."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-54",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 55,
+      "stem": "El fenotipo de la Inmunodeficiencia combinada severa (SCID) por déficit de JAK-3 es el siguiente:",
+      "options": {
+        "A": "SCID T- B- NK –",
+        "B": "SCID T- B- NK +",
+        "C": "SCID T- B+ NK-",
+        "D": "SCID T-B+NK+"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-55",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 56,
+      "stem": "De las siguientes afirmaciones señale cuál NO es aplicable a la patogenia de la enfermedad celiaca:",
+      "options": {
+        "A": "El gluten puede aumentar la expresión de moléculas de estrés MIC-A y MIC-E en los enterocitos.",
+        "B": "Un paciente celiaco con alguno de los haplotipos HLA de riesgo de la enfermedad celíaca puede tener ambos progenitores sin haplotipos de riesgo de enfermedad celíaca.",
+        "C": "El péptido 33 mer de la gliadina induce la liberación de IL-8, potente citoquina quimiotáctica, importante en la patogenia de la enfermedad.",
+        "D": "Según el último consenso de la EPSGHAN, puede hacerse un diagnóstico de celiaquía sin biopsia en pacientes SIN síntomas, con acs. anti transglutaminasa tisular positivos (10 veces superior a los valores de referencia) y acs. anti endomisio positivo en una segunda muestra."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-56",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 57,
+      "stem": "Ante la sospecha de una Neumonía intersticial con rasgos autoinmunes, en el estudio de autoanticuerpos a realizar, ¿cuál NO está indicado?:",
+      "options": {
+        "A": "Anticuerpos anti Sintetasa.",
+        "B": "Anticuerpos anti péptido cíclico citrulinado.",
+        "C": "Anticuerpos anti Membrana Basal Glomerular.",
+        "D": "Anticuerpos anti Scl70."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-57",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 58,
+      "stem": "Señale la respuesta FALSA respecto a la Diabetes tipo 1",
+      "options": {
+        "A": "Los anticuerpos más relevantes para su diagnóstico son: anti descarboxilasa del ácido glutámico 65, anti-antígeno asociado al insulinoma 2, anti-insulina, anti- transportador de ZINC.",
+        "B": "Los anticuerpos producen una destrucción de las células beta pancreáticas, lo que origina una deficiencia absoluta de insulina.",
+        "C": "Los anticuerpos pueden aparecer años antes del inicio de la enfermedad (periodo prodrómico).",
+        "D": "Se asocia con los haplotipos DR/DQ de riesgo: DR3-DQA1*0501-DQB1*0201 y DR4- DQA1*0301- DQB1*0302."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-58",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 59,
+      "stem": "En un paciente de cuatro meses de edad, con inmunodeficiencia combinada grave, eritrodermia generalizada, linfadenopatía, hepatoesplenomegalia, alopecia, transaminasas elevadas, marcada eosinofilia e hipogammaglobulinemia con Ig E elevada, el diagnóstico es:",
+      "options": {
+        "A": "Síndrome de Job.",
+        "B": "Síndrome de Omenn.",
+        "C": "Síndrome de Netherton.",
+        "D": "Síndrome de Wiskott-Aldrich."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-59",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué síndrome de inmunodeficiencia con autoinmunidad se produce por un defecto en el mecanismo de selección negativa de los clones de linfocitos T autorreactivos?",
+      "options": {
+        "A": "Síndrome IPEX.",
+        "B": "Deficiencia de CTLA4.",
+        "C": "Síndrome linfoproliferativo autoinmune.",
+        "D": "Síndrome APECED."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-60",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 61,
+      "stem": "¿Cuál es la clasificación que se sigue utilizando para las reacciones de hipersensibilidad?",
+      "options": {
+        "A": "Abbas y Janeway.",
+        "B": "Richet y Portier.",
+        "C": "Gell y Coombs.",
+        "D": "Koch y Arthus."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-61",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 62,
+      "stem": "¿Cuál de las siguientes NO se considera una vía de administración de adrenalina en la anafilaxia?",
+      "options": {
+        "A": "Oral.",
+        "B": "Intramuscular.",
+        "C": "Intravenosa",
+        "D": "Intratraqueal."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-62",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 63,
+      "stem": "En un paciente con un cuadro de angioedema y con antecedentes familiares, ¿qué determinaciones del sistema de complemento habría que realizar?",
+      "options": {
+        "A": "Niveles de C3b.",
+        "B": "Niveles de C3a.",
+        "C": "Niveles del inhibidor de C1-esterasa.",
+        "D": "Niveles de C5a."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-63",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 64,
+      "stem": "Cuál de las siguientes afirmaciones es INCORRECTA?",
+      "options": {
+        "A": "La presencia de anticuerpos frente a Topoisomerasa I es altamente sugestiva de esclerodermia.",
+        "B": "En síndromes de solapamiento polimiositis-esclerodermia pueden detectarse anticuerpos anti-Ku.",
+        "C": "La presencia de anticuerpos frente a U1-RNP es altamente sugestiva de artritis idiopática juvenil.",
+        "D": "Los ANCA anti-PR3 aparecen en poliangeítis con granulomas"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-64",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 65,
+      "stem": "¿Cuál de los siguientes autoanticuerpos aparece con más frecuencia en el síndrome de Miller-Fisher?",
+      "options": {
+        "A": "Anti-GT1b de isotipo IgM.",
+        "B": "Anti-GQ1b de isotipo IgG.",
+        "C": "Anti-GM1a de isotipo IgM.",
+        "D": "Anti-Gda de isotipo IgG."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-65",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 66,
+      "stem": "Indique la patología autoinmune debida a una respuesta específica de anticuerpos frente a antígenos tisulares propios:",
+      "options": {
+        "A": "Lupus eritematoso sistémico.",
+        "B": "Miastenia Gravis.",
+        "C": "Síndrome de Sjogren.",
+        "D": "Esclerodermia."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-66",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué patrón presentan los anticuerpos anti-PL-7 con la técnica de inmunofluorescencia indirecta sobre células HEp-2?",
+      "options": {
+        "A": "Nucleolar moteado.",
+        "B": "Perinuclear.",
+        "C": "Nuclear homogéneo.",
+        "D": "Citoplasmático."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-67",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 68,
+      "stem": "Señale qué anticuerpo NO estaría incluido en el perfil de hepatitis autoinmune:",
+      "options": {
+        "A": "Anticuerpos anti-Ki/SL.",
+        "B": "Anticuerpos anti-músculo liso.",
+        "C": "Anticuerpos anti-LKM.",
+        "D": "Anticuerpos anti-LC1."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-68",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 69,
+      "stem": "En relación con la enfermedad celiaca, señale la afirmación correcta:",
+      "options": {
+        "A": "Es una enfermedad que afecta al intestino delgado, debido a la existencia de anticuerpos IgE dirigidos contra la gliadina.",
+        "B": "En la biopsia intestinal se encuentran lesiones de atrofia vellositaria, independiente de la ingesta de gluten.",
+        "C": "Hasta el 95% de los individuos portadores de HLA-DQ2 padecen enfermedad celiaca.",
+        "D": "El estudio de anticuerpos IgA anti-transglutaminasa tisular y el de IgA anti- endomisio son equivalentes en sensibilidad y especificidad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-69",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 70,
+      "stem": "Ante la sospecha de un síndrome neurológico paraneoplásico en un paciente con un carcinoma pulmonar de células en “grano de avena” que desarrolla una neuropatía sensorial, ¿cuál de los siguientes autoanticuerpos es más adecuado investigar?",
+      "options": {
+        "A": "Anti-PCNA.",
+        "B": "Anti-NuMa-1.",
+        "C": "Anti-Hu.",
+        "D": "Anti-CE-NPF."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-70",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 71,
+      "stem": "En la nefropatía IgA (o enfermedad de Berger) son frecuentes los anticuerpos dirigidos específicamente frente a:",
+      "options": {
+        "A": "N-acetil-galactosamina.",
+        "B": "Galactosa.",
+        "C": "Ácido siálico.",
+        "D": "Antígenos del mesangio."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-71",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 72,
+      "stem": "¿Cuál de los siguientes biomarcadores NO está incluido en los criterios de clasificación del lupus eritematoso sistémico (LES) según EULAR/ACR 2019?",
+      "options": {
+        "A": "Anticuerpos anti-nucleares (ANA) positivos > 1/80.",
+        "B": "Hipocomplementemia.",
+        "C": "Trombocitosis.",
+        "D": "Fiebre inexplicada > 38"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-72",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 73,
+      "stem": "¿Cuál de los siguientes autoanticuerpos se ha relacionado con dermatomiositis y afectación pulmonar rápidamente progresiva?",
+      "options": {
+        "A": "Anti-MDA-5.",
+        "B": "Anti-PL7.",
+        "C": "Anti-SAE1.",
+        "D": "Anti-Ki."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-73",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 74,
+      "stem": "¿Cuál de los siguientes autoanticuerpos se ha relacionado con dermatomiositis y cáncer en adultos?",
+      "options": {
+        "A": "Anti-Pm-Scl.",
+        "B": "Anti-Jo1.",
+        "C": "Anti-NXP-2.",
+        "D": "Anti-TIF-1 gamma."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-74",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 75,
+      "stem": "¿Cuál de las siguientes NO es una característica de la vasculitis anti-C1q?",
+      "options": {
+        "A": "Aumento de C4 sérico.",
+        "B": "Urticaria.",
+        "C": "Glomerulonefritis.",
+        "D": "Inflamación ocular."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-75",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 76,
+      "stem": "¿Cuál de las siguientes afirmaciones es correcta?",
+      "options": {
+        "A": "La vasculitis crioglobulinémica suele cursar con hipocomplementemia.",
+        "B": "Las vasculitis asociadas a anticuerpos anti-citoplasma de neutrófilos (ANCA) se caracterizan por gran abundancia de depósitos de inmunoglobulinas en los vasos.",
+        "C": "Los ANCA con especificidad para MPO se asocian con granulomatosis con poliangeitis en la mayoría de los casos.",
+        "D": "Las vasculitis asociadas a ANCA se caracterizan por vasculitis necrotizante de grandes vasos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-76",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 77,
+      "stem": "Respecto al pénfigo clásico, señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "Puede ser mediado por anticuerpos de isotipo IgG, IgA e IgE.",
+        "B": "Las desmogleínas/cadherinas (Dsg1-4) son dianas frecuentes de los anticuerpos asociados a esta enfermedad.",
+        "C": "Es frecuente que los pacientes presenten anticuerpos anti-colinérgicos que interfieren en las interacciones entre los queratinocitos.",
+        "D": "El colágeno VII es la diana de los anticuerpos en las formas suprabasales."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-77",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 78,
+      "stem": ".Se cree que el principal mecanismo inmunológico efector responsable de la destrucción del enterocito en la “atrofia vellositaria” que caracteriza a la enfermedad celiaca está mediado por:",
+      "options": {
+        "A": "Inflamación por depósito de anticuerpos anti-transglutaminasa y fijación del complemento.",
+        "B": "Por apoptosis debida a la inducción de caspasas producida por la activación de receptores de tipo TLR en los enterocitos por acción directa del gluten deamidado.",
+        "C": "La acción de los linfocitos T intraepiteliales citotóxicos.",
+        "D": "La acción de los linfocitos T CD4 específicos de gluten."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-78",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 79,
+      "stem": "Los autoanticuerpos circulantes frente a antígenos específicos de la piel son de gran utilidad en una de estas patologías; indique la CORRECTA:",
+      "options": {
+        "A": "Vitíligo.",
+        "B": "Dermatitis Herpetiforme.",
+        "C": "Pénfigo.",
+        "D": "Lupus cutáneo subagudo."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-79",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 80,
+      "stem": "En relación al sistema inmunitario innato, señale lo CORRECTO",
+      "options": {
+        "A": "receptores codificados en la línea somática sin reordenamientos, para los patrones moleculares del patógeno.",
+        "B": "Receptores codificados en la línea germinal con reordenamientos, para los patrones moleculares del patógeno.",
+        "C": "Requieren inmunización y tienen memoria ilimitada",
+        "D": "No activa la cascada del complemento."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-80",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 81,
+      "stem": "Las respuestas inmunitarias innatas son más antiguas en la filogenia y se ocupan de reconocer antígenos mediante: (señale la respuesta CORRECTA)",
+      "options": {
+        "A": "Los PRR (receptores de reconocimiento de patrones) que se encuentran únicamente en el citoplasma.",
+        "B": "El reconocimiento de PAMPs (patrones moleculares asociados a microorganismos patógenos)",
+        "C": "El reconocimiento mediante linfocitos T y B que expresan antígenos de superficie con especificidad clonal",
+        "D": "A y B son correctas"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-81",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 82,
+      "stem": "¿En qué consiste el papel del sistema inmune durante el fenómeno de “inmunoedición” del cáncer?",
+      "options": {
+        "A": "Suprimir el crecimiento tumoral al destruir las células cancerosas o inhibir su crecimiento.",
+        "B": "Promover la progresión del tumor seleccionando células tumorales que sean más aptas para sobrevivir en un huésped inmunocompetente.",
+        "C": "Promover la progresión del tumor estableciendo condiciones dentro del microambiente tumoral que faciliten el crecimiento tumoral.",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-82",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 83,
+      "stem": "Respecto al linfoma de Hodgkin clásico, señale la respuesta CORRECTA:",
+      "options": {
+        "A": "Su fenotipo habitual es CD20+, CD30+, CD15+.",
+        "B": "Es una neoplasia clonal B.",
+        "C": "Todos los casos se asocian a EBV.",
+        "D": "La presentación más precoz y frecuente es la cutánea."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-83",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 84,
+      "stem": "De los siguientes marcadores, ¿cuál NO aparece nunca en la Macroglobulinemia de Waldenström?",
+      "options": {
+        "A": "CD20.",
+        "B": "CD103.",
+        "C": "CD5.",
+        "D": "CD79."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-84",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 85,
+      "stem": "En un paciente con “Síndrome de liberación de citocinas” tras una terapia con células CAR-T, ¿qué terapia inmunomoduladora elegiría?",
+      "options": {
+        "A": "anti-IL2.",
+        "B": "anti-IL6.",
+        "C": "anti-IL12.",
+        "D": "anti-IL17."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-85",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 86,
+      "stem": "En la IDCG cuál de las siguientes vacunas está contraindicada",
+      "options": {
+        "A": "Gripe anual",
+        "B": "Todas las vacunas atenuadas",
+        "C": "Ninguna vacuna",
+        "D": "Todas las respuestas son falsas"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-86",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 87,
+      "stem": "Encontramos eosinofilia con o sin elevación de la IgE en",
+      "options": {
+        "A": "Síndrome Hiper-IgE de herencia AD",
+        "B": "Enfermedad de Kostman",
+        "C": "Síndrome de Wiskott-Aldrich",
+        "D": "Todas las anteriores"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-87",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 88,
+      "stem": "Respecto a los linfocitos Treg (reguladores). Señale la respuesta CORRECTA",
+      "options": {
+        "A": "Forman IL-10 y TGF-b",
+        "B": "Intervienen en el desarrollo de la tolerancia",
+        "C": "Su mal funcionamiento se asocia a cáncer y enfermedades autoinmunes",
+        "D": "Todas las anteriores"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-88",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 89,
+      "stem": "Entre las vasculitis asociadas con anticuerpos contra el citoplasma de los neutrófilos (ANCA) se encuentra la siguiente enfermedad autoinmune",
+      "options": {
+        "A": "Granulomatosis con poliangeitis",
+        "B": "Poliangeitis microscópica",
+        "C": "Poliangeitis granulomatosa eosinofílica",
+        "D": "Todas las anteriores"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-89",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 90,
+      "stem": "La expresión de la molécula CD1a es propia de las siguientes estirpes celulares:",
+      "options": {
+        "A": "Timocitos y células dendríticas, incluyendo células de Langerhans.",
+        "B": "Linfocitos T näive y células dendríticas, incluyendo células de Langerhans.",
+        "C": "Linfocitos T memoria y células dendríticas, incluyendo células de Langerhans",
+        "D": "Linfocitos T efectores y células dendríticas, incluyendo células de Langerhans"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-90",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 91,
+      "stem": "Indique que características fenotípicas poseen los plasmablastos circulantes en sangre periférica:",
+      "options": {
+        "A": "Niveles bajos de expresión de CD19, CD20 y CD27 y altos niveles de CD38.",
+        "B": "Niveles bajos de expresión de CD19 y CD20 y altos niveles de CD27 y CD38.",
+        "C": "Niveles bajos de expresión de CD20 y altos niveles de CD19, CD27 y CD38.",
+        "D": "Niveles bajos de expresión de CD19, CD20 y CD27 y altos niveles de CD38 y CD34."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-91",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 92,
+      "stem": "Respecto a las células componentes del sistema inmunitario innato, es cierto:",
+      "options": {
+        "A": "Los monocitos y las células dendríticas son las poblaciones más abundantes de fagocitos circulantes que son reclutadas en los lugares de infección.",
+        "B": "Los neutrófilos sobreviven meses en los tejidos y después regresan a la circulación.",
+        "C": "Los macrófagos sobreviven pocas horas en los tejidos dañados y proporcionan una defensa rápida y poco duradera.",
+        "D": "Durante la inflamación, los monocitos entran en los tejidos extravasculares y se diferencian en macrófagos."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-92",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 93,
+      "stem": "Respecto a los antígenos tumorales, NO es cierto:",
+      "options": {
+        "A": "Los neoantígenos tumorales son proteínas codificadas por los genes mutados que aparecen como extrañas para el sistema inmunitario.",
+        "B": "Los antígenos de cáncer-testículo son productos de virus oncogénicos que desencadenan respuestas de linfocitos T específicas.",
+        "C": "El antígeno carcinoembrionario (CEA) y la α-fetoproteína son antígenos oncofetales.",
+        "D": "La vacuna contra el virus del papiloma humano ha reducido la incidencia de cáncer cervical."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-93",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 94,
+      "stem": "¿Cuáles son los parámetros de dispersión de la luz?",
+      "options": {
+        "A": "Los anticuerpos monoclonales conjugados.",
+        "B": "Dispersión frontal y lateral, tamaño y granularidad, respectivamente.",
+        "C": "La fluorescencia y la dispersión frontal.",
+        "D": "La longitud de onda del fluorocromo."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-94",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 95,
+      "stem": "Es cierto acerca de la farmacocinética de los fármacos biológicos que:",
+      "options": {
+        "A": "Las vías habituales de eliminación son la renal y la endocitosis en fase líquida.",
+        "B": "Su administración subcutánea disminuye su biodisponibilidad a un 25 % a causa de la degradación extracelular y la endocitosis.",
+        "C": "La abundancia del antígeno diana, la inmunogenicidad y el peso son factores que influyen en su eliminación.",
+        "D": "La distribución homogénea de las moléculas diana permite que no haya grandes diferencias de concentración de biológicos en los diferentes tejidos."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-95",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 96,
+      "stem": "Acerca del mecanismo de acción de distintas terapias biológicas:",
+      "options": {
+        "A": "El adalimumab es un anticuerpo quimérico anti-TNF.",
+        "B": "El abatacept inhibe la coestimulación de los linfocitos T.",
+        "C": "Canakinumab y guselkumab son anticuerpos monoclonales anti-IL1.",
+        "D": "Tocilizumab y sarilumab son anticuerpos monoclonales dirigidos contra la anti-IL6"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-96",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 97,
+      "stem": "En relación con la esclerosis múltiple:",
+      "options": {
+        "A": "Se trata de una enfermedad mediada por linfocitos T autorreactivos frente a antígenos de la mielina del SNC.",
+        "B": "Anatomopatológicamente se caracteriza por la presencia de infiltrados de linfocitos B con desmielinización y un grado variable de destrucción axonal.",
+        "C": "En cuanto a su curso clínico, la forma más frecuente es la primariamente progresiva.",
+        "D": "La forma de presentación remitente-recurrente se considera benigna, ya que nunca puede evolucionar a una forma progresiva."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-97",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 98,
+      "stem": "Señale cuál de las siguientes enfermedades autoinmunes NO se considera organoespecíficas:",
+      "options": {
+        "A": "Miastenia gravis.",
+        "B": "Síndrome antifosfolipídico.",
+        "C": "Esclerosis múltiple.",
+        "D": "Diabetes tipo I."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-98",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 99,
+      "stem": "En la vía alternativa del complemento están implicadas las siguientes proteínas:",
+      "options": {
+        "A": "C3, factor B, factor D y properdina.",
+        "B": "C3, factor B, properdina y lectina.",
+        "C": "C3, C4, factor D y properdina.",
+        "D": "C3, factor P, factor D y properdina."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-99",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 100,
+      "stem": "Señale cual de las siguientes funciones NO es propia del sistema del complemento",
+      "options": {
+        "A": "Estimulación de la respuesta inflamatoria.",
+        "B": "Activación del sistema osteoprotegerina-RANK Ligando.",
+        "C": "Opsonización y fagocitosis.",
+        "D": "Citolisis mediada por el complemento."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-100",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 101,
+      "stem": "¿Cuál es el único anticuerpo monoclonal anti-TNF con indicación en el tratamiento de la hidradenitis supurativa?",
+      "options": {
+        "A": "Infliximab.",
+        "B": "Adalimumab.",
+        "C": "Golimumab.",
+        "D": "Certolizumab pegol."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-101",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 102,
+      "stem": "Dentro de las causas de inmunodeficiencia secundaria se incluyen todas EXCEPTO:",
+      "options": {
+        "A": "Infección por VIH.",
+        "B": "Uso de inmunosupresores.",
+        "C": "Enfermedad granulomatosa crónica.",
+        "D": "Enteropatía pierde proteínas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-102",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 103,
+      "stem": "En la inmunodeficiencia común variable, señale la INCORRECTA:",
+      "options": {
+        "A": "Es la inmunodeficiencia más frecuente en adolescentes y jóvenes.",
+        "B": "Su diagnóstico ante síntomas compatibles es de exclusión con otras inmunodeficiencias primarias.",
+        "C": "La mayoría de los casos se asocian a enfermedades monogénicas.",
+        "D": "El diagnóstico se basa en niveles muy bajos de IgG en suero, disminución de IgM y/o IgA y respuesta deficiente de anticuerpos a las vacunas."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-103",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 104,
+      "stem": "En relación a los diferentes mecanismos de las vacunas, señale la INCORRECTA:",
+      "options": {
+        "A": "En las vacunas con virus recombinantes, ya que los virus no son patógenos, no son capaces de infectar células del hospedador y estimular respuestas inmunes.",
+        "B": "Un uso efectivo de antígenos purificados como vacunas, sería la prevención de enfermedades causadas por toxinas bacterianas.",
+        "C": "Las vacunas más efectivas son aquellas que producen el desarrollo de células plasmáticas de vida larga que estimulan la producción de anticuerpos de alta afinidad y las células memoria.",
+        "D": "La vacuna para la poliomielitis, se basa en vacunas de virus atenuados."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-104",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 105,
+      "stem": "Respecto a la anafilaxia señale lo INCORRECTO:",
+      "options": {
+        "A": "La medición de triptasa sérica es la prueba más útil para el diagnóstico",
+        "B": "Una elevación de al menos dos veces el valor basal es sugestivo de anafilaxia",
+        "C": "La instauración del tratamiento será siempre después de haber extraído la muestra para medir la triptasa",
+        "D": "anafilaxia."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-105",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 106,
+      "stem": "El proteinograma y la inmunofijación:",
+      "options": {
+        "A": "Son técnicas complementarias para detectar y caracterizar picos monoclonales",
+        "B": "No se usan para el diagnóstico de mielomas de cadenas ligeras",
+        "C": "Solo son necesarias para evaluar la respuesta completa al tratamiento en las GMSI",
+        "D": "Son técnicas que permiten la cuantificación de proteínas plasmáticas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-106",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 107,
+      "stem": "Los basófilos de sangre periférica poseen en su membrana una serie de receptores. ¿Cuál de los siguientes receptores NO está presente en la membrana de estas células?",
+      "options": {
+        "A": "Receptor H2 para histamina",
+        "B": "Receptor para la fracción Fc de la IgG",
+        "C": "Receptor para el componente C5 del complemento",
+        "D": "Todos ellos están presents"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-107",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 108,
+      "stem": "Un epítopo secuencial de un alergeno se relaciona con:",
+      "options": {
+        "A": "Cadenas laterales de carbohidratos",
+        "B": "Estructura primaria de la proteína",
+        "C": "Grupos hidrófilos e hidrófobos de la molécula",
+        "D": "Estructura espacial de la proteína"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-108",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 109,
+      "stem": "¿Qué nombre recibe aquella respuesta que se caracteriza por un infiltrado con predominio de linfocitos Th1 y monocitos, cuya máxima expresión se observa entre las 24-72 h?",
+      "options": {
+        "A": "Sensibilización inmediata",
+        "B": "Sensibilización tardía",
+        "C": "Reacción por inmunocomplejos",
+        "D": "Reacción tipo Arthus"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-109",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 110,
+      "stem": "En la prueba para la investigación de los leucotrienos las células del paciente se incuban con:",
+      "options": {
+        "A": "IL-3",
+        "B": "IL-4",
+        "C": "Un alergeno",
+        "D": "Las respuestas A y C son correctas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-110",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 111,
+      "stem": "En relación a las enfermedades alérgicas ¿Cuál de las siguientes afirmaciones es FALSA?",
+      "options": {
+        "A": "Son secundarias a otra enfermedad orgánica",
+        "B": "Con frecuencia afectan a más de un órgano",
+        "C": "Se caracterizan por síntomas repetidos",
+        "D": "Su prevalencia está aumentando"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-111",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 112,
+      "stem": "Los niños afectos de inmunodeficiencias NO deben ser inmunizados con la vacuna de:",
+      "options": {
+        "A": "Polio oral",
+        "B": "Varicela",
+        "C": "Difteria -tétanos",
+        "D": "Varicela"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-112",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 113,
+      "stem": "Un síndrome de hiperinflamación sistémica (síndrome de liberación de citoquinas) puede aparecer en el contexto de:",
+      "options": {
+        "A": "Tratamiento con citoquinas o inmunocitoquinas por vía sistémica",
+        "B": "Tratamiento con agentes agonistas de receptores del sistema inmunitario (anti- CD3, anti-CD28, etc.)",
+        "C": "Inmunoterapia con CAR-T.",
+        "D": "En todas las anteriores"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-113",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 114,
+      "stem": "Señale la respuesta INCORRECTA con respecto a la artritis reumatoide",
+      "options": {
+        "A": "Entre las complicaciones sistémicas de la enfermedad se encuentran la vasculitis y la fibrosis pulmonar.",
+        "B": "Alrededor de un 70% de los pacientes presentan factor reumatoide y/o anticuerpos anti-CCP (péptidos citrulinados cíclicos) positivos.",
+        "C": "La destrucción ósea en la artritis reumatoide está mediada por diferentes citoquinas, como IL-12, IL-8, IL-23 e IFN γ.",
+        "D": "La artritis reumatoide produce inflamación de la sinovial junto con destrucción del cartílago articular y del hueso."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-114",
+      "topic": "Común"
+    },
+    {
+      "number": 115,
+      "stem": "Con respecto a la correlación de los resultados clínicos y de laboratorio en el diagnóstico de las inmunodeficiencias, señale la FALSA:",
+      "options": {
+        "A": "En infecciones bacterianas recurrentes o graves, se evidencian defectos en los anticuerpos y en los granulocitos, pero no en el complemento.",
+        "B": "En Infecciones micobacterianas sistémicas se evidencian defecto de IFN- γ/IL- 2.",
+        "C": "Infecciones víricas recurrentes o grave, se evidencian defectos en la función de los linfocitos T.",
+        "D": "Infecciones micóticas invasoras, se evidencian defectos en la función de los linfocitos T y en los granulocitos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-115",
+      "topic": "Común"
+    },
+    {
+      "number": 116,
+      "stem": "De los diagramas de flujo, diga cuál es CORRECTA:",
+      "options": {
+        "A": "Son la herramienta de representación visual de los procesos de la organización.",
+        "B": "Son la representación gráfica de una distribución.",
+        "C": "A y B son ciertas.",
+        "D": "Ninguna de las anteriores se ajusta a la definición de diagrama"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-116",
+      "topic": "Común"
+    },
+    {
+      "number": 117,
+      "stem": "Cuáles son los preceptos fundamentales de los médicos:",
+      "options": {
+        "A": "La independencia, la seguridad propia.",
+        "B": "Curar aunque el paciente no lo quiera.",
+        "C": "Beneficencia, No maleficencia, autonomía y justicia.",
+        "D": "Ningunas de las anteriores."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-117",
+      "topic": "Común"
+    },
+    {
+      "number": 118,
+      "stem": "Busca el bienestar de los demás protegiendo a terceros de posibles daños. Velar por brindar un beneficio ante un problema de salud entre aquellos que solicitan asistencia sanitaria. Es la definición de:",
+      "options": {
+        "A": "Beneficencia.",
+        "B": "No maleficencia",
+        "C": "Autonomía",
+        "D": "Justicia"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-118",
+      "topic": "Común"
+    },
+    {
+      "number": 119,
+      "stem": "Los recursos de salud se deben distribuir de manera equitativa y justa siguiendo el principio básico de que todos los seres humanos son iguales en dignidad y derechos. Es la definición de:",
+      "options": {
+        "A": "Beneficencia.",
+        "B": "No maleficencia",
+        "C": "Autonomía",
+        "D": "Justicia"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-119",
+      "topic": "Común"
+    },
+    {
+      "number": 120,
+      "stem": "La persona es dueña de tomar sus propias decisiones sin coacciones, restricciones, presiones o interrupciones relacionadas con sus creencias o valores antes de ser sometido a cualquier intervención. Se refiere a:",
+      "options": {
+        "A": "Beneficencia.",
+        "B": "No maleficencia",
+        "C": "Autonomía",
+        "D": "Justicia"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-120",
+      "topic": "Común"
+    },
+    {
+      "number": 121,
+      "stem": "Es el principio básico que previene de acciones malintencionadas cuyo objetivo sea el hacer daño a otros.",
+      "options": {
+        "A": "Beneficencia.",
+        "B": "No maleficencia",
+        "C": "Autonomía",
+        "D": "Justicia"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-121",
+      "topic": "Común"
+    },
+    {
+      "number": 122,
+      "stem": "La misión de la bioética es:",
+      "options": {
+        "A": "Todas son ciertas",
+        "B": "La de preocuparse por la dimensión moral humana",
+        "C": "Se interesa en el significado de la vida y de la muerte",
+        "D": "Vela por la dignidad de los ciudadanos, así como la de velar por los derechos humanos."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-122",
+      "topic": "Común"
+    },
+    {
+      "number": 123,
+      "stem": "Características de los dilemas éticos, señale la CORRECTA:",
+      "options": {
+        "A": "Son situaciones de gran complejidad, en las que el resultado de nuestra decisión siempre traerá consecuencias buenas y malas a la vez.",
+        "B": "Nos hacen pensar en cuál será la mejor decisión, pero se nos hace difícil tener claridad.",
+        "C": "Son problemas ante los cuales ninguna solución es completamente buena o mala.",
+        "D": "Todas las anteriores son ciertas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-123",
+      "topic": "Común"
+    },
+    {
+      "number": 124,
+      "stem": "En el capítulo III, articulo 8 del código deontológico habla de las relaciones del médico con sus pacientes, señale la INCORRECTA:",
+      "options": {
+        "A": "El médico debe cuidar su actitud, lenguaje, formas, imagen y, en general, su conducta para favorecer la plena confianza del paciente.",
+        "B": "La asistencia médica exige una relación plena de entendimiento y confianza entre el médico y el paciente. Ello presupone el respeto del derecho de éste a elegir o cambiar de médico o de centro sanitario. Individualmente los médicos han de facilitar el ejercicio de este derecho e institucionalmente procurarán armonizarlo con las previsiones y necesidades derivadas de la ordenación sanitaria.",
+        "C": "El médico respetará las convicciones de sus pacientes y se abstendrá de imponerles las propias, aunque si es para salvar la vida de su paciente puede hacer lo que considere necesario.",
+        "D": "En el ejercicio de su profesión el médico actuará con corrección y delicadeza, respetando la intimidad de su paciente."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-124",
+      "topic": "Común"
+    },
+    {
+      "number": 125,
+      "stem": "La formación continuada de los profesionales sanitarios hace referencia, EXCEPTO a:",
+      "options": {
+        "A": "Su objetivo fundamental es la obtención de títulos o certificados para ganar puntos.",
+        "B": "Es cualquier actividad formativa dirigida a ellos, efectuada una vez han obtenido la titulación básica o la especialidad, y sin que esta actividad esté orientada a la obtención de una nueva titulación.",
+        "C": "Su objetivo prioritario es el mantenimiento o la mejora de los conocimientos, las habilidades y las actitudes, componentes básicos de la competencia profesional.",
+        "D": "Todas las anteriores son ciertas."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-125",
+      "topic": "Común"
+    },
+    {
+      "number": 126,
+      "stem": "La Comisión de Formación Continuada (CFC) del Sistema Nacional de Salud se crea en el año:",
+      "options": {
+        "A": "1997",
+        "B": "2022",
+        "C": "1895",
+        "D": "2015"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-126",
+      "topic": "Común"
+    },
+    {
+      "number": 127,
+      "stem": "Las Comunidades Autónomas tienen:",
+      "options": {
+        "A": "Centralizada la formación continuada en la Comisión de Formación Continuada (CFC).",
+        "B": "Se establece que las comunidades ejercerán todas las funciones en materia de FC de las profesiones sanitarias no encomendadas expresamente a la comisión central.",
+        "C": "En España la formación continuada no precisa de acreditación.",
+        "D": "No es objetivo fundamental de la comisión de la formación continuada la calidad de la formación."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-127",
+      "topic": "Común"
+    },
+    {
+      "number": 128,
+      "stem": "El evaluador para la acreditación de actividades de formación continuada es un experto en docencia y formación continuada que tiene como misión valorar las solicitudes de acreditación y asignarles una puntuación en función de los criterios cualitativos que la Comisión Nacional de Formación Continuada ha propuesto y aprobado, su trabajo consiste en:",
+      "options": {
+        "A": "Recepcionar las solicitudes de evaluación.",
+        "B": "Asignarles una puntuación según los criterios establecidos por la Comisión de Formación Continuada del Sistema Nacional de Salud.",
+        "C": "Remitir la evaluación a la Secretaria Técnica de la Comisión de Formación Continuada de las Profesiones Sanitarias de la Comunidad de Madrid.",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-128",
+      "topic": "Común"
+    },
+    {
+      "number": 129,
+      "stem": "Una actividad formativa que solicite acreditación, pasa por un proceso de evaluación, en este proceso se realiza una evaluación cualitativa. De las siguientes características, cual se evalúa actualmente:",
+      "options": {
+        "A": "Pertinencia de la actividad.",
+        "B": "Organización y logística.",
+        "C": "Metodología docente.",
+        "D": "Todas las anteriores."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-129",
+      "topic": "Común"
+    },
+    {
+      "number": 130,
+      "stem": "En relación a los criterios de selección de los participantes de una actividad formativa. Debe contar con lo siguiente, EXCEPTO:",
+      "options": {
+        "A": "Los objetivos deberán ser apropiados para el desarrollo del trabajo de los profesionales a los que se dirige.",
+        "B": "Objetivos de aprendizaje dirigidos a una profesión concreta deberán tener como colectivo diana dicha profesión.",
+        "C": "Incluso dentro de una misma profesión podrían formularse objetivos docentes que no son adecuados para un determinado nivel o especialidad.",
+        "D": "Todas son correctas."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-130",
+      "topic": "Común"
+    },
+    {
+      "number": 131,
+      "stem": "La declaración de la guerra y el hacer la paz corresponde:",
+      "options": {
+        "A": "al Rey previa autorización del Presidente del Gobierno, tras consulta de éste al Pleno de las Cortes Generales",
+        "B": "al Presidente del Gobierno previa autorización de las Cortes Generales y ratificación posterior del Rey",
+        "C": "al Rey previa autorización de las Cortes Generales",
+        "D": "al Rey o al Presidente del Gobierno sin autorización previa ni ratificación posterior de órgano ni autoridad alguna"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-131",
+      "topic": "Común"
+    },
+    {
+      "number": 132,
+      "stem": "Marca la VERDADERA: La Constitución española refleja:",
+      "options": {
+        "A": "Los españoles tienen el derecho y el deber de defender a España.",
+        "B": "Podrá establecerse un servicio civil para el cumplimiento de fines de interés general",
+        "C": "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública",
+        "D": "Todas las anteriores son ciertas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-132",
+      "topic": "Común"
+    },
+    {
+      "number": 133,
+      "stem": "Marca la FALSA: En la Constitución española:",
+      "options": {
+        "A": "los españoles tienen derecho a entrar y salir libremente de España en los términos que la ley establezca",
+        "B": "este derecho puede ser limitado por motivos políticos",
+        "C": "La ley regulará la organización y el control parlamentario de los medios de comunicación social dependientes del Estado o de cualquier ente público",
+        "D": "La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-133",
+      "topic": "Común"
+    },
+    {
+      "number": 134,
+      "stem": "Según la Ley General de sanidad 14/1986 son titulares del derecho a la protección de la salud y a la atención sanitaria:",
+      "options": {
+        "A": "sólo los españoles que residan en territorio nacional",
+        "B": "todos los españoles y extranjeros que residan en territorio nacional",
+        "C": "solo los extranjeros que residan en las Ciudades autónomas de Ceuta y Melilla, el resto no",
+        "D": "Sólo los extranjeros que mantengan su residencia en su país de origen"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-134",
+      "topic": "Común"
+    },
+    {
+      "number": 135,
+      "stem": "Marcar la VERDADERA: Según la Ley General de Sanidad son obligaciones:",
+      "options": {
+        "A": "No es preciso responsabilizarse del uso inadecuado de las prestaciones",
+        "B": "Cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población y todas las específicas determinadas por los Servicios Sanitarios",
+        "C": "Sólo es obligatorio cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población",
+        "D": "No es preciso colaborar en el mantenimiento de la habitabilidad de las Instituciones Sanitarias"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-135",
+      "topic": "Común"
+    },
+    {
+      "number": 136,
+      "stem": "Con respecto a la estructura del Ministerio de Defensa es VERDADERO:",
+      "options": {
+        "A": "el Centro Nacional de Inteligencia depende directamente del Subsecretario de Defensa",
+        "B": "el Centro de Sistemas y Tecnología de la Información y las Comunicaciones (CESTIC) depende de la Secretaría General de Política de Defensa",
+        "C": "la Subdirección General de Proyectos y Obras depende de la Dirección General de Asuntos Económicos",
+        "D": "la Inspección General de Sanidad de la Defensa depende de la Subsecretaría de Defensa"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-136",
+      "topic": "Común"
+    },
+    {
+      "number": 137,
+      "stem": "Son deberes del personal estatutario de los Servicios de Salud (Ley 55/2003 de 16 de diciembre):",
+      "options": {
+        "A": "es una obligación del personal estatutario de los Servicios de Salud el cumplir con diligencia las instrucciones recibidas de sus superiores jerárquicos en relación con las funciones propias de su nombramiento",
+        "B": "es una obligación del personal estatutario de los Servicios de Salud el colaborar leal y activamente en el trabajo en equipo",
+        "C": "deberá cumplir el régimen de horarios y jornada, atendiendo a la cobertura de las jornadas complementarias que se hayan establecido para garantizar de forma permanente el funcionamiento de las instituciones, centros y servicios",
+        "D": "TODAS son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-137",
+      "topic": "Común"
+    },
+    {
+      "number": 138,
+      "stem": "Marcar la FALSA: En cuanto al régimen general de situaciones del personal estatutario fijo:",
+      "options": {
+        "A": "El personal estatutario se hallará en servicio activo cuando preste los servicios correspondientes a su nombramiento como tal, o cuando desempeñe funciones de gestión clínica, cualquiera que sea el Servicio de Salud, institución o centro en el que se encuentre destinado.",
+        "B": "El personal estatutario se mantiene en situación de servicio activo cuando está en comisión de servicio",
+        "C": "El personal estatutario mantiene la situación de servicio activo cuando se encuentra en situación de incapacidad temporal",
+        "D": "El personal estatutario no se encuentra en situación de servicio activo mientras disfruta de vacaciones"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-138",
+      "topic": "Común"
+    },
+    {
+      "number": 139,
+      "stem": "Son retribuciones básicas:",
+      "options": {
+        "A": "el sueldo, los trienios y el complemento de destino",
+        "B": "el sueldo, los trienios, el complemento de destino y el complemento específico",
+        "C": "el sueldo, los trienios y las pagas extraordinarias",
+        "D": "el sueldo, los trienios, el complemento de destino, el complemento específico y las pagas extraordinarias"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-139",
+      "topic": "Común"
+    },
+    {
+      "number": 140,
+      "stem": "En lo referente a la organización hospitalaria y de atención primaria:",
+      "options": {
+        "A": "Los hospitales tendrán como funciones primordiales las de prestación de asistencia especializada, promoción de la salud y prevención de las enfermedades, conforme a los programas de cada Área de Salud",
+        "B": "También son funciones suyas la investigación y docencia, complementando sus actividades con las desarrolladas por la red de atención primaria del Área correspondiente",
+        "C": "El acceso a los servicios hospitalarios se efectuará una vez que las posibilidades de diagnóstico y tratamiento de los servicios de atención primaria hayan sido superadas, salvo en los casos de urgencia vital",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-140",
+      "topic": "Común"
+    },
+    {
+      "number": 141,
+      "stem": "Se otorgará el consentimiento por representación:",
+      "options": {
+        "A": "Cuando el paciente no sea capaz de tomar decisiones, a criterio del médico responsable de la asistencia",
+        "B": "Cuando el estado físico o psíquico del paciente no le permita hacerse cargo de su situación",
+        "C": "Cuando el paciente tenga la capacidad modificada judicialmente y así conste en la sentencia",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-141",
+      "topic": "Común"
+    },
+    {
+      "number": 142,
+      "stem": "La Ley Orgánica 3/2018 de Protección de Datos Personales contempla:",
+      "options": {
+        "A": "los derechos de acceso, rectificación, supresión, oposición, derecho a la limitación del tratamiento y derecho a la portabilidad",
+        "B": "los derechos de acceso, rectificación, revocación e imposición",
+        "C": "derechos de acceso, ratificación, conservación y olvido",
+        "D": "derechos de acceso, ratificación, corrección y oposición"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-142",
+      "topic": "Común"
+    },
+    {
+      "number": 143,
+      "stem": "La Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud:",
+      "options": {
+        "A": "Regula la participación de los ciudadanos y de los profesionales en el Sistema Nacional de Salud, que se articula principalmente a través del Consejo de Participación Social del Sistema Nacional de Salud",
+        "B": "el Consejo de Participación Social del Sistema Nacional de Salud puede actuar como Comité Consultivo, como Foro Abierto o como Foro Virtual",
+        "C": "el Consejo de Participación Social del Sistema Nacional de Salud depende del Ministerio de Sanidad y Consumo",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-143",
+      "topic": "Común"
+    },
+    {
+      "number": 144,
+      "stem": "Marcar la VERDADERA: Es un principio general de la Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud:",
+      "options": {
+        "A": "El aseguramiento universal y público por parte del Estado",
+        "B": "La colaboración de las oficinas de farmacia con el Sistema Nacional de Salud",
+        "C": "La igualdad de oportunidades y la libre circulación de los profesionales en el conjunto del Sistema Nacional de Salud",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-144",
+      "topic": "Común"
+    },
+    {
+      "number": 145,
+      "stem": "Marca la VERDADERA en relación al desarrollo profesional según Ley 44/2003 de ordenación de las profesiones sanitarias:",
+      "options": {
+        "A": "Para obtener el primer grado, será necesario acreditar cinco años de ejercicio profesional",
+        "B": "La evaluación para acceder a los grados superiores podrá solicitarse transcurridos, como mínimo, tres años desde la precedente evaluación positiva",
+        "C": "En caso de evaluación negativa, el profesional podrá solicitar una nueva evaluación transcurridos un año desde ésta",
+        "D": "La evaluación se llevará a cabo por un comité específico independiente, ajeno al Centro o Institución"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-145",
+      "topic": "Común"
+    },
+    {
+      "number": 146,
+      "stem": "Marca la VERDADERA en cuanto a la formación de especialistas sanitarios en plazas de la Red Sanitaria Militar:",
+      "options": {
+        "A": "Corresponderá a los Ministerios de Educación, Cultura y Deporte y Sanidad y Consumo la propuesta respecto del número de especialistas en Ciencias de la Salud que se formarán anualmente en centros acreditados de la Red Sanitaria Militar",
+        "B": "El acceso a la formación en estas plazas será regulada por el Ministerio de Defensa",
+        "C": "la relación laboral especial de residencia se aplica también al personal militar que se forme en la Red Sanitaria Militar",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-146",
+      "topic": "Común"
+    },
+    {
+      "number": 147,
+      "stem": "Marca la VERDADERA en cuanto a la formación de especialistas sanitarios en plazas de la Red Sanitaria Militar:",
+      "options": {
+        "A": "no es aplicable la relación laboral especial de residencia al personal militar que se forme en ellas",
+        "B": "corresponde al Ministerio de Sanidad la propuesta respecto al número de especialistas en Ciencias de la Salud que se formarán anualmente en centros acreditados de la Red Sanitaria Militar",
+        "C": "las dos anteriores son verdaderas",
+        "D": "las dos anteriores son falsas"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-147",
+      "topic": "Común"
+    },
+    {
+      "number": 148,
+      "stem": "En cuanto al Libro del Residente:",
+      "options": {
+        "A": "es el instrumento de carácter obligatorio en el que se registran las actividades que realiza cada residente durante su período formativo",
+        "B": "es el registro voluntario e individual de todas aquellas actividades que evidencian el proceso de aprendizaje del residente que serán tenidos en cuenta en la evaluación del proceso formativo",
+        "C": "en cuanto a las rotaciones realizadas sólo es preciso registrar las rotaciones externas autorizadas",
+        "D": "el Libro es propiedad del Centro al que pertenece el residente"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-148",
+      "topic": "Común"
+    },
+    {
+      "number": 149,
+      "stem": "Según Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género, las mujeres víctimas de violencia de género:",
+      "options": {
+        "A": "serán consideradas colectivos prioritarios en el acceso a viviendas protegidas",
+        "B": "serán consideradas colectivos prioritarios en el acceso a residencias públicas para mayores",
+        "C": "A y B son verdaderas",
+        "D": "todas son falsas, no son consideradas colectivo prioritario para ese tipo de ayudas"
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-149",
+      "topic": "Común"
+    },
+    {
+      "number": 150,
+      "stem": "Según Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género, el Observatorio Estatal de Violencia sobre la Mujer:",
+      "options": {
+        "A": "es un órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales",
+        "B": "efectúa el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género",
+        "C": "remite al Gobierno y a las Comunidades Autónomas, con periodicidad anual, un informe sobre la evolución de la violencia ejercida sobre la mujer",
+        "D": "Todas son verdaderas"
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": false,
+      "annulled": false,
+      "id": "defensa2023-150",
+      "topic": "Común"
+    },
+    {
+      "number": 151,
+      "stem": "La finalidad de la inmunoterapia en patología reproductiva con base inmunológica, no incluye:",
+      "options": {
+        "A": "Reducir el riesgo de fallo reproductivo y aumentar la probabilidad de éxito.",
+        "B": "Reducir el riesgo de comorbilidad en la mujer y en el feto.",
+        "C": "Evitar complicaciones durante la gestación y a largo plazo.",
+        "D": "Alcanzar un estado de remisión y/o baja actividad de la enfermedad inmune."
+      },
+      "case_id": null,
+      "correct": "C",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-151",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 152,
+      "stem": "La determinación del CH50:",
+      "options": {
+        "A": "Mide la capacidad funcional de la vía alternativa del complemento.",
+        "B": "Mide la capacidad de lisis de eritrocitos de oveja cubiertos de anticuerpos del suero reciente del paciente.",
+        "C": "Refleja la actividad de todos los componentes numerados de la vía clásica del complemento, de C1 a C9, pero no de los componentes terminales de su vía alternativa.",
+        "D": "Es necesaria una deficiencia total de varios componentes de la vía clásica para producir un CH50 próximo a cero."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-152",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 153,
+      "stem": "En los síndromes bien definidos asociados a inmunodeficiencia, señale la asociación incorrecta:",
+      "options": {
+        "A": "Síndrome de DiGeorge: disminución células T con células B normales e Ig sérica normal o reducida.",
+        "B": "Síndrome de Wiskott-Aldrich: eczema, trombocitopenia y susceptibilidad a infecciones bacterianas.",
+        "C": "Ataxia telangiectasia: ataxia, malformaciones vasculares, déficits neurológicos, aumento de la incidencia de tumores e inmunodeficiencia.",
+        "D": "Síndrome de Nijmegen: es causada por mutaciones en el gen que codifica WIP (proteína que interactúa con WASP)."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-153",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 154,
+      "stem": "Con respecto a la región genómica del complejo de histocompatibilidad humano (MHC) señale la respuesta INCORRECTA:",
+      "options": {
+        "A": "El MHC tiene dos regiones I y II",
+        "B": "El MHC tiene tres regiones I, II y III",
+        "C": "La región I contiene genes de HLA-A, B, C, MICA y MICB, HLAE, F Y G",
+        "D": "El MHC contiene genes del Complemento, de NFKB y otros"
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-154",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 155,
+      "stem": "Indique cuál de estas afirmaciones al respecto de las células supresoras derivadas de línea mieloide es falsa:",
+      "options": {
+        "A": "La presencia en tumores se ha relacionado con un efecto inhibidor del crecimiento tumoral.",
+        "B": "Promueven la diferenciación de células T reguladoras.",
+        "C": "Corresponden a células mieloides inmaduras que pueden acumularse en diferentes tejidos.",
+        "D": "Secretan prostaglandinas, interleukina 10 y TGF-β."
+      },
+      "case_id": null,
+      "correct": "A",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-155",
+      "topic": "Inmunología"
+    },
+    {
+      "number": 156,
+      "stem": "Representa el número de muertes en una población durante un periodo específico y en relación a la población actual.",
+      "options": {
+        "A": "Esperanza de vida.",
+        "B": "Esperanza de vida al nacer.",
+        "C": "Tasa bruta de natalidad.",
+        "D": "Tasa bruta de mortalidad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-156",
+      "topic": "Común"
+    },
+    {
+      "number": 157,
+      "stem": "Mide el número de muertes de niños menores de 1 año por cada 1000 nacidos vivos de la misma población.",
+      "options": {
+        "A": "Tasa bruta de mortalidad.",
+        "B": "Tasa de mortalidad infantil.",
+        "C": "Mortalidad.",
+        "D": "Esperanza de vida."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-157",
+      "topic": "Común"
+    },
+    {
+      "number": 158,
+      "stem": "Son indicadores de Natalidad los:",
+      "options": {
+        "A": "Referentes a los nacimientos ocurridos en una población.",
+        "B": "La tasa bruta de natalidad.",
+        "C": "Ratio de masculinidad al nacimiento.",
+        "D": "Todas son indicadores de natalidad."
+      },
+      "case_id": null,
+      "correct": "D",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-158",
+      "topic": "Común"
+    },
+    {
+      "number": 159,
+      "stem": "Se define como el número medio de años que vivirían los componentes de una generación de individuos sometidos en cada edad al patrón de mortalidad observada sobre las personas de un determinado ámbito a lo largo del año:",
+      "options": {
+        "A": "Esperanza de vida.",
+        "B": "Esperanza de vida al nacimiento.",
+        "C": "Mortalidad.",
+        "D": "Natalidad."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-159",
+      "topic": "Común"
+    },
+    {
+      "number": 160,
+      "stem": "Se define como el número medio de años que vivirían con x años cumplidos los componentes de una generación de individuos sometidos en cada edad al patrón de mortalidad observada sobre las personas de un determinado ámbito, a lo largo del año:",
+      "options": {
+        "A": "Esperanza de vida.",
+        "B": "Esperanza de vida según la edad.",
+        "C": "Esperanza de vida al nacimiento.",
+        "D": "Natalidad."
+      },
+      "case_id": null,
+      "correct": "B",
+      "type": "theory",
+      "reserve": true,
+      "annulled": false,
+      "id": "defensa2023-160",
+      "topic": "Común"
+    }
+  ],
+  "cases": [],
+  "key_status": "plantilla oficial",
+  "key_source": "Respuestas Ministerio de Defensa.pdf, página 10"
+}

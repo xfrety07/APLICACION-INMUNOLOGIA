@@ -8,3 +8,5 @@ OPE SAS 2027 para iPhone (PWA) v2.1
 IMPORTANTE: Abrir index.html desde Archivos no instala la PWA; es necesario HTTPS. El historial se guarda localmente en cada dispositivo y no se sincroniza entre iPhone y ordenador. No usar navegación privada ni borrar datos del sitio para conservar los resultados.
 
 GitHub Pages: crear repositorio público, subir el contenido del ZIP a la raíz, Settings > Pages > Deploy from a branch > main /root. Se publicará en https://USUARIO.github.io/REPOSITORIO/ .
+
+ v2.3: revisión exclusiva de preguntas falladas.

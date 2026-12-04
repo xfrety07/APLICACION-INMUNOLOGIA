@@ -1,1 +1,10 @@
 OPE SAS 2027 v2.0. Temas Comunes: solo legislación y estadística. Común: inmunología general y demás preguntas que estaban indebidamente en Temas Comunes. Se mantienen respuestas, preguntas e historial del navegador.
+
+ v2.3: revisión exclusiva de preguntas falladas.
+
+v2.5: Valencia 2022, pregunta 23, opción D: eliminado número de página sobrante.
+
+v2.7: Extremadura 2022, pregunta 3: enunciado corregido según PDF original; respuesta C conservada según plantilla aportada.
+
+
+v2.8: Extremadura 2022: revisión de 38 preguntas según el PDF original. Se conservan claves e historial.
