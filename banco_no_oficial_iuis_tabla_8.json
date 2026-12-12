@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 8 · Deficiencias del complemento",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué genes codifican las cadenas de C1q?",
+      "options": {
+        "A": "C1QA, C1QB y C1QC",
+        "B": "C1R, C1S y C2",
+        "C": "C8A, C8B y C8G",
+        "D": "C4A, C4B y C3"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1QA, C1QB y C1QC. C1q está constituido por tres tipos de cadenas codificadas por estos genes.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué herencia presenta la deficiencia de C1q?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. Los tres defectos de C1q son recesivos.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué prueba está ausente en la deficiencia completa de C1q?",
+      "options": {
+        "A": "CH50",
+        "B": "AH50 exclusivamente",
+        "C": "NBT",
+        "D": "DHR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CH50. C1q inicia la vía clásica.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué proceso está alterado en la deficiencia de C1q?",
+      "options": {
+        "A": "Cambio de isotipo",
+        "B": "Recombinación V(D)J",
+        "C": "Degranulación NK",
+        "D": "Eliminación de células apoptóticas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Eliminación de células apoptóticas. La eliminación deficiente de restos apoptóticos favorece autoinmunidad.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué enfermedad se asocia a la deficiencia de C1q?",
+      "options": {
+        "A": "Lupus eritematoso sistémico",
+        "B": "Síndrome WHIM",
+        "C": "Síndrome de Omenn",
+        "D": "Síndrome de Blau"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Lupus eritematoso sistémico. El lupus es característico de los defectos iniciales de la vía clásica.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué microorganismos se asocian a defectos iniciales de la vía clásica?",
+      "options": {
+        "A": "Bacterias encapsuladas",
+        "B": "Herpesvirus exclusivamente",
+        "C": "Micobacterias exclusivamente",
+        "D": "Dermatofitos exclusivamente"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Bacterias encapsuladas. La tabla destaca infecciones por encapsulados.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué herencia tiene la deficiencia de C1r?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AR",
+        "D": "AD GOF"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia de C1r es recesiva, a diferencia de su forma periodontal GOF.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué gen se asocia a Ehlers-Danlos periodontal por GOF?",
+      "options": {
+        "A": "CFP",
+        "B": "C1R",
+        "C": "C2",
+        "D": "CFD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1R. C1R GOF dominante causa esta forma periodontal.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué resultado de CH50 caracteriza a C1R GOF periodontal?",
+      "options": {
+        "A": "Ausente",
+        "B": "Normal",
+        "C": "Siempre indetectable por consumo de C3",
+        "D": "Elevado obligatoriamente"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Normal. La tabla distingue CH50 normal en GOF de CH50 ausente en la deficiencia.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué signo se asocia a C1S GOF periodontal?",
+      "options": {
+        "A": "Fragilidad cutánea",
+        "B": "Ataxia",
+        "C": "Albinismo",
+        "D": "Sordera neurosensorial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fragilidad cutánea. La fragilidad cutánea e hiperpigmentación son características descritas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué asociación es correcta para C1S?",
+      "options": {
+        "A": "Ambas formas AR",
+        "B": "Deficiencia AD GOF y forma periodontal AR",
+        "C": "Deficiencia AR y forma periodontal AD GOF",
+        "D": "Ambas formas XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiencia AR y forma periodontal AD GOF. La herencia depende del mecanismo molecular.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué genes deben estar afectados bialélicamente para la deficiencia completa de C4?",
+      "options": {
+        "A": "C4A y C4B",
+        "B": "C4A y C2",
+        "C": "C4B y C3",
+        "D": "C1QA y C1QB"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C4A y C4B. La deficiencia completa requiere afectación de ambos genes C4.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué afirma la tabla sobre la deficiencia parcial de C4?",
+      "options": {
+        "A": "Es frecuente y tiene efecto modesto sobre defensa del huésped",
+        "B": "Siempre causa ausencia de AH50",
+        "C": "Siempre produce angioedema",
+        "D": "Es exclusivamente ligada al X"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Es frecuente y tiene efecto modesto sobre defensa del huésped. La deficiencia parcial es relativamente frecuente.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué hallazgo adicional se asocia a la deficiencia de C2?",
+      "options": {
+        "A": "Hiperpigmentación periodontal",
+        "B": "Aterosclerosis",
+        "C": "Polineuropatía típica",
+        "D": "Enteropatía perdedora de proteínas"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aterosclerosis. La tabla incluye aterosclerosis junto con lupus e infecciones.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué herencia tiene la deficiencia de C2?",
+      "options": {
+        "A": "AD GOF",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. C2 se clasifica como defecto recesivo.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué perfil funcional corresponde a la deficiencia completa de C3?",
+      "options": {
+        "A": "Ambos normales",
+        "B": "CH50 ausente y AH50 normal",
+        "C": "CH50 normal y AH50 ausente",
+        "D": "CH50 y AH50 ausentes"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CH50 y AH50 ausentes. C3 participa en ambas vías.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué función se altera en la deficiencia de C3?",
+      "options": {
+        "A": "Recombinación del TCR",
+        "B": "Expresión de MHC II",
+        "C": "Opsonización",
+        "D": "Síntesis de bradicinina exclusivamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Opsonización. C3 es esencial para la opsonización.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué manifestación renal se describe en C3 LOF?",
+      "options": {
+        "A": "Riñón poliquístico obligatorio",
+        "B": "Atresia renal",
+        "C": "Glomerulonefritis",
+        "D": "Litiasis exclusiva"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Glomerulonefritis. La tabla recoge glomerulonefritis.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué mecanismo de C3 se asocia a SHUa?",
+      "options": {
+        "A": "GOF mitocondrial",
+        "B": "LOF exclusivamente dominante",
+        "C": "LOF ligado al X",
+        "D": "GOF dominante"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GOF dominante. C3 GOF aumenta la activación del complemento.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué herencia presenta C3 LOF?",
+      "options": {
+        "A": "XL",
+        "B": "AD GOF",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia de C3 es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué componente inicia el complejo terminal C5b-9?",
+      "options": {
+        "A": "C2",
+        "B": "C4",
+        "C": "C5",
+        "D": "C1q"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C5. C5b inicia el ensamblaje del complejo terminal.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué infección orienta a deficiencia de C5?",
+      "options": {
+        "A": "HSV encefalítico",
+        "B": "Candida mucocutánea",
+        "C": "BCG diseminada exclusivamente",
+        "D": "Neisseria diseminada"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Neisseria diseminada. Los defectos terminales predisponen a Neisseria.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué herencia presenta la deficiencia de C6?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. C6 es recesivo.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué perfil se espera en deficiencia completa de C7?",
+      "options": {
+        "A": "Ambos normales",
+        "B": "Solo AH50 ausente",
+        "C": "Solo CH50 ausente",
+        "D": "CH50 y AH50 ausentes"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CH50 y AH50 ausentes. La vía terminal es común a ambas pruebas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué gen codifica la cadena beta de C8?",
+      "options": {
+        "A": "C9",
+        "B": "C8G",
+        "C": "C8B",
+        "D": "C8A"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C8B. C8B codifica la cadena beta.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué gen codifica la cadena gamma de C8?",
+      "options": {
+        "A": "C8G",
+        "B": "C8B",
+        "C": "C8A",
+        "D": "CFB"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C8G. C8G codifica la cadena gamma.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué particularidad presenta la deficiencia de C9 en la tabla?",
+      "options": {
+        "A": "Actividad hemolítica reducida y susceptibilidad leve a Neisseria",
+        "B": "CH50 siempre normal",
+        "C": "Lupus como única manifestación",
+        "D": "AH50 siempre normal"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Actividad hemolítica reducida y susceptibilidad leve a Neisseria. C9 se distingue por actividad residual y susceptibilidad más leve.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué función se altera en los defectos terminales?",
+      "options": {
+        "A": "Producción de IL-17",
+        "B": "Actividad bactericida",
+        "C": "Maduración tímica",
+        "D": "Síntesis de inmunoglobulinas exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Actividad bactericida. El complejo terminal participa en la lisis bacteriana.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué gen se asocia a deficiencia de MASP-2?",
+      "options": {
+        "A": "CFD",
+        "B": "FCN3",
+        "C": "CFP",
+        "D": "MASP2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MASP2. MASP2 codifica la proteasa asociada a lectinas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué vía se afecta en MASP2 LOF?",
+      "options": {
+        "A": "Coagulación exclusivamente",
+        "B": "Alternativa exclusivamente",
+        "C": "Clásica exclusivamente",
+        "D": "Lectinas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Lectinas. MASP-2 participa en la activación por lectinas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué manifestación se recoge en MASP2 LOF?",
+      "options": {
+        "A": "Polineuropatía hemolítica",
+        "B": "Ehlers-Danlos periodontal",
+        "C": "Enfermedad pulmonar inflamatoria",
+        "D": "Angioedema hereditario"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Enfermedad pulmonar inflamatoria. La tabla incluye enfermedad pulmonar inflamatoria, infecciones piógenas y autoinmunidad.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué gen está afectado en la deficiencia de ficolina-3?",
+      "options": {
+        "A": "CFH",
+        "B": "C1S",
+        "C": "MASP2",
+        "D": "FCN3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FCN3. FCN3 codifica ficolina-3.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué clínica se asocia a FCN3 LOF?",
+      "options": {
+        "A": "Angioedema",
+        "B": "Infecciones respiratorias y abscesos",
+        "C": "Polineuropatía",
+        "D": "Trombosis con enteropatía"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Infecciones respiratorias y abscesos. Son las manifestaciones recogidas en la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué herencia comparten MASP2 y FCN3 deficientes?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. Ambos defectos son recesivos.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué gen causa deficiencia de inhibidor de C1?",
+      "options": {
+        "A": "CD55",
+        "B": "SERPING1",
+        "C": "CFI",
+        "D": "CD59"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SERPING1. SERPING1 codifica C1-INH.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué mediador se genera en exceso en el angioedema por C1-INH?",
+      "options": {
+        "A": "IL-17",
+        "B": "Histamina",
+        "C": "Bradicinina",
+        "D": "IFN-gamma"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Bradicinina. La activación del sistema de contacto genera bradicinina.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué componentes se consumen en la deficiencia de C1-INH?",
+      "options": {
+        "A": "C8 y C9",
+        "B": "C5 y C6 exclusivamente",
+        "C": "C4 y C2",
+        "D": "Properdina y factor D"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C4 y C2. La activación espontánea de la vía clásica consume C4 y C2.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué herencia recoge IUIS para SERPING1?",
+      "options": {
+        "A": "Solo AR",
+        "B": "Solo XL",
+        "C": "AD/AR",
+        "D": "Solo mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD/AR. La tabla admite formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 39,
+      "stem": "¿De qué precursor se libera bradicinina?",
+      "options": {
+        "A": "C5b",
+        "B": "Ficolina-3",
+        "C": "Cininógeno de alto peso molecular",
+        "D": "C3b"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cininógeno de alto peso molecular. El sistema de contacto actúa sobre el cininógeno.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué gen codifica el factor B?",
+      "options": {
+        "A": "CFB",
+        "B": "CFI",
+        "C": "CFD",
+        "D": "CFH"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFB. CFB codifica factor B.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué herencia presenta la deficiencia de factor B?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "AD GOF",
+        "D": "XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué enfermedad se asocia a CFB GOF?",
+      "options": {
+        "A": "Angioedema hereditario",
+        "B": "SHUa",
+        "C": "Ehlers-Danlos periodontal",
+        "D": "CHAPLE"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SHUa. La activación excesiva de la vía alternativa favorece SHUa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué hallazgo describe IUIS en CFB GOF?",
+      "options": {
+        "A": "Aumento de actividad AH50 espontánea",
+        "B": "Ausencia de ficolina-3",
+        "C": "Disminución de unión de CD46 a C3b",
+        "D": "Ausencia obligatoria de CH50"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de actividad AH50 espontánea. La tabla describe aumento de actividad alternativa espontánea.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué gen codifica el factor D?",
+      "options": {
+        "A": "CFI",
+        "B": "CFD",
+        "C": "CFP",
+        "D": "CFB"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFD. CFD codifica factor D.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué perfil caracteriza a la deficiencia de factor D?",
+      "options": {
+        "A": "CH50 y AH50 siempre elevados",
+        "B": "CH50 ausente exclusivamente",
+        "C": "DHR ausente",
+        "D": "AH50 ausente"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AH50 ausente. Factor D participa en la vía alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué gen codifica properdina?",
+      "options": {
+        "A": "CFP",
+        "B": "CFI",
+        "C": "CFB",
+        "D": "CFH"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFP. CFP codifica properdina.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué herencia presenta la deficiencia de properdina?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. Es el defecto ligado al X de la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué infección comparten las deficiencias de properdina y factor D?",
+      "options": {
+        "A": "Candida",
+        "B": "Micobacterias exclusivamente",
+        "C": "Neisseria",
+        "D": "HSV exclusivamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Neisseria. Ambas predisponen a infecciones neisseriales.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué gen codifica factor I?",
+      "options": {
+        "A": "CFB",
+        "B": "CFI",
+        "C": "CFD",
+        "D": "CFH"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFI. CFI codifica factor I.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué herencia recoge IUIS para deficiencia de factor I?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD GOF exclusivamente",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia se recoge como AR.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué componente se consume en deficiencia de factor I?",
+      "options": {
+        "A": "C9 exclusivamente",
+        "B": "Ficolina-3",
+        "C": "C3",
+        "D": "C1q exclusivamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C3. La activación alternativa espontánea consume C3.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué gen codifica factor H?",
+      "options": {
+        "A": "CFH",
+        "B": "CFD",
+        "C": "CFP",
+        "D": "CFI"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFH. CFH codifica factor H.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué herencia recoge la tabla para deficiencia de factor H?",
+      "options": {
+        "A": "AR o AD",
+        "B": "Solo mitocondrial",
+        "C": "Solo AD GOF",
+        "D": "Solo XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR o AD. Se describen ambas formas autosómicas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué mecanismo comparten las deficiencias de factores H e I?",
+      "options": {
+        "A": "Bloqueo de síntesis de C1q",
+        "B": "Ausencia de bradicinina",
+        "C": "Defecto de ficolina-3",
+        "D": "Activación alternativa espontánea con consumo de C3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Activación alternativa espontánea con consumo de C3. Ambos son reguladores de la vía alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué autoanticuerpo se asocia a deleciones de genes CFHR?",
+      "options": {
+        "A": "Anti-C1q exclusivamente",
+        "B": "Anti-IFN-gamma",
+        "C": "Anti-IL-17",
+        "D": "Anti-factor H"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-factor H. Las deleciones predisponen a SHUa mediado por anti-factor H.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué grupo incluye exclusivamente genes relacionados con factor H?",
+      "options": {
+        "A": "C1QA, C1QB, C1QC",
+        "B": "CFB, CFD, CFP",
+        "C": "CFHR1, CFHR3, CFHR5",
+        "D": "CD55, CD59, CD46"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFHR1, CFHR3, CFHR5. CFHR1 a CFHR5 codifican proteínas relacionadas con factor H.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué perfil funcional recoge la tabla para defectos CFHR?",
+      "options": {
+        "A": "Solo CH50 ausente",
+        "B": "CH50 y AH50 normales",
+        "C": "Solo AH50 ausente",
+        "D": "Ambos siempre ausentes"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CH50 y AH50 normales. Las pruebas globales pueden ser normales.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué manifestación se asocia a defectos CFHR?",
+      "options": {
+        "A": "SHUa de inicio más tardío",
+        "B": "Ataxia-telangiectasia",
+        "C": "Angioedema por bradicinina",
+        "D": "Ehlers-Danlos periodontal"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SHUa de inicio más tardío. La tabla destaca SHUa de inicio más tardío.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué gen codifica trombomodulina?",
+      "options": {
+        "A": "CD59",
+        "B": "CD46",
+        "C": "THBD",
+        "D": "CD55"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "THBD. THBD codifica trombomodulina.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué herencia presenta la deficiencia de trombomodulina?",
+      "options": {
+        "A": "AR exclusivamente",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. THBD se recoge como dominante.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué perfil funcional se describe en THBD asociado a SHUa?",
+      "options": {
+        "A": "CH50 y AH50 normales",
+        "B": "Solo AH50 ausente",
+        "C": "Solo CH50 ausente",
+        "D": "Ambos ausentes"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CH50 y AH50 normales. Las pruebas hemolíticas globales pueden ser normales.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué proteína se denomina MCP?",
+      "options": {
+        "A": "CD40",
+        "B": "CD46",
+        "C": "CD59",
+        "D": "CD55"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD46. MCP es la proteína cofactor de membrana CD46.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué interacción se reduce en la deficiencia de CD46?",
+      "options": {
+        "A": "Unión a IL-7",
+        "B": "Unión a IgE",
+        "C": "Unión a CD40L",
+        "D": "Unión a C3b"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Unión a C3b. La tabla describe menor unión a C3b.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué herencia recoge IUIS para CD46?",
+      "options": {
+        "A": "XL",
+        "B": "AD/AR",
+        "C": "Solo AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD/AR. Se describen formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué manifestación obstétrica se recoge en CD46?",
+      "options": {
+        "A": "Embarazo ectópico",
+        "B": "Preeclampsia",
+        "C": "Hiperémesis exclusivamente",
+        "D": "Placenta previa"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Preeclampsia. La preeclampsia figura entre las asociaciones.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué proteína inhibe el complejo de ataque a membrana?",
+      "options": {
+        "A": "CD59",
+        "B": "CD19",
+        "C": "CD40",
+        "D": "CD46"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD59. CD59 inhibe la formación del complejo terminal.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué clínica caracteriza la deficiencia de CD59?",
+      "options": {
+        "A": "Angioedema y urticaria",
+        "B": "Abscesos y faringitis",
+        "C": "Lupus y aterosclerosis",
+        "D": "Anemia hemolítica y polineuropatía"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anemia hemolítica y polineuropatía. La lisis mediada por complemento afecta eritrocitos y se asocia a neuropatía.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué herencia presenta CD59 deficiente?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia congénita es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué gen causa CHAPLE?",
+      "options": {
+        "A": "CD46",
+        "B": "THBD",
+        "C": "CD55",
+        "D": "CD59"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD55. CHAPLE es la deficiencia de CD55.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué manifestación caracteriza CHAPLE?",
+      "options": {
+        "A": "Angioedema aislado",
+        "B": "Enteropatía perdedora de proteínas y trombosis",
+        "C": "Anemia hemolítica y polineuropatía",
+        "D": "Ehlers-Danlos periodontal"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Enteropatía perdedora de proteínas y trombosis. CHAPLE combina hiperactivación del complemento, trombosis y enteropatía.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué mecanismo se describe en CHAPLE?",
+      "options": {
+        "A": "Ausencia de C1q",
+        "B": "Ausencia de factor D",
+        "C": "Hiperactivación del complemento en endotelio",
+        "D": "Defecto de ficolina-3"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hiperactivación del complemento en endotelio. CD55 deficiente permite hiperactivación endotelial.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué herencia presenta CHAPLE?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "XL",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. CD55 deficiente es recesivo.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "THBD - SHUa",
+        "B": "CD55 - trombosis",
+        "C": "CD46 - SHUa",
+        "D": "CD59 - enteropatía CHAPLE"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD59 - enteropatía CHAPLE. CHAPLE corresponde a CD55, no a CD59.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué asociación gen-mecanismo es incorrecta?",
+      "options": {
+        "A": "CFB - AD GOF en SHUa",
+        "B": "C1R - AD GOF periodontal",
+        "C": "C3 - AD GOF en SHUa",
+        "D": "CFP - AD GOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFP - AD GOF. La deficiencia de properdina es XL.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué defecto combina lupus y alteración de eliminación de células apoptóticas?",
+      "options": {
+        "A": "CD55",
+        "B": "CFD",
+        "C": "C9",
+        "D": "C1q"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1q. C1q participa en eliminación de restos apoptóticos.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué defecto debe sospecharse ante Neisseria recurrente y AH50 ausente con CH50 conservado?",
+      "options": {
+        "A": "C7",
+        "B": "Properdina",
+        "C": "C1q",
+        "D": "C2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Properdina. El patrón orienta a la vía alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué defecto orienta a vía clásica si CH50 está ausente y AH50 conservado?",
+      "options": {
+        "A": "C2",
+        "B": "C7",
+        "C": "C3",
+        "D": "C6"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C2. C2 pertenece a la vía clásica y no a la alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué defecto puede causar ausencia de ambas pruebas por alteración de opsonización?",
+      "options": {
+        "A": "FCN3",
+        "B": "C3",
+        "C": "CFD",
+        "D": "C1R"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C3. C3 es común a ambas vías y participa en opsonización.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué defecto puede causar ausencia de ambas pruebas por alteración bactericida terminal?",
+      "options": {
+        "A": "C1QA",
+        "B": "C2",
+        "C": "C6",
+        "D": "CFP"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C6. C6 pertenece al complejo terminal.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué pareja comparte herencia AD GOF y SHUa?",
+      "options": {
+        "A": "CD55 y CD59",
+        "B": "C3 y CFB",
+        "C": "MASP2 y FCN3",
+        "D": "C1R y C1S"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C3 y CFB. C3 y CFB GOF aumentan la activación del complemento.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué pareja comparte forma periodontal AD GOF?",
+      "options": {
+        "A": "CD55 y CD59",
+        "B": "C2 y C3",
+        "C": "CFH y CFI",
+        "D": "C1R y C1S"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1R y C1S. Ambas proteasas de C1 tienen formas periodontales GOF.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué pareja comparte defectos de lectinas?",
+      "options": {
+        "A": "CFD y CFP",
+        "B": "MASP2 y FCN3",
+        "C": "C6 y C7",
+        "D": "CD55 y CD59"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MASP2 y FCN3. Ambos participan en la vía de lectinas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué pareja comparte consumo de C3 por falta de regulación?",
+      "options": {
+        "A": "C1QA y C1QB",
+        "B": "MASP2 y FCN3",
+        "C": "C8A y C8B",
+        "D": "CFH y CFI"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFH y CFI. Factor H e I regulan la activación alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué defecto se asocia a susceptibilidad a encapsulados y activación alternativa deficiente?",
+      "options": {
+        "A": "THBD",
+        "B": "CFB GOF",
+        "C": "C1R GOF",
+        "D": "CFB LOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFB LOF. La deficiencia de factor B reduce activación alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué defecto se asocia a eritrocitos muy susceptibles a lisis por complemento?",
+      "options": {
+        "A": "CD46",
+        "B": "CD59",
+        "C": "FCN3",
+        "D": "THBD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD59. CD59 protege frente al complejo terminal.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué defecto se asocia a hiperpigmentación con CH50 normal?",
+      "options": {
+        "A": "C1S GOF",
+        "B": "C1S deficiente",
+        "C": "C2 deficiente",
+        "D": "C3 deficiente"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1S GOF. La forma periodontal GOF conserva CH50.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué asociación de herencia es incorrecta?",
+      "options": {
+        "A": "C5 - AR",
+        "B": "C8B - AR",
+        "C": "C9 - XL",
+        "D": "CFD - AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C9 - XL. C9 es AR.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué asociación clínica es incorrecta?",
+      "options": {
+        "A": "SERPING1 - polineuropatía hemolítica típica",
+        "B": "CD59 - polineuropatía",
+        "C": "CD55 - enteropatía",
+        "D": "FCN3 - abscesos"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SERPING1 - polineuropatía hemolítica típica. SERPING1 se asocia a angioedema hereditario.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué asociación de prueba es incorrecta?",
+      "options": {
+        "A": "C1R deficiente - CH50 ausente",
+        "B": "C3 deficiente - ambas ausentes",
+        "C": "CFD deficiente - AH50 ausente",
+        "D": "C2 deficiente - AH50 ausente como defecto primario"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C2 deficiente - AH50 ausente como defecto primario. C2 no es necesario para la vía alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué gen NO pertenece al complejo terminal?",
+      "options": {
+        "A": "C2",
+        "B": "C9",
+        "C": "C5",
+        "D": "C7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C2. C2 participa en la vía clásica y de lectinas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué gen NO codifica una cadena de C1q?",
+      "options": {
+        "A": "C1S",
+        "B": "C1QC",
+        "C": "C1QB",
+        "D": "C1QA"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1S. C1S codifica una proteasa del complejo C1.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué gen NO pertenece al grupo CFHR?",
+      "options": {
+        "A": "CFHR2",
+        "B": "CFI",
+        "C": "CFHR5",
+        "D": "CFHR4"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFI. CFI codifica factor I.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué defecto de regulación se asocia a menor unión a C3b y SHUa?",
+      "options": {
+        "A": "CD59",
+        "B": "C8G",
+        "C": "FCN3",
+        "D": "CD46"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t8-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD46. MCP/CD46 es cofactor regulador de C3b.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué defecto puede asociarse a SHUa con CH50 y AH50 normales sin ser CFHR?",
+      "options": {
+        "A": "C7 LOF",
+        "B": "THBD",
+        "C": "CFD LOF",
+        "D": "C3 LOF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "THBD. La tabla describe pruebas normales en THBD.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué defecto combina angioedema y consumo de C4/C2?",
+      "options": {
+        "A": "CFH",
+        "B": "CFI",
+        "C": "SERPING1",
+        "D": "CD59"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SERPING1. C1-INH regula la vía clásica y el sistema de contacto.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué defecto combina infecciones piógenas y autoinmunidad por alteración de lectinas?",
+      "options": {
+        "A": "CFP",
+        "B": "MASP2",
+        "C": "THBD",
+        "D": "C8A"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t8-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MASP2. MASP2 afecta la vía de lectinas.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué asociación es correcta respecto a C4?",
+      "options": {
+        "A": "La deficiencia completa afecta C4A y C4B",
+        "B": "C4A codifica factor H",
+        "C": "La deficiencia parcial siempre elimina AH50",
+        "D": "C4B codifica properdina"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t8-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La deficiencia completa afecta C4A y C4B. La ausencia completa exige afectación de ambos genes.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué defecto comparte con C1q la asociación a lupus y CH50 ausente?",
+      "options": {
+        "A": "CD59",
+        "B": "CFD",
+        "C": "C1s deficiente",
+        "D": "C1s GOF periodontal"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1s deficiente. C1s deficiente afecta la vía clásica.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué gen presenta tanto deficiencia AR como GOF AD en la vía alternativa?",
+      "options": {
+        "A": "FCN3",
+        "B": "CFD",
+        "C": "CFB",
+        "D": "CFP"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFB. Factor B tiene mecanismos opuestos según la variante.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    },
+    {
+      "number": 100,
+      "stem": "¿Cuántos trastornos nuevos indica la tabla 8 de IUIS 2024?",
+      "options": {
+        "A": "Tres",
+        "B": "Diez",
+        "C": "Ninguno",
+        "D": "Cinco"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t8-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ninguno. La tabla genotípica indica explícitamente que no hay trastornos nuevos.",
+      "subtopic": "IUIS 2024 · Tabla 8"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

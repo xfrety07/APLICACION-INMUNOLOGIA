@@ -1,0 +1,1210 @@
+{
+  "exam": "Anticuerpos neuronales y onconeuronales",
+  "official": false,
+  "group": "Autoinmunidad",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué anticuerpo se asocia clásicamente a neuropatía sensitiva subaguda y CPCP?",
+      "options": {
+        "A": "Anti-Ri",
+        "B": "Anti-Hu",
+        "C": "Anti-Tr",
+        "D": "Anti-Yo"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-1",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Hu. Hu se relaciona con neuropatía sensitiva y carcinoma pulmonar de células pequeñas (CPCP).",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué anticuerpo corresponde a ANNA-1?",
+      "options": {
+        "A": "Anti-SOX1",
+        "B": "Anti-Yo",
+        "C": "Anti-Hu",
+        "D": "Anti-Ri"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-2",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Hu. ANNA-1 es la denominación alternativa de Hu.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué anticuerpo corresponde a ANNA-2?",
+      "options": {
+        "A": "Anti-Ri",
+        "B": "Anti-Tr",
+        "C": "Anti-Yo",
+        "D": "Anti-Hu"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-3",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Ri. Ri reconoce proteínas Nova.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué anticuerpo corresponde a PCA-1?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-Tr",
+        "C": "Anti-Yo",
+        "D": "Anti-Ri"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-4",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Yo. PCA-1 es anti-Yo.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué tumor orienta especialmente a anti-Yo en una mujer con degeneración cerebelosa?",
+      "options": {
+        "A": "Tumor testicular",
+        "B": "Linfoma de Hodgkin",
+        "C": "Timoma",
+        "D": "Carcinoma de ovario"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-5",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Carcinoma de ovario. Yo se asocia a tumores de ovario y mama.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué anticuerpo orienta a síndrome opsoclono-mioclono asociado a cáncer de mama?",
+      "options": {
+        "A": "Anti-Ri",
+        "B": "Anti-Tr",
+        "C": "Anti-MAG",
+        "D": "Anti-Ma2"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-6",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Ri. Ri es característico de este síndrome paraneoplásico.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué anticuerpo debe sospecharse ante degeneración cerebelosa y linfoma de Hodgkin, con reactividad frente a DNER?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-Tr",
+        "C": "Anti-Yo",
+        "D": "Anti-CV2"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-7",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Tr. Tr reconoce DNER.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 8,
+      "stem": "¿Cuál es la diana de anti-Tr?",
+      "options": {
+        "A": "CRMP5",
+        "B": "CDR2",
+        "C": "DNER",
+        "D": "PNMA2"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-8",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DNER. DNER es el antígeno de Tr.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué anticuerpo reconoce proteínas Nova-1 y Nova-2?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-Ma2",
+        "C": "Anti-Yo",
+        "D": "Anti-Ri"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-9",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Ri. Nova-1 y Nova-2 son las dianas de Ri.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué familia de proteínas reconoce anti-Hu?",
+      "options": {
+        "A": "Canales de calcio P/Q",
+        "B": "Proteínas de mielina",
+        "C": "Receptores de glicina",
+        "D": "Proteínas de unión al ARN"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-10",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteínas de unión al ARN. Hu reconoce proteínas de unión al ARN neuronales.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué antígeno se utiliza en el blot de anti-Yo según la tabla?",
+      "options": {
+        "A": "MAP1B",
+        "B": "CRMP5",
+        "C": "DNER",
+        "D": "CDR2"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-11",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CDR2. El documento identifica CDR2 como antígeno del blot.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué anticuerpo se asocia a encefalitis troncoencefálica o límbica y tumor testicular?",
+      "options": {
+        "A": "Anti-Ma2",
+        "B": "Anti-Yo",
+        "C": "Anti-Ri",
+        "D": "Anti-Tr"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-12",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Ma2. Ma2/Ta es la asociación testicular característica.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué proteína corresponde a Ma2/Ta?",
+      "options": {
+        "A": "PNMA1",
+        "B": "PNMA2",
+        "C": "MAP1B",
+        "D": "DNER"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-13",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PNMA2. Ma2 es PNMA2, mientras que Ma1 es PNMA1.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué anticuerpo se asocia a neuropatía, corea y neuritis óptica en contexto paraneoplásico?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-CV2/CRMP5",
+        "C": "Anti-Tr",
+        "D": "Anti-Ri"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-14",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-CV2/CRMP5. CRMP5 puede producir afectación periférica, extrapiramidal y óptica.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué neoplasia, además del CPCP, destaca en la asociación con anti-CV2/CRMP5?",
+      "options": {
+        "A": "Linfoma de Hodgkin",
+        "B": "Teratoma ovárico",
+        "C": "Timoma",
+        "D": "Tumor testicular"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-15",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Timoma. La tabla destaca CPCP y timoma.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué anticuerpo onconeuronal se asocia al síndrome de persona rígida paraneoplásico?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-anfifisina",
+        "C": "Anti-Tr",
+        "D": "Anti-Ri"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-16",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-anfifisina. Anfifisina se vincula a persona rígida, especialmente con cáncer de mama o CPCP.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué neoplasia es característica del síndrome de persona rígida con anti-anfifisina, además del CPCP?",
+      "options": {
+        "A": "Teratoma ovárico",
+        "B": "Tumor testicular",
+        "C": "Linfoma de Hodgkin",
+        "D": "Cáncer de mama"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-17",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cáncer de mama. Mama es una asociación destacada de anfifisina.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué anticuerpo se asocia a retinopatía paraneoplásica?",
+      "options": {
+        "A": "Anti-GAD",
+        "B": "Anti-titina",
+        "C": "Anti-MAG",
+        "D": "Anti-recoverina"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-18",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-recoverina. Recoverina se relaciona con retinopatía y CPCP.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué anticuerpo reconoce un factor de transcripción de la glía de Bergmann?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-Ri",
+        "C": "Anti-SOX1",
+        "D": "Anti-Hu"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-19",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-SOX1. SOX1 (AGNA) marca núcleos de glía de Bergmann.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué anticuerpo onconeuronal orienta a LEMS paraneoplásico asociado a CPCP?",
+      "options": {
+        "A": "Anti-Tr",
+        "B": "Anti-Ri",
+        "C": "Anti-SOX1",
+        "D": "Anti-Yo"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-20",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-SOX1. SOX1 es un marcador asociado al LEMS paraneoplásico.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué anticuerpo se asocia a miastenia gravis y timoma?",
+      "options": {
+        "A": "Anti-recoverina",
+        "B": "Anti-MAG",
+        "C": "Anti-titina",
+        "D": "Anti-Tr"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-21",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-titina. Titina es una proteína del músculo estriado.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué anticuerpo reconoce MAP1B?",
+      "options": {
+        "A": "ANNA-1",
+        "B": "PCA-2",
+        "C": "PCA-1",
+        "D": "ANNA-2"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-22",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PCA-2. PCA-2 corresponde a MAP1B.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué anticuerpo produce tinción moteada gruesa del citoplasma de Purkinje?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-SOX1",
+        "C": "Anti-Ri",
+        "D": "Anti-Hu"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-23",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Yo. Yo marca el citoplasma de Purkinje.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué anticuerpo presenta tinción nuclear del estrato granular y positividad de plexos mientéricos?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-Hu",
+        "C": "Anti-Ri",
+        "D": "Anti-Tr"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-24",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Hu. Hu es positivo en plexos mientéricos; Ri es negativo según la tabla.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué anticuerpo presenta tinción nuclear del estrato granular con plexos mientéricos negativos?",
+      "options": {
+        "A": "Anti-Ri",
+        "B": "Anti-Yo",
+        "C": "Anti-Tr",
+        "D": "Anti-Hu"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-25",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Ri. Este rasgo permite distinguir Ri de Hu.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué anticuerpo tiñe el citoplasma de oligodendrocitos y produce un patrón arenoso cerebeloso?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-SOX1",
+        "C": "Anti-Ri",
+        "D": "Anti-CV2/CRMP5"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-26",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-CV2/CRMP5. La tinción oligodendroglial caracteriza CRMP5 en la tabla.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué anticuerpo intracelular no onconeuronal se asocia a persona rígida y ataxia cerebelosa?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-GAD",
+        "C": "Anti-anfifisina",
+        "D": "Anti-Yo"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-27",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GAD. GAD figura en el grupo intracelular no onconeuronal.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué hallazgo apoya la relevancia neurológica de anti-GAD según el documento?",
+      "options": {
+        "A": "Positividad de plexos mientéricos",
+        "B": "Reactividad frente a DNER",
+        "C": "Síntesis intratecal",
+        "D": "Reactividad frente a canales P/Q"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-28",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Síntesis intratecal. La tabla destaca síntesis intratecal y niveles altos.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué anticuerpo se asocia a meningoencefalomielitis y edema de disco óptico?",
+      "options": {
+        "A": "Anti-MAG",
+        "B": "Anti-LGI1",
+        "C": "Anti-CASPR2",
+        "D": "Anti-GFAP"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-29",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GFAP. GFAP caracteriza la astropatía descrita en la tabla.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué muestra destaca el documento para estudiar anti-GFAP?",
+      "options": {
+        "A": "LCR",
+        "B": "Orina",
+        "C": "Plasma exclusivamente",
+        "D": "Saliva"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-30",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LCR. La tabla señala líquido cefalorraquídeo (LCR).",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué anticuerpo reconoce la subunidad GluN1?",
+      "options": {
+        "A": "Anti-AMPAR",
+        "B": "Anti-GlyR",
+        "C": "Anti-GABABR",
+        "D": "Anti-NMDAR"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-31",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-NMDAR. GluN1 pertenece al receptor NMDA.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué anticuerpo orienta a encefalitis grave con presentación psiquiátrica y teratoma ovárico?",
+      "options": {
+        "A": "Anti-MAG",
+        "B": "Anti-CASPR2",
+        "C": "Anti-NMDAR",
+        "D": "Anti-LGI1"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-32",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-NMDAR. Es la asociación clásica destacada para NMDAR.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué muestra prioriza la tabla para anti-NMDAR?",
+      "options": {
+        "A": "Orina",
+        "B": "Suero exclusivamente",
+        "C": "LCR",
+        "D": "Saliva"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-33",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LCR. El documento destaca LCR para NMDAR.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué anticuerpo se asocia a encefalitis límbica con convulsiones y CPCP, dirigido a un receptor metabotrópico inhibidor?",
+      "options": {
+        "A": "Anti-GABABR",
+        "B": "Anti-AMPAR",
+        "C": "Anti-GABAAR",
+        "D": "Anti-NMDAR"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-34",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GABABR. GABAB es metabotrópico y se asocia a CPCP.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué receptor GABA es ionotrópico?",
+      "options": {
+        "A": "mGluR5",
+        "B": "GABAB",
+        "C": "mGluR1",
+        "D": "GABAA"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-35",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GABAA. GABAA es de acción rápida, a diferencia de GABAB.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué anticuerpo destaca en estatus epiléptico y convulsiones refractarias?",
+      "options": {
+        "A": "Anti-GABAAR",
+        "B": "Anti-IgLON5",
+        "C": "Anti-MAG",
+        "D": "Anti-Tr"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-36",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GABAAR. La tabla destaca crisis refractarias para GABAAR.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué anticuerpo se asocia a encefalitis límbica y psicosis, con tumores de pulmón, mama o timoma maligno?",
+      "options": {
+        "A": "Anti-AMPAR",
+        "B": "Anti-Tr",
+        "C": "Anti-IgLON5",
+        "D": "Anti-MAG"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-37",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-AMPAR. AMPAR presenta este perfil clínico y tumoral.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué anticuerpo orienta a encefalitis límbica con hiponatremia?",
+      "options": {
+        "A": "Anti-CASPR2",
+        "B": "Anti-Tr",
+        "C": "Anti-GFAP",
+        "D": "Anti-LGI1"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-38",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-LGI1. La hiponatremia es característica de LGI1.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué anticuerpo se asocia al síndrome de Morvan?",
+      "options": {
+        "A": "Anti-AMPAR",
+        "B": "Anti-NMDAR",
+        "C": "Anti-LGI1",
+        "D": "Anti-CASPR2"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-39",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-CASPR2. CASPR2 se asocia a Morvan y neuromiotonía.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué anticuerpo orienta a neuromiotonía en un paciente con timoma?",
+      "options": {
+        "A": "Anti-Yo",
+        "B": "Anti-CASPR2",
+        "C": "Anti-LGI1",
+        "D": "Anti-GABABR"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-40",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-CASPR2. CASPR2 combina neuromiotonía y asociación con timoma.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué pareja reconoce proteínas asociadas a canales de potasio dependientes de voltaje?",
+      "options": {
+        "A": "Hu y Ri",
+        "B": "Yo y Tr",
+        "C": "NMDAR y AMPAR",
+        "D": "LGI1 y CASPR2"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-41",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LGI1 y CASPR2. LGI1 y CASPR2 son proteínas asociadas a VGKC.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué anticuerpo se asocia a hiperexcitabilidad central y síntomas gastrointestinales?",
+      "options": {
+        "A": "Anti-DPPX",
+        "B": "Anti-IgLON5",
+        "C": "Anti-GFAP",
+        "D": "Anti-LGI1"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-42",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-DPPX. DPPX se vincula a síntomas digestivos e hiperexcitabilidad.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 43,
+      "stem": "¿Con qué canal se relaciona DPPX en la tabla?",
+      "options": {
+        "A": "Receptor GABAA",
+        "B": "Canal de calcio P/Q",
+        "C": "Receptor NMDA",
+        "D": "Kv4.2"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-43",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Kv4.2. DPPX es una subunidad reguladora asociada a Kv4.2.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué anticuerpo se asocia a parasomnia y taupatía?",
+      "options": {
+        "A": "Anti-LGI1",
+        "B": "Anti-CASPR2",
+        "C": "Anti-IgLON5",
+        "D": "Anti-DPPX"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-44",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-IgLON5. IgLON5 destaca por el trastorno del sueño.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué tipo de proteína es IgLON5?",
+      "options": {
+        "A": "Proteína de mielina",
+        "B": "Proteína de adhesión neuronal",
+        "C": "Canal de calcio",
+        "D": "Proteína de unión al ARN"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-45",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteína de adhesión neuronal. Pertenece a la superfamilia de inmunoglobulinas.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué anticuerpo se asocia al síndrome de Ophelia?",
+      "options": {
+        "A": "Anti-mGluR5",
+        "B": "Anti-Yo",
+        "C": "Anti-mGluR1",
+        "D": "Anti-Tr"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-46",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-mGluR5. mGluR5 se vincula a encefalitis y Hodgkin.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué anticuerpo contra un receptor metabotrópico de glutamato se asocia a degeneración cerebelosa y Hodgkin, y no al síndrome de Ophelia?",
+      "options": {
+        "A": "Anti-GABABR",
+        "B": "Anti-NMDAR",
+        "C": "Anti-mGluR1",
+        "D": "Anti-mGluR5"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-47",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-mGluR1. mGluR1 se asocia a ataxia cerebelosa; mGluR5 a Ophelia.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué anticuerpo destaca en PERM (encefalomielitis progresiva con rigidez y mioclonías)?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-MAG",
+        "C": "Anti-GlyR",
+        "D": "Anti-Yo"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-48",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GlyR. GlyR reconoce el receptor de glicina alfa 1.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué anticuerpo reconoce la subunidad alfa 1 del receptor de glicina?",
+      "options": {
+        "A": "Anti-AMPAR",
+        "B": "Anti-GlyR",
+        "C": "Anti-GABABR",
+        "D": "Anti-GABAAR"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-49",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GlyR. GlyR es la diana indicada para PERM.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué canales son la diana clásica en LEMS?",
+      "options": {
+        "A": "Canales de calcio P/Q",
+        "B": "Receptores NMDA",
+        "C": "Canales de potasio Kv4.2",
+        "D": "Receptores AMPA"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-50",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Canales de calcio P/Q. Los VGCC P/Q se asocian a Lambert-Eaton.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué técnica recoge la tabla para la detección de anti-VGCC?",
+      "options": {
+        "A": "Blot exclusivamente",
+        "B": "Citometría de linfocitos",
+        "C": "ELISPOT",
+        "D": "RIA"
+      },
+      "correct": "D",
+      "id": "nooficial-anticuerpos_neuronales-51",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RIA. La técnica indicada es radioinmunoanálisis (RIA).",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué anticuerpo se asocia a neuropatía paraproteinémica con gammapatía monoclonal IgM?",
+      "options": {
+        "A": "Anti-MAG",
+        "B": "Anti-MOG",
+        "C": "Anti-AQP4",
+        "D": "Anti-GFAP"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-52",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-MAG. MAG se vincula a neuropatía asociada a IgM monoclonal.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué isotipo predomina entre los anti-MAG clínicamente relevantes?",
+      "options": {
+        "A": "IgA",
+        "B": "IgM",
+        "C": "IgD",
+        "D": "IgE"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-53",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM. La tabla destaca IgM.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué anticuerpo se asocia a neuromielitis óptica y mielitis transversa longitudinalmente extensa?",
+      "options": {
+        "A": "Anti-MAG",
+        "B": "Anti-GAD",
+        "C": "Anti-AQP4",
+        "D": "Anti-Yo"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-54",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-AQP4. AQP4 se asocia a NMOSD y mielitis extensa.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué anticuerpo reconoce la glicoproteína de la mielina de oligodendrocitos y se asocia a ADEM?",
+      "options": {
+        "A": "Anti-MOG",
+        "B": "Anti-AQP4",
+        "C": "Anti-MAG",
+        "D": "Anti-GFAP"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-55",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-MOG. MOG se asocia a encefalomielitis aguda diseminada (ADEM).",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué muestra señala la tabla para AQP4 y MOG?",
+      "options": {
+        "A": "Saliva",
+        "B": "Suero",
+        "C": "Orina",
+        "D": "LCR exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-56",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Suero. Ambos figuran con suero como muestra.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué pareja pertenece al grupo de anticuerpos de superficie neuronal según la tabla?",
+      "options": {
+        "A": "NMDAR y AMPAR",
+        "B": "Hu y Ri",
+        "C": "Yo y Ma2",
+        "D": "GAD y AK5"
+      },
+      "correct": "A",
+      "id": "nooficial-anticuerpos_neuronales-57",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NMDAR y AMPAR. Los receptores NMDA y AMPA son dianas de superficie.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué pareja pertenece al grupo intracelular onconeuronal?",
+      "options": {
+        "A": "NMDAR y AMPAR",
+        "B": "Hu y Yo",
+        "C": "LGI1 y CASPR2",
+        "D": "GAD y GFAP"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-58",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hu y Yo. Hu y Yo se clasifican como onconeuronales intracelulares.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué pareja pertenece al grupo intracelular no onconeuronal del documento?",
+      "options": {
+        "A": "Yo y Ma2",
+        "B": "GAD y GFAP",
+        "C": "LGI1 y CASPR2",
+        "D": "Hu y Ri"
+      },
+      "correct": "B",
+      "id": "nooficial-anticuerpos_neuronales-59",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GAD y GFAP. GAD y GFAP aparecen en ese grupo en la tabla.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué combinación anticuerpo-síndrome-tumor es correcta?",
+      "options": {
+        "A": "Ri - retinopatía - CPCP",
+        "B": "Yo - Morvan - timoma",
+        "C": "Tr - degeneración cerebelosa - Hodgkin",
+        "D": "Ma2 - LEMS - cáncer de mama"
+      },
+      "correct": "C",
+      "id": "nooficial-anticuerpos_neuronales-60",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Tr - degeneración cerebelosa - Hodgkin. Tr/DNER, degeneración cerebelosa y Hodgkin forman una asociación característica.",
+      "subtopic": "Anticuerpos neuronales y onconeuronales"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Fuente: Ac neuronales.pdf, páginas 2–6."
+}

@@ -67,7 +67,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-4",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 5,
@@ -101,7 +101,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-6",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 7,
@@ -118,7 +118,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-7",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 8,
@@ -203,7 +203,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-12",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 13,
@@ -220,7 +220,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-13",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 14,
@@ -237,7 +237,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-14",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 15,
@@ -254,7 +254,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-15",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 16,
@@ -271,7 +271,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-16",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 17,
@@ -305,7 +305,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-18",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 19,
@@ -322,7 +322,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-19",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 20,
@@ -339,7 +339,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-20",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 21,
@@ -356,7 +356,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-21",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 22,
@@ -373,7 +373,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-22",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 23,
@@ -390,7 +390,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-23",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 24,
@@ -424,7 +424,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-25",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 26,
@@ -543,7 +543,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-32",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 33,
@@ -560,7 +560,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-33",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 34,
@@ -594,7 +594,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-35",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 36,
@@ -628,7 +628,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-37",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 38,
@@ -696,7 +696,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-41",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 42,
@@ -730,7 +730,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-43",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 44,
@@ -883,7 +883,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-52",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 53,
@@ -900,7 +900,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-53",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 54,
@@ -917,7 +917,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-54",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 55,
@@ -1121,7 +1121,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-66",
-      "topic": "Trasplante"
+      "topic": "Histocompatibilidad y Trasplante"
     },
     {
       "number": 67,
@@ -1138,7 +1138,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-67",
-      "topic": "Trasplante"
+      "topic": "Histocompatibilidad y Trasplante"
     },
     {
       "number": 68,
@@ -1155,7 +1155,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-68",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 69,
@@ -1206,7 +1206,7 @@
       "reserve": false,
       "annulled": false,
       "id": "sas2023-71",
-      "topic": "Trasplante"
+      "topic": "Histocompatibilidad y Trasplante"
     },
     {
       "number": 72,
@@ -1715,7 +1715,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-101"
+      "id": "sas2023-101",
+      "topic": null
     },
     {
       "number": 102,
@@ -1731,7 +1732,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-102"
+      "id": "sas2023-102",
+      "topic": null
     },
     {
       "number": 103,
@@ -1747,7 +1749,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-103"
+      "id": "sas2023-103",
+      "topic": null
     },
     {
       "number": 104,
@@ -1763,7 +1766,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-104"
+      "id": "sas2023-104",
+      "topic": null
     },
     {
       "number": 105,
@@ -1779,7 +1783,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-105"
+      "id": "sas2023-105",
+      "topic": null
     },
     {
       "number": 106,
@@ -1795,7 +1800,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-106"
+      "id": "sas2023-106",
+      "topic": null
     },
     {
       "number": 107,
@@ -1811,7 +1817,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-107"
+      "id": "sas2023-107",
+      "topic": null
     },
     {
       "number": 108,
@@ -1827,7 +1834,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-108"
+      "id": "sas2023-108",
+      "topic": null
     },
     {
       "number": 109,
@@ -1843,7 +1851,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-109"
+      "id": "sas2023-109",
+      "topic": null
     },
     {
       "number": 110,
@@ -1859,7 +1868,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-110"
+      "id": "sas2023-110",
+      "topic": null
     },
     {
       "number": 111,
@@ -1875,7 +1885,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-111"
+      "id": "sas2023-111",
+      "topic": null
     },
     {
       "number": 112,
@@ -1891,7 +1902,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-112"
+      "id": "sas2023-112",
+      "topic": null
     },
     {
       "number": 113,
@@ -1907,7 +1919,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-113"
+      "id": "sas2023-113",
+      "topic": null
     },
     {
       "number": 114,
@@ -1923,7 +1936,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-114"
+      "id": "sas2023-114",
+      "topic": null
     },
     {
       "number": 115,
@@ -1939,7 +1953,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-115"
+      "id": "sas2023-115",
+      "topic": null
     },
     {
       "number": 116,
@@ -1955,7 +1970,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-116"
+      "id": "sas2023-116",
+      "topic": null
     },
     {
       "number": 117,
@@ -1971,7 +1987,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-117"
+      "id": "sas2023-117",
+      "topic": null
     },
     {
       "number": 118,
@@ -1987,7 +2004,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-118"
+      "id": "sas2023-118",
+      "topic": null
     },
     {
       "number": 119,
@@ -2003,7 +2021,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-119"
+      "id": "sas2023-119",
+      "topic": null
     },
     {
       "number": 120,
@@ -2019,7 +2038,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-120"
+      "id": "sas2023-120",
+      "topic": null
     },
     {
       "number": 121,
@@ -2035,7 +2055,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-121"
+      "id": "sas2023-121",
+      "topic": null
     },
     {
       "number": 122,
@@ -2051,7 +2072,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-122"
+      "id": "sas2023-122",
+      "topic": null
     },
     {
       "number": 123,
@@ -2067,7 +2089,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-123"
+      "id": "sas2023-123",
+      "topic": null
     },
     {
       "number": 124,
@@ -2083,7 +2106,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-124"
+      "id": "sas2023-124",
+      "topic": null
     },
     {
       "number": 125,
@@ -2099,7 +2123,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-125"
+      "id": "sas2023-125",
+      "topic": null
     },
     {
       "number": 126,
@@ -2115,7 +2140,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-126"
+      "id": "sas2023-126",
+      "topic": null
     },
     {
       "number": 127,
@@ -2131,7 +2157,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-127"
+      "id": "sas2023-127",
+      "topic": null
     },
     {
       "number": 128,
@@ -2147,7 +2174,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-128"
+      "id": "sas2023-128",
+      "topic": null
     },
     {
       "number": 129,
@@ -2163,7 +2191,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-129"
+      "id": "sas2023-129",
+      "topic": null
     },
     {
       "number": 130,
@@ -2179,7 +2208,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-130"
+      "id": "sas2023-130",
+      "topic": null
     },
     {
       "number": 131,
@@ -2195,7 +2225,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-131"
+      "id": "sas2023-131",
+      "topic": null
     },
     {
       "number": 132,
@@ -2211,7 +2242,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-132"
+      "id": "sas2023-132",
+      "topic": null
     },
     {
       "number": 133,
@@ -2227,7 +2259,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-133"
+      "id": "sas2023-133",
+      "topic": null
     },
     {
       "number": 134,
@@ -2243,7 +2276,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-134"
+      "id": "sas2023-134",
+      "topic": null
     },
     {
       "number": 135,
@@ -2259,7 +2293,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-135"
+      "id": "sas2023-135",
+      "topic": null
     },
     {
       "number": 136,
@@ -2275,7 +2310,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-136"
+      "id": "sas2023-136",
+      "topic": null
     },
     {
       "number": 137,
@@ -2291,7 +2327,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-137"
+      "id": "sas2023-137",
+      "topic": null
     },
     {
       "number": 138,
@@ -2307,7 +2344,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-138"
+      "id": "sas2023-138",
+      "topic": null
     },
     {
       "number": 139,
@@ -2323,7 +2361,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-139"
+      "id": "sas2023-139",
+      "topic": null
     },
     {
       "number": 140,
@@ -2339,7 +2378,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-140"
+      "id": "sas2023-140",
+      "topic": null
     },
     {
       "number": 141,
@@ -2355,7 +2395,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-141"
+      "id": "sas2023-141",
+      "topic": null
     },
     {
       "number": 142,
@@ -2371,7 +2412,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-142"
+      "id": "sas2023-142",
+      "topic": null
     },
     {
       "number": 143,
@@ -2387,7 +2429,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-143"
+      "id": "sas2023-143",
+      "topic": null
     },
     {
       "number": 144,
@@ -2403,7 +2446,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-144"
+      "id": "sas2023-144",
+      "topic": null
     },
     {
       "number": 145,
@@ -2419,7 +2463,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-145"
+      "id": "sas2023-145",
+      "topic": null
     },
     {
       "number": 146,
@@ -2435,7 +2480,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-146"
+      "id": "sas2023-146",
+      "topic": null
     },
     {
       "number": 147,
@@ -2451,7 +2497,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-147"
+      "id": "sas2023-147",
+      "topic": null
     },
     {
       "number": 148,
@@ -2467,7 +2514,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-148"
+      "id": "sas2023-148",
+      "topic": null
     },
     {
       "number": 149,
@@ -2483,7 +2531,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-149"
+      "id": "sas2023-149",
+      "topic": null
     },
     {
       "number": 150,
@@ -2499,7 +2548,8 @@
       "type": "clinical",
       "reserve": false,
       "annulled": false,
-      "id": "sas2023-150"
+      "id": "sas2023-150",
+      "topic": null
     },
     {
       "number": 151,
@@ -2516,7 +2566,7 @@
       "reserve": true,
       "annulled": false,
       "id": "sas2023-151",
-      "topic": "Común"
+      "topic": "Inmunología básica"
     },
     {
       "number": 152,

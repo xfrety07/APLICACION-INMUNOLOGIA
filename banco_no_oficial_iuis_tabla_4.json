@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 4 · Enfermedades de disregulación inmunitaria",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para ALPS-caspasa 8 (CASP8)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para CASP8.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué gen se asocia a IPEX?",
+      "options": {
+        "A": "FOXP3",
+        "B": "IL2RA",
+        "C": "IL2RB",
+        "D": "CTLA4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FOXP3. FOXP3: Disfunción de Treg con enteropatía y diabetes precoz. Herencia XL.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué gen se asocia a FHL2?",
+      "options": {
+        "A": "STX11",
+        "B": "UNC13D",
+        "C": "STXBP2",
+        "D": "PRF1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PRF1. PRF1: Defecto de citotoxicidad por perforina. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué gen se asocia a Hermansky-Pudlak tipo 2?",
+      "options": {
+        "A": "AP3D1",
+        "B": "LYST",
+        "C": "RAB27A",
+        "D": "AP3B1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AP3B1. AP3B1: Fibrosis pulmonar, sangrado y neutropenia. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué hallazgo se asocia a IL2RA?",
+      "options": {
+        "A": "Apoptosis mediada por FAS defectuosa",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Ausencia de células CD4+ CD25+",
+        "D": "Disminución de IL-2R beta"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de células CD4+ CD25+. Deficiencia de CD25: Ausencia de células CD4+ CD25+.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué gen se asocia a XLP2?",
+      "options": {
+        "A": "MAGT1",
+        "B": "CTPS1",
+        "C": "SH2D1A",
+        "D": "XIAP"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XIAP. XIAP: HLH y enfermedad inflamatoria intestinal. Herencia XL.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué hallazgo se asocia a XIAP?",
+      "options": {
+        "A": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "B": "HLH y enfermedad inflamatoria intestinal",
+        "C": "Deficiencia de SAP",
+        "D": "Proliferación linfocitaria reducida"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLH y enfermedad inflamatoria intestinal. XLP2: HLH y enfermedad inflamatoria intestinal.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué gen se asocia a Hermansky-Pudlak tipo 10?",
+      "options": {
+        "A": "RAB27A",
+        "B": "AP3D1",
+        "C": "AP3B1",
+        "D": "LYST"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AP3D1. AP3D1: Convulsiones, hipoacusia y albinismo. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para IPEX (FOXP3)?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La tabla 4 indica XL para FOXP3.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para ALPS-FAS (FAS)?",
+      "options": {
+        "A": "XL",
+        "B": "AD o AR",
+        "C": "Mitocondrial",
+        "D": "Digénica"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD o AR. La tabla 4 indica AD o AR para FAS.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué hallazgo se asocia a STAT3?",
+      "options": {
+        "A": "Aumento de señalización STAT3",
+        "B": "Apoptosis mediada por FAS defectuosa",
+        "C": "Proliferación linfocitaria reducida",
+        "D": "Expresión reducida de NKG2D y defecto de glucosilación"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de señalización STAT3. Linfoproliferación y autoinmunidad multiorgánica por hiperactividad de STAT3: Aumento de señalización STAT3.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de LRBA (LRBA)?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para LRBA.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué hallazgo se asocia a AP3B1?",
+      "options": {
+        "A": "Convulsiones, hipoacusia y albinismo",
+        "B": "Disfunción de Treg con enteropatía y diabetes precoz",
+        "C": "Fibrosis pulmonar, sangrado y neutropenia",
+        "D": "Lisosomas gigantes y albinismo parcial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fibrosis pulmonar, sangrado y neutropenia. Hermansky-Pudlak tipo 2: Fibrosis pulmonar, sangrado y neutropenia.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué gen se asocia a Griscelli tipo 2?",
+      "options": {
+        "A": "AP3D1",
+        "B": "AP3B1",
+        "C": "LYST",
+        "D": "RAB27A"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAB27A. RAB27A: Albinismo parcial y HLH. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué gen se asocia a FHL3?",
+      "options": {
+        "A": "PRF1",
+        "B": "STX11",
+        "C": "UNC13D",
+        "D": "STXBP2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "UNC13D. UNC13D: Deficiencia de Munc13-4. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué gen se asocia a XMEN?",
+      "options": {
+        "A": "CTPS1",
+        "B": "MAGT1",
+        "C": "XIAP",
+        "D": "SH2D1A"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MAGT1. MAGT1: Expresión reducida de NKG2D y defecto de glucosilación. Herencia XL.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para XMEN (MAGT1)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La tabla 4 indica XL para MAGT1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué gen se asocia a Deficiencia de la cadena alfa del receptor de IL-10?",
+      "options": {
+        "A": "IL10RB",
+        "B": "IL10",
+        "C": "RIPK1",
+        "D": "IL10RA"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL10RA. IL10RA: Falta de respuesta a IL-10. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué hallazgo se asocia a CTPS1?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Apoptosis mediada por FAS defectuosa",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Expresión reducida de NKG2D y defecto de glucosilación"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proliferación linfocitaria reducida. Deficiencia de CTPS1: Proliferación linfocitaria reducida.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Haploinsuficiencia de CTLA-4 (CTLA4)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La tabla 4 indica AD para CTLA4.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Linfoproliferación y autoinmunidad multiorgánica por hiperactividad de STAT3 (STAT3)?",
+      "options": {
+        "A": "AR",
+        "B": "AD GOF",
+        "C": "XL",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF. La tabla 4 indica AD GOF para STAT3.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué gen se asocia a Deficiencia de CD25?",
+      "options": {
+        "A": "FOXP3",
+        "B": "LRBA",
+        "C": "IL2RB",
+        "D": "IL2RA"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL2RA. IL2RA: Ausencia de células CD4+ CD25+. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué gen se asocia a FHL4?",
+      "options": {
+        "A": "STX11",
+        "B": "PRF1",
+        "C": "UNC13D",
+        "D": "STXBP2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STX11. STX11: Deficiencia de sintaxina 11. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué gen se asocia a ALPS-FAS?",
+      "options": {
+        "A": "CASP8",
+        "B": "FASLG",
+        "C": "FAS",
+        "D": "CASP10"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FAS. FAS: Apoptosis mediada por FAS defectuosa. Herencia AD o AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué hallazgo se asocia a MAGT1?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Defecto apoptótico de células B",
+        "C": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "D": "Apoptosis mediada por FAS defectuosa"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Expresión reducida de NKG2D y defecto de glucosilación. XMEN: Expresión reducida de NKG2D y defecto de glucosilación.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué gen se asocia a Deficiencia de CD122?",
+      "options": {
+        "A": "FOXP3",
+        "B": "IL2RB",
+        "C": "IL2RA",
+        "D": "LRBA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL2RB. IL2RB: Disminución de IL-2R beta. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué gen se asocia a Deficiencia de la cadena beta del receptor de IL-10?",
+      "options": {
+        "A": "RIPK1",
+        "B": "IL10RB",
+        "C": "IL10",
+        "D": "IL10RA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL10RB. IL10RB: Falta de respuesta a IL-10. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para XLP2 (XIAP)?",
+      "options": {
+        "A": "AD",
+        "B": "XL",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La tabla 4 indica XL para XIAP.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para FHL5 (STXBP2)?",
+      "options": {
+        "A": "AR o AD",
+        "B": "XL",
+        "C": "Digénica",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR o AD. La tabla 4 indica AR o AD para STXBP2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para XLP1 (SH2D1A)?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La tabla 4 indica XL para SH2D1A.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué hallazgo se asocia a AP3D1?",
+      "options": {
+        "A": "Disfunción de Treg con enteropatía y diabetes precoz",
+        "B": "Convulsiones, hipoacusia y albinismo",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Fibrosis pulmonar, sangrado y neutropenia"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Convulsiones, hipoacusia y albinismo. Hermansky-Pudlak tipo 10: Convulsiones, hipoacusia y albinismo.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué gen se asocia a Chediak-Higashi?",
+      "options": {
+        "A": "RAB27A",
+        "B": "AP3B1",
+        "C": "AP3D1",
+        "D": "LYST"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LYST. LYST: Lisosomas gigantes y albinismo parcial. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué gen se asocia a ALPS-caspasa 8?",
+      "options": {
+        "A": "FASLG",
+        "B": "FAS",
+        "C": "CASP8",
+        "D": "CASP10"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CASP8. CASP8: Defecto de apoptosis y activación linfocitaria. Herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué hallazgo se asocia a LYST?",
+      "options": {
+        "A": "Convulsiones, hipoacusia y albinismo",
+        "B": "Fibrosis pulmonar, sangrado y neutropenia",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Disfunción de Treg con enteropatía y diabetes precoz"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Lisosomas gigantes y albinismo parcial. Chediak-Higashi: Lisosomas gigantes y albinismo parcial.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué hallazgo se asocia a FAS?",
+      "options": {
+        "A": "Lisosomas gigantes y albinismo parcial",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Proliferación linfocitaria reducida",
+        "D": "Apoptosis mediada por FAS defectuosa"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apoptosis mediada por FAS defectuosa. ALPS-FAS: Apoptosis mediada por FAS defectuosa.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué gen se asocia a FHL5?",
+      "options": {
+        "A": "STXBP2",
+        "B": "STX11",
+        "C": "PRF1",
+        "D": "UNC13D"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STXBP2. STXBP2: Deficiencia de Munc18-2. Herencia AR o AD.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué gen se asocia a XLP1?",
+      "options": {
+        "A": "XIAP",
+        "B": "SH2D1A",
+        "C": "MAGT1",
+        "D": "CTPS1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SH2D1A. SH2D1A: Deficiencia de SAP. Herencia XL.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué hallazgo se asocia a FOXP3?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Lisosomas gigantes y albinismo parcial",
+        "C": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "D": "Disfunción de Treg con enteropatía y diabetes precoz"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Disfunción de Treg con enteropatía y diabetes precoz. IPEX: Disfunción de Treg con enteropatía y diabetes precoz.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen se asocia a Haploinsuficiencia de CTLA-4?",
+      "options": {
+        "A": "FOXP3",
+        "B": "CTLA4",
+        "C": "DEF6",
+        "D": "LRBA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CTLA4. CTLA4: Disfunción de Treg y citopenias autoinmunes. Herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué gen se asocia a ALPS-caspasa 10?",
+      "options": {
+        "A": "FAS",
+        "B": "FASLG",
+        "C": "CASP10",
+        "D": "CASP8"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CASP10. CASP10: Apoptosis linfocitaria defectuosa. Herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué población está ausente en XLP1?",
+      "options": {
+        "A": "Todos los CD4",
+        "B": "Todos los NK",
+        "C": "Todos los B",
+        "D": "iNKT"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "iNKT. La deficiencia de SAP se asocia a ausencia de iNKT.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué defecto presenta lisosomas gigantes?",
+      "options": {
+        "A": "RAB27A",
+        "B": "LYST",
+        "C": "AP3D1",
+        "D": "AP3B1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LYST. Es el rasgo diferencial de Chediak-Higashi.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué hallazgo se asocia a ELF4?",
+      "options": {
+        "A": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "B": "Lisosomas gigantes y albinismo parcial",
+        "C": "Macrófagos hiperinflamatorios",
+        "D": "Proliferación linfocitaria reducida"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Macrófagos hiperinflamatorios. Autoinflamación mucosa con úlceras y EII precoz ligada al X: Macrófagos hiperinflamatorios.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué población aumenta típicamente en ALPS-FAS?",
+      "options": {
+        "A": "NK CD56bright",
+        "B": "B CD19+ CD27+",
+        "C": "TCR alfa-beta+ CD4- CD8-",
+        "D": "TCR gamma-delta+ CD4+"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TCR alfa-beta+ CD4- CD8-. La expansión de T alfa-beta doble negativos caracteriza ALPS.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué defecto de FHL se asocia a Munc13-4?",
+      "options": {
+        "A": "UNC13D",
+        "B": "STXBP2",
+        "C": "PRF1",
+        "D": "STX11"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "UNC13D. UNC13D codifica Munc13-4.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué hallazgo se asocia a SLC7A7?",
+      "options": {
+        "A": "Respuesta hiperinflamatoria de macrófagos",
+        "B": "Defecto de citotoxicidad por perforina",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Disfunción de Treg con enteropatía y diabetes precoz"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Respuesta hiperinflamatoria de macrófagos. Intolerancia a proteínas con lisinuria: Respuesta hiperinflamatoria de macrófagos.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué hallazgo se asocia a FADD?",
+      "options": {
+        "A": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "B": "Proliferación linfocitaria reducida",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Apoptosis linfocitaria defectuosa"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apoptosis linfocitaria defectuosa. Hiposplenismo funcional con episodios de encefalopatía: Apoptosis linfocitaria defectuosa.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué hallazgo se asocia a LRBA?",
+      "options": {
+        "A": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "B": "Reducción de CTLA-4 y enteropatía",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Disfunción de Treg con enteropatía y diabetes precoz"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Reducción de CTLA-4 y enteropatía. Deficiencia de LRBA: Reducción de CTLA-4 y enteropatía.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué hallazgo se asocia a FAAP24?",
+      "options": {
+        "A": "Fallo de eliminación de células B autólogas transformadas por EBV",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Disfunción de Treg con enteropatía y diabetes precoz",
+        "D": "Lisosomas gigantes y albinismo parcial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fallo de eliminación de células B autólogas transformadas por EBV. Linfoproliferación por EBV con función NK normal: Fallo de eliminación de células B autólogas transformadas por EBV.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué hallazgo se asocia a PDCD1?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Ausencia de PD-1 en células del paciente",
+        "D": "Lisosomas gigantes y albinismo parcial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de PD-1 en células del paciente. Deficiencia de PD-1: Ausencia de PD-1 en células del paciente.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 51,
+      "stem": "¿En qué subtipo de ALPS no se eleva típicamente el FasL soluble?",
+      "options": {
+        "A": "ALPS-FASLG",
+        "B": "ALPS-FAS",
+        "C": "ALPS-FAS con FasL elevado",
+        "D": "ALPS por aumento de FasL soluble"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPS-FASLG. La tabla distingue FASLG de FAS por FasL soluble.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué inmunoglobulinas pueden estar elevadas en IPEX?",
+      "options": {
+        "A": "Ninguna de ellas",
+        "B": "Solo IgD",
+        "C": "IgE e IgA",
+        "D": "Solo IgM"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgE e IgA. La tabla recoge IgE e IgA elevadas.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué hallazgo se asocia a TNFRSF9?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Linfoproliferación por EBV"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfoproliferación por EBV. Deficiencia de CD137 (4-1BB): Linfoproliferación por EBV.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué hallazgo se asocia a RASGRP1?",
+      "options": {
+        "A": "Lisosomas gigantes y albinismo parcial",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Defecto de activación, proliferación y motilidad",
+        "D": "Proliferación linfocitaria reducida"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Defecto de activación, proliferación y motilidad. Deficiencia de RASGRP1: Defecto de activación, proliferación y motilidad.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué hallazgo se asocia a IL10?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Ausencia de secreción funcional de IL-10",
+        "D": "Lisosomas gigantes y albinismo parcial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de secreción funcional de IL-10. Deficiencia de IL-10: Ausencia de secreción funcional de IL-10.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué hallazgo se asocia a CARMIL2?",
+      "options": {
+        "A": "Lisosomas gigantes y albinismo parcial",
+        "B": "Defecto de función inducida por CD28",
+        "C": "Proliferación linfocitaria reducida",
+        "D": "Expresión reducida de NKG2D y defecto de glucosilación"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Defecto de función inducida por CD28. Deficiencia de RLTPR: Defecto de función inducida por CD28.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué hallazgo se asocia a BACH2?",
+      "options": {
+        "A": "Lisosomas gigantes y albinismo parcial",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Deficiencia de BACH2",
+        "D": "Proliferación linfocitaria reducida"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiencia de BACH2. Colitis linfocítica por haploinsuficiencia de un factor de transcripción: Deficiencia de BACH2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué marcador sérico aumenta en ALPS-FAS?",
+      "options": {
+        "A": "Alfa-fetoproteína",
+        "B": "Vitamina B12",
+        "C": "C4 exclusivamente",
+        "D": "IgE exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Vitamina B12. La tabla recoge B12, IL-10 y FasL elevados.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué gen de FHL codifica perforina?",
+      "options": {
+        "A": "UNC13D",
+        "B": "PRF1",
+        "C": "STX11",
+        "D": "STXBP2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PRF1. PRF1 codifica perforina.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué hallazgo se asocia a DEF6?",
+      "options": {
+        "A": "Alteración de función Treg",
+        "B": "Lisosomas gigantes y albinismo parcial",
+        "C": "Proliferación linfocitaria reducida",
+        "D": "Expresión reducida de NKG2D y defecto de glucosilación"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteración de función Treg. Deficiencia de DEF6: Alteración de función Treg.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué hallazgo se asocia a PRKCD?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Lisosomas gigantes y albinismo parcial",
+        "C": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "D": "Defecto apoptótico de células B"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Defecto apoptótico de células B. Deficiencia de proteína cinasa C delta: Defecto apoptótico de células B.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué hallazgo se asocia a TET2?",
+      "options": {
+        "A": "Hipermetilación del ADN",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Proliferación linfocitaria reducida"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipermetilación del ADN. Síndrome ALPS-like por deficiencia de TET2: Hipermetilación del ADN.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué defecto de FHL se asocia a Munc18-2?",
+      "options": {
+        "A": "STX11",
+        "B": "STXBP2",
+        "C": "UNC13D",
+        "D": "PRF1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STXBP2. STXBP2 codifica Munc18-2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué defecto se asocia a HLH y colitis en XLP2?",
+      "options": {
+        "A": "PRF1",
+        "B": "SH2D1A",
+        "C": "STX11",
+        "D": "XIAP"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XIAP. XIAP se asocia a HLH y EII.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué hallazgo se asocia a RIPK1?",
+      "options": {
+        "A": "Proliferación linfocitaria reducida",
+        "B": "Expresión reducida de NKG2D y defecto de glucosilación",
+        "C": "Lisosomas gigantes y albinismo parcial",
+        "D": "Reducción de activación MAPK y NF-kappaB"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Reducción de activación MAPK y NF-kappaB. Enteropatía precoz con poliartritis progresiva: Reducción de activación MAPK y NF-kappaB.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de DEF6 (DEF6)?",
+      "options": {
+        "A": "AD",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para DEF6.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de la cadena beta del receptor de IL-10 (IL10RB)?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para IL10RB.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de la cadena alfa del receptor de IL-10 (IL10RA)?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para IL10RA.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Hermansky-Pudlak tipo 2 (AP3B1)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para AP3B1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de PD-1 (PDCD1)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para PDCD1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de CD137 (4-1BB) (TNFRSF9)?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para TNFRSF9.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Intolerancia a proteínas con lisinuria (SLC7A7)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para SLC7A7.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Autoinflamación mucosa con úlceras y EII precoz ligada al X (ELF4)?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La tabla 4 indica XL para ELF4.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Hiposplenismo funcional con episodios de encefalopatía (FADD)?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para FADD.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de RLTPR (CARMIL2)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para CARMIL2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Hermansky-Pudlak tipo 10 (AP3D1)?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para AP3D1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Enteropatía precoz con poliartritis progresiva (RIPK1)?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para RIPK1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Síndrome ALPS-like por deficiencia de TET2 (TET2)?",
+      "options": {
+        "A": "AD",
+        "B": "XL",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para TET2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de RASGRP1 (RASGRP1)?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para RASGRP1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de proteína cinasa C delta (PRKCD)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para PRKCD.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de CTPS1 (CTPS1)?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "XL",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para CTPS1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para HLH con defecto de citotoxicidad NK y CTL (RHOG)?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para RHOG.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Linfoproliferación por EBV con función NK normal (FAAP24)?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para FAAP24.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Colitis linfocítica por haploinsuficiencia de un factor de transcripción (BACH2)?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La tabla 4 indica AD para BACH2.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué patrón de herencia recoge la IUIS para Deficiencia de IL-10 (IL10)?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 4 indica AR para IL10.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué hallazgo se asocia a PLCG1?",
+      "options": {
+        "A": "Aumento de NF-kappaB alternativa",
+        "B": "Aumento de señalización NF-kappaB",
+        "C": "Resistencia a la supresión por Treg",
+        "D": "Pérdida de represión de NLRP1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de señalización NF-kappaB. Enfermedad por hiperactividad de PLC gamma 1: Aumento de señalización NF-kappaB.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué hallazgo se asocia a ARPC5?",
+      "options": {
+        "A": "Actinopatía",
+        "B": "Alteración de autofagia",
+        "C": "Alteración de la vía IRE1 alfa-XBP1",
+        "D": "Alteración de la vía calcio-calcineurina"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Actinopatía. Deficiencia de ARPC5: Actinopatía.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué hallazgo se asocia a DOCK11?",
+      "options": {
+        "A": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27",
+        "B": "EBV diseminado en B y CD8+",
+        "C": "Fallo de maduración de ADAM17",
+        "D": "Remodelación anormal de actina"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Remodelación anormal de actina. Autoinmunidad multiorgánica por alteración de CDC42: Remodelación anormal de actina.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué hallazgo se asocia a NBEAL2?",
+      "options": {
+        "A": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27",
+        "B": "Fallo de maduración de ADAM17",
+        "C": "Disminución de CTLA-4",
+        "D": "Remodelación anormal de actina"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Disminución de CTLA-4. Síndrome de plaquetas grises: Disminución de CTLA-4.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué hallazgo se asocia a IL27RA?",
+      "options": {
+        "A": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27",
+        "B": "Remodelación anormal de actina",
+        "C": "EBV diseminado en B y CD8+",
+        "D": "Fallo de maduración de ADAM17"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27. Infección primaria grave por EBV por defecto del receptor de IL-27: Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué hallazgo se asocia a TNFSF9?",
+      "options": {
+        "A": "EBV diseminado en B y CD8+",
+        "B": "Remodelación anormal de actina",
+        "C": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27",
+        "D": "Fallo de maduración de ADAM17"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "EBV diseminado en B y CD8+. Deficiencia de CD137L (4-1BBL): EBV diseminado en B y CD8+.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué hallazgo se asocia a CD274?",
+      "options": {
+        "A": "Disfunción de Treg con enteropatía y diabetes precoz",
+        "B": "Ausencia de PD-1 en células del paciente",
+        "C": "Disfunción de Treg y citopenias autoinmunes",
+        "D": "Expresión reducida de PD-L1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Expresión reducida de PD-L1. Deficiencia de PD-L1: Expresión reducida de PD-L1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué hallazgo se asocia a RHBDF2?",
+      "options": {
+        "A": "Fallo de maduración de ADAM17",
+        "B": "EBV diseminado en B y CD8+",
+        "C": "Remodelación anormal de actina",
+        "D": "Ausencia de fosforilación STAT1 y STAT3 inducida por IL-27"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fallo de maduración de ADAM17. Deficiencia de iRHOM: Fallo de maduración de ADAM17.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué hallazgo se asocia a TLR7?",
+      "options": {
+        "A": "Resistencia a la supresión por Treg",
+        "B": "Alteración del tráfico de TLR",
+        "C": "Aumento de NF-kappaB alternativa",
+        "D": "Aumento de señalización TLR7"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de señalización TLR7. Lupus monogénico por hiperactividad de TLR7: Aumento de señalización TLR7.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué hallazgo se asocia a ERN1?",
+      "options": {
+        "A": "Alteración de autofagia",
+        "B": "Alteración de la vía calcio-calcineurina",
+        "C": "Actinopatía",
+        "D": "Alteración de la vía IRE1 alfa-XBP1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t4-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteración de la vía IRE1 alfa-XBP1. Deficiencia de IRE1 alfa: Alteración de la vía IRE1 alfa-XBP1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué hallazgo se asocia a UNC93B1?",
+      "options": {
+        "A": "Aumento de señalización TLR7",
+        "B": "Alteración del tráfico de TLR",
+        "C": "Resistencia a la supresión por Treg",
+        "D": "Aumento de NF-kappaB alternativa"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t4-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteración del tráfico de TLR. Lupus monogénico por alteración del tráfico de TLR: Alteración del tráfico de TLR.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué hallazgo se asocia a NFATC2?",
+      "options": {
+        "A": "Alteración de la vía IRE1 alfa-XBP1",
+        "B": "Actinopatía",
+        "C": "Alteración de la vía calcio-calcineurina",
+        "D": "Alteración de autofagia"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteración de la vía calcio-calcineurina. Deficiencia de NFAT1: Alteración de la vía calcio-calcineurina.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué hallazgo se asocia a DPP9?",
+      "options": {
+        "A": "Pérdida de represión de NLRP1",
+        "B": "Aumento de señalización NF-kappaB",
+        "C": "Resistencia a la supresión por Treg",
+        "D": "Aumento de NF-kappaB alternativa"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pérdida de represión de NLRP1. Fiebre, pancitopenia y alteraciones de pigmentación: Pérdida de represión de NLRP1.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué hallazgo se asocia a TRAF3?",
+      "options": {
+        "A": "Aumento de NF-kappaB alternativa",
+        "B": "Aumento de señalización TLR7",
+        "C": "Alteración del tráfico de TLR",
+        "D": "Resistencia a la supresión por Treg"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t4-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de NF-kappaB alternativa. Deficiencia de TRAF3: Aumento de NF-kappaB alternativa.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué hallazgo se asocia a CBLB?",
+      "options": {
+        "A": "Pérdida de represión de NLRP1",
+        "B": "Aumento de NF-kappaB alternativa",
+        "C": "Resistencia a la supresión por Treg",
+        "D": "Aumento de señalización NF-kappaB"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t4-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Resistencia a la supresión por Treg. Deficiencia de CBLB: Resistencia a la supresión por Treg.",
+      "subtopic": "IUIS 2024 · Tabla 4"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

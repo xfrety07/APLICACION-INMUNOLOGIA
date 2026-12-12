@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 9 · Síndromes de fallo medular",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo A?",
+      "options": {
+        "A": "FANCG",
+        "B": "FANCA",
+        "C": "FANCB",
+        "D": "BRCA2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCA. La tabla 9 asigna FANCA al grupo de Fanconi A.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo B?",
+      "options": {
+        "A": "FANCC",
+        "B": "FANCB",
+        "C": "FANCI",
+        "D": "FANCD2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCB. La tabla 9 asigna FANCB al grupo de Fanconi B.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo C?",
+      "options": {
+        "A": "FANCE",
+        "B": "BRIP1",
+        "C": "BRCA2",
+        "D": "FANCC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCC. La tabla 9 asigna FANCC al grupo de Fanconi C.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo D1?",
+      "options": {
+        "A": "FANCD2",
+        "B": "BRCA2",
+        "C": "FANCL",
+        "D": "FANCF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BRCA2. La tabla 9 asigna BRCA2 al grupo de Fanconi D1.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo D2?",
+      "options": {
+        "A": "FANCG",
+        "B": "FANCE",
+        "C": "FANCM",
+        "D": "FANCD2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCD2. La tabla 9 asigna FANCD2 al grupo de Fanconi D2.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo E?",
+      "options": {
+        "A": "PALB2",
+        "B": "FANCI",
+        "C": "FANCF",
+        "D": "FANCE"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCE. La tabla 9 asigna FANCE al grupo de Fanconi E.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo F?",
+      "options": {
+        "A": "BRIP1",
+        "B": "FANCG",
+        "C": "FANCF",
+        "D": "RAD51C"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCF. La tabla 9 asigna FANCF al grupo de Fanconi F.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo G?",
+      "options": {
+        "A": "FANCL",
+        "B": "FANCG",
+        "C": "SLX4",
+        "D": "FANCI"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCG. La tabla 9 asigna FANCG al grupo de Fanconi G.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo I?",
+      "options": {
+        "A": "BRIP1",
+        "B": "FANCI",
+        "C": "ERCC4",
+        "D": "FANCM"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCI. La tabla 9 asigna FANCI al grupo de Fanconi I.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo J?",
+      "options": {
+        "A": "RAD51",
+        "B": "FANCL",
+        "C": "BRIP1",
+        "D": "PALB2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BRIP1. La tabla 9 asigna BRIP1 al grupo de Fanconi J.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo L?",
+      "options": {
+        "A": "FANCL",
+        "B": "FANCM",
+        "C": "RAD51C",
+        "D": "BRCA1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCL. La tabla 9 asigna FANCL al grupo de Fanconi L.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo M?",
+      "options": {
+        "A": "UBE2T",
+        "B": "PALB2",
+        "C": "SLX4",
+        "D": "FANCM"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCM. La tabla 9 asigna FANCM al grupo de Fanconi M.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo N?",
+      "options": {
+        "A": "RAD51C",
+        "B": "XRCC2",
+        "C": "PALB2",
+        "D": "ERCC4"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PALB2. La tabla 9 asigna PALB2 al grupo de Fanconi N.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo O?",
+      "options": {
+        "A": "SLX4",
+        "B": "MAD2L2",
+        "C": "RAD51",
+        "D": "RAD51C"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAD51C. La tabla 9 asigna RAD51C al grupo de Fanconi O.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo P?",
+      "options": {
+        "A": "SLX4",
+        "B": "RFWD3",
+        "C": "BRCA1",
+        "D": "ERCC4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLX4. La tabla 9 asigna SLX4 al grupo de Fanconi P.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo Q?",
+      "options": {
+        "A": "UBE2T",
+        "B": "ERCC4",
+        "C": "RAD51",
+        "D": "FANCA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ERCC4. La tabla 9 asigna ERCC4 al grupo de Fanconi Q.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo R?",
+      "options": {
+        "A": "XRCC2",
+        "B": "BRCA1",
+        "C": "RAD51",
+        "D": "FANCB"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAD51. La tabla 9 asigna RAD51 al grupo de Fanconi R.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo S?",
+      "options": {
+        "A": "FANCC",
+        "B": "UBE2T",
+        "C": "MAD2L2",
+        "D": "BRCA1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BRCA1. La tabla 9 asigna BRCA1 al grupo de Fanconi S.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo T?",
+      "options": {
+        "A": "XRCC2",
+        "B": "UBE2T",
+        "C": "RFWD3",
+        "D": "BRCA2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "UBE2T. La tabla 9 asigna UBE2T al grupo de Fanconi T.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo U?",
+      "options": {
+        "A": "XRCC2",
+        "B": "FANCA",
+        "C": "FANCD2",
+        "D": "MAD2L2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XRCC2. La tabla 9 asigna XRCC2 al grupo de Fanconi U.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo V?",
+      "options": {
+        "A": "RFWD3",
+        "B": "FANCE",
+        "C": "MAD2L2",
+        "D": "FANCB"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MAD2L2. La tabla 9 asigna MAD2L2 al grupo de Fanconi V.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué gen se asocia a la anemia de Fanconi tipo W?",
+      "options": {
+        "A": "FANCF",
+        "B": "FANCC",
+        "C": "RFWD3",
+        "D": "FANCA"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RFWD3. La tabla 9 asigna RFWD3 al grupo de Fanconi W.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué tipo de anemia de Fanconi presenta herencia recesiva ligada al X?",
+      "options": {
+        "A": "N",
+        "B": "B",
+        "C": "A",
+        "D": "D1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B. FANCB es la excepción ligada al X en la lista de Fanconi.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué hallazgo citogenético caracteriza a la anemia de Fanconi?",
+      "options": {
+        "A": "Monosomía 7 obligatoria",
+        "B": "Trisomía 21",
+        "C": "Aumento de roturas cromosómicas",
+        "D": "Translocación BCR::ABL1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de roturas cromosómicas. La tabla destaca el aumento de roturas cromosómicas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué población progenitora está afectada en la anemia de Fanconi?",
+      "options": {
+        "A": "Células madre hematopoyéticas",
+        "B": "Solo eosinófilos maduros",
+        "C": "Solo linfocitos NK maduros",
+        "D": "Solo células plasmáticas"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Células madre hematopoyéticas. La afectación de HSC explica el fallo medular.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 26,
+      "stem": "¿Cuál es el perfil de linfocitos T y B descrito para Fanconi?",
+      "options": {
+        "A": "Ambos siempre elevados",
+        "B": "Ambos siempre ausentes",
+        "C": "Normales o disminuidos",
+        "D": "T elevados y B ausentes"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Normales o disminuidos. La tabla describe cifras normales o bajas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué gen causa el síndrome MIRAGE?",
+      "options": {
+        "A": "MECOM",
+        "B": "SRP72",
+        "C": "SAMD9",
+        "D": "SAMD9L"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SAMD9. MIRAGE se asocia a SAMD9.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué mecanismo caracteriza al síndrome MIRAGE?",
+      "options": {
+        "A": "AR GOF",
+        "B": "XL LOF",
+        "C": "AD GOF",
+        "D": "AR LOF"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF. SAMD9 presenta ganancia de función dominante.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué manifestación endocrina orienta hacia MIRAGE?",
+      "options": {
+        "A": "Insuficiencia suprarrenal",
+        "B": "Acromegalia",
+        "C": "Hipertiroidismo",
+        "D": "Hipoparatiroidismo"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Insuficiencia suprarrenal. La hipoplasia suprarrenal es parte del acrónimo MIRAGE.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué alteración cromosómica se describe en el MDS de MIRAGE?",
+      "options": {
+        "A": "Trisomía 18",
+        "B": "Deleción 22q11 obligatoria",
+        "C": "Alteraciones del cromosoma 7",
+        "D": "Alteraciones obligatorias del cromosoma 21"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteraciones del cromosoma 7. La tabla menciona aberraciones del cromosoma 7.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué gen causa el síndrome de ataxia-pancitopenia?",
+      "options": {
+        "A": "SAMD9L",
+        "B": "STN1",
+        "C": "CTC1",
+        "D": "SAMD9"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SAMD9L. SAMD9L se asocia a ataxia-pancitopenia.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué mecanismo se recoge para SAMD9L en ataxia-pancitopenia?",
+      "options": {
+        "A": "AR GOF",
+        "B": "XL",
+        "C": "AR LOF",
+        "D": "AD GOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF. La entrada especifica AD GOF.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué perfil linfocitario se describe en ataxia-pancitopenia por SAMD9L?",
+      "options": {
+        "A": "T y B elevados",
+        "B": "T bajos y B normales",
+        "C": "T y B ausentes",
+        "D": "T normales y B bajos"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T normales y B bajos. La tabla indica T normales y B disminuidos.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué rasgo distingue MIRAGE de ataxia-pancitopenia?",
+      "options": {
+        "A": "Mielodisplasia",
+        "B": "Predisposición a citopenias",
+        "C": "Hipoplasia suprarrenal",
+        "D": "Fallo hematopoyético"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipoplasia suprarrenal. La afectación suprarrenal orienta a MIRAGE.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué combinación caracteriza la disqueratosis congénita?",
+      "options": {
+        "A": "Eccema, trombocitopenia y microplaquetas",
+        "B": "Ataxia, telangiectasias y AFP elevada",
+        "C": "Albinismo, sordera y neutropenia",
+        "D": "Distrofia ungueal, leucoplasia y pigmentación reticulada"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Distrofia ungueal, leucoplasia y pigmentación reticulada. La tríada mucocutánea figura en la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué gen corresponde a la entrada DKCX1 de disqueratosis congénita?",
+      "options": {
+        "A": "TERT",
+        "B": "DKC1",
+        "C": "TINF2",
+        "D": "TERC"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DKC1. DKCX1 corresponde a DKC1; herencia XL según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué gen corresponde a la entrada DKCA1 de disqueratosis congénita?",
+      "options": {
+        "A": "TERT",
+        "B": "TINF2",
+        "C": "TERC",
+        "D": "RTEL1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TERC. DKCA1 corresponde a TERC; herencia AD según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué gen corresponde a la entrada DKCA2 de disqueratosis congénita?",
+      "options": {
+        "A": "TERT",
+        "B": "ACD",
+        "C": "TINF2",
+        "D": "RTEL1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TERT. DKCA2 corresponde a TERT; herencia AD/AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen corresponde a la entrada DKCA3 de disqueratosis congénita?",
+      "options": {
+        "A": "NOP10",
+        "B": "TINF2",
+        "C": "ACD",
+        "D": "RTEL1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TINF2. DKCA3 corresponde a TINF2; herencia AD según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué gen corresponde a la entrada DKCA4 de disqueratosis congénita?",
+      "options": {
+        "A": "ACD",
+        "B": "RTEL1",
+        "C": "NOP10",
+        "D": "NHP2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RTEL1. DKCA4 corresponde a RTEL1; herencia AD según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué gen corresponde a la entrada DKCA6 de disqueratosis congénita?",
+      "options": {
+        "A": "NHP2",
+        "B": "NOP10",
+        "C": "WRAP53",
+        "D": "ACD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ACD. DKCA6 corresponde a ACD; herencia AD según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué gen corresponde a la entrada DKCB1 de disqueratosis congénita?",
+      "options": {
+        "A": "WRAP53",
+        "B": "NOP10",
+        "C": "TERT",
+        "D": "NHP2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NOP10. DKCB1 corresponde a NOP10; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué gen corresponde a la entrada DKCB2 de disqueratosis congénita?",
+      "options": {
+        "A": "NHP2",
+        "B": "TERT",
+        "C": "WRAP53",
+        "D": "RTEL1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NHP2. DKCB2 corresponde a NHP2; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué gen corresponde a la entrada DKCB3 de disqueratosis congénita?",
+      "options": {
+        "A": "WRAP53",
+        "B": "TERT",
+        "C": "RTEL1",
+        "D": "PARN"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WRAP53. DKCB3 corresponde a WRAP53; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué gen corresponde a la entrada DKCB4 de disqueratosis congénita?",
+      "options": {
+        "A": "RTEL1",
+        "B": "ACD",
+        "C": "TERT",
+        "D": "PARN"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TERT. DKCB4 corresponde a TERT; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué gen corresponde a la entrada DKCB5 de disqueratosis congénita?",
+      "options": {
+        "A": "ACD",
+        "B": "RTEL1",
+        "C": "PARN",
+        "D": "DKC1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RTEL1. DKCB5 corresponde a RTEL1; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué gen corresponde a la entrada DKCB6 de disqueratosis congénita?",
+      "options": {
+        "A": "DKC1",
+        "B": "ACD",
+        "C": "PARN",
+        "D": "TERC"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PARN. DKCB6 corresponde a PARN; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué gen corresponde a la entrada DKCB7 de disqueratosis congénita?",
+      "options": {
+        "A": "TERC",
+        "B": "ACD",
+        "C": "TERT",
+        "D": "DKC1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ACD. DKCB7 corresponde a ACD; herencia AR según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a DKC1?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "AD/AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. La entrada de DKC1 indica XL.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a TERC?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "AD/AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La entrada de TERC indica AD.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a NOP10?",
+      "options": {
+        "A": "AD",
+        "B": "AD/AR",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de NOP10 indica AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a NHP2?",
+      "options": {
+        "A": "AD/AR",
+        "B": "XL",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de NHP2 indica AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a WRAP53?",
+      "options": {
+        "A": "AD/AR",
+        "B": "AD",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de WRAP53 indica AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a PARN?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "AD/AR",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de PARN indica AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué herencia recoge la tabla 9 para la disqueratosis congénita asociada a TINF2?",
+      "options": {
+        "A": "AD/AR",
+        "B": "AR",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La entrada de TINF2 indica AD.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué patrones de herencia se recogen en conjunto para TERT en disqueratosis congénita?",
+      "options": {
+        "A": "Solo AD",
+        "B": "AD y AR",
+        "C": "Solo AR",
+        "D": "Solo XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD y AR. TERT aparece asociado a formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué patrones de herencia se recogen en conjunto para RTEL1 en disqueratosis congénita?",
+      "options": {
+        "A": "Solo AR",
+        "B": "Solo AD",
+        "C": "Solo XL",
+        "D": "AD y AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD y AR. RTEL1 aparece asociado a formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué patrones de herencia se recogen en conjunto para ACD en disqueratosis congénita?",
+      "options": {
+        "A": "Solo AD",
+        "B": "AD y AR",
+        "C": "Solo XL",
+        "D": "Solo AR"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD y AR. ACD aparece asociado a formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué complicación visceral se describe en disqueratosis congénita?",
+      "options": {
+        "A": "Sinostosis radiocubital obligatoria",
+        "B": "Hipoplasia suprarrenal obligatoria",
+        "C": "Colangitis por Cryptosporidium",
+        "D": "Fibrosis pulmonar y hepática"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fibrosis pulmonar y hepática. La tabla recoge fibrosis pulmonar y hepática.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué gen de DKCB5 se asocia a hipoplasia cerebelosa y disfunción esofágica?",
+      "options": {
+        "A": "TINF2",
+        "B": "RTEL1",
+        "C": "TERC",
+        "D": "DKC1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RTEL1. RTEL1 recesivo se asocia a este fenotipo.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué gen corresponde a DKCB6 con microcefalia e hipoplasia cerebelosa?",
+      "options": {
+        "A": "PARN",
+        "B": "SRP72",
+        "C": "FANCB",
+        "D": "MECOM"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PARN. PARN recesivo corresponde a DKCB6.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 62,
+      "stem": "¿Cuál es el sinónimo de NOP10?",
+      "options": {
+        "A": "XRCC9",
+        "B": "NOLA2",
+        "C": "Apollo",
+        "D": "NOLA3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NOLA3. La tabla indica NOP10/NOLA3.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 63,
+      "stem": "¿Cuál es el sinónimo de NHP2?",
+      "options": {
+        "A": "Apollo",
+        "B": "NOLA3",
+        "C": "XRCC9",
+        "D": "NOLA2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NOLA2. La tabla indica NHP2/NOLA2.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué gen se asocia a BMFS1?",
+      "options": {
+        "A": "DUT",
+        "B": "TP53",
+        "C": "ERCC6L2",
+        "D": "SRP72"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SRP72. BMFS1 corresponde a SRP72.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué gen se asocia a BMFS2?",
+      "options": {
+        "A": "MECOM",
+        "B": "SRP72",
+        "C": "ERCC6L2",
+        "D": "TP53"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ERCC6L2. BMFS2 corresponde a ERCC6L2.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué gen se asocia a BMFS5?",
+      "options": {
+        "A": "TP53",
+        "B": "ERCC6L2",
+        "C": "SRP72",
+        "D": "RAD50"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TP53. BMFS5 corresponde a TP53.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué signo orienta a deficiencia de SRP72?",
+      "options": {
+        "A": "Sordera neurosensorial congénita",
+        "B": "Hipoplasia suprarrenal",
+        "C": "Hemorragia digestiva por ectasia vascular",
+        "D": "Leucoplasia"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Sordera neurosensorial congénita. SRP72 se asocia a fallo medular y sordera congénita.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué signo acompaña al fallo medular por ERCC6L2?",
+      "options": {
+        "A": "Insuficiencia suprarrenal",
+        "B": "Sinostosis radiocubital",
+        "C": "Microcefalia y dificultades de aprendizaje",
+        "D": "Sordera congénita característica"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Microcefalia y dificultades de aprendizaje. ERCC6L2 presenta microcefalia y dificultades de aprendizaje.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué perfil se describe en BMFS5 por TP53?",
+      "options": {
+        "A": "Linfocitosis T y B",
+        "B": "Eosinofilia aislada",
+        "C": "Hipoplasia eritroide y deficiencia B",
+        "D": "Neutrofilia y expansión B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipoplasia eritroide y deficiencia B. TP53 se asocia a hipoplasia eritroide y B bajos.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a SRP72 según la tabla 9?",
+      "options": {
+        "A": "AD",
+        "B": "AR",
+        "C": "XL",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La entrada de SRP72 indica herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a ERCC6L2 según la tabla 9?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de ERCC6L2 indica herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a TP53 según la tabla 9?",
+      "options": {
+        "A": "AD",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La entrada de TP53 indica herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a MECOM según la tabla 9?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La entrada de MECOM indica herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a STN1 según la tabla 9?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de STN1 indica herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué herencia presenta el fallo medular asociado a CTC1 según la tabla 9?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La entrada de CTC1 indica herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué pareja de genes se asocia al síndrome Coats plus?",
+      "options": {
+        "A": "SRP72 y TP53",
+        "B": "SAMD9 y SAMD9L",
+        "C": "STN1 y CTC1",
+        "D": "FANCA y FANCB"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STN1 y CTC1. Coats plus se recoge para STN1 y CTC1.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué causa de hemorragia digestiva se describe en Coats plus?",
+      "options": {
+        "A": "Déficit de factor VIII",
+        "B": "Ectasia vascular",
+        "C": "Colangitis esclerosante",
+        "D": "Úlcera por CMV obligatoria"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ectasia vascular. La ectasia vascular gastrointestinal es característica en la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué hallazgo neurológico radiológico orienta a Coats plus?",
+      "options": {
+        "A": "Calcificaciones intracraneales",
+        "B": "Tumor hipofisario",
+        "C": "Agenesia obligatoria del cuerpo calloso",
+        "D": "Hidrocefalia obligatoria"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Calcificaciones intracraneales. La tabla recoge calcificaciones intracraneales.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué hallazgo telomérico se recoge en Coats plus?",
+      "options": {
+        "A": "Telómeros anormales",
+        "B": "Trisomía de todos los cromosomas",
+        "C": "Telómeros siempre normales",
+        "D": "Ausencia de cromosomas"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Telómeros anormales. Coats plus se asocia a alteraciones teloméricas.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué gen se asocia a fallo medular con sinostosis radiocubital?",
+      "options": {
+        "A": "SRP72",
+        "B": "DUT",
+        "C": "MECOM",
+        "D": "SAMD9L"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MECOM. MECOM se asocia a sinostosis radiocubital.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué alteraciones adicionales se describen en deficiencia de MECOM?",
+      "options": {
+        "A": "Leucoplasia y fibrosis pulmonar exclusivamente",
+        "B": "Ectasia vascular y calcificaciones intracraneales",
+        "C": "Hipoplasia suprarrenal y enteropatía",
+        "D": "Clinodactilia y malformaciones cardíacas y renales"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Clinodactilia y malformaciones cardíacas y renales. La tabla enumera clinodactilia y malformaciones cardíacas y renales.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué población linfocitaria está disminuida en MECOM?",
+      "options": {
+        "A": "Solo T CD8",
+        "B": "B",
+        "C": "Solo NK",
+        "D": "Ninguna, por definición"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B. Se recoge deficiencia B; T no comunicados.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué gen nuevo se asocia a diabetes y fallo medular?",
+      "options": {
+        "A": "SRP72",
+        "B": "DUT",
+        "C": "RAD50",
+        "D": "DCLRE1B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DUT. DUT se asocia a diabetes y fallo medular.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué gen nuevo se asocia a un síndrome similar al de Nijmegen?",
+      "options": {
+        "A": "DCLRE1B",
+        "B": "SAMD9",
+        "C": "RAD50",
+        "D": "DUT"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAD50. RAD50 se recoge como Nijmegen breakage syndrome-like disorder.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué gen nuevo se asocia al síndrome de Hoyeraal-Hreidarsson?",
+      "options": {
+        "A": "DCLRE1B",
+        "B": "RAD50",
+        "C": "DUT",
+        "D": "TP53"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DCLRE1B. DCLRE1B se incorpora con este fenotipo.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 86,
+      "stem": "¿Cuál es la herencia de la nueva entidad asociada a DUT?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 9 especifica AR para DUT.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 87,
+      "stem": "¿Cuál es la herencia de la nueva entidad asociada a RAD50?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 9 especifica AR para RAD50.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 88,
+      "stem": "¿Cuál es la herencia de la nueva entidad asociada a DCLRE1B?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La tabla 9 especifica AR para DCLRE1B.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué nombre alternativo recibe la proteína DCLRE1B?",
+      "options": {
+        "A": "Apollo",
+        "B": "Artemis",
+        "C": "MST1",
+        "D": "Dyskerin"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apollo. La nota de novedades identifica DCLRE1B como Apollo.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué perfil B y NK se describe en el defecto de DCLRE1B?",
+      "options": {
+        "A": "B y NK siempre normales",
+        "B": "B ausentes con NK siempre elevados",
+        "C": "Expansión B y NK",
+        "D": "Linfopenia B y NK"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfopenia B y NK. La descripción clínica incluye linfopenia B y NK.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué subpoblación T está reducida en DCLRE1B?",
+      "options": {
+        "A": "T reguladores exclusivamente",
+        "B": "CD45RA+",
+        "C": "CD45RO+ exclusivamente",
+        "D": "T gamma-delta exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD45RA+. La tabla especifica reducción de CD45RA.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué característica del fallo medular por DCLRE1B se destaca?",
+      "options": {
+        "A": "Solo trombocitosis",
+        "B": "Hipercelular de inicio exclusivamente adulto",
+        "C": "Solo eritrocitosis",
+        "D": "Hipocelular y de inicio precoz"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipocelular y de inicio precoz. La entrada describe fallo medular hipocelular precoz.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué rasgo facial se describe en el síndrome por RAD50?",
+      "options": {
+        "A": "Facies de pájaro",
+        "B": "Facies leonina",
+        "C": "Facies exclusivamente edematosa",
+        "D": "Facies acromegálica"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t9-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Facies de pájaro. RAD50 se asocia a facies de pájaro y microcefalia.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué perfil T se recoge en el defecto de RAD50?",
+      "options": {
+        "A": "Ausencia completa de T",
+        "B": "Recuento normal con proliferación ausente",
+        "C": "Recuento elevado con proliferación elevada",
+        "D": "Recuento bajo con proporciones y proliferación normales"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Recuento bajo con proporciones y proliferación normales. La tabla distingue recuento bajo de función proliferativa conservada.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué población celular adicional a HSC se indica afectada en DUT?",
+      "options": {
+        "A": "Solo células NK",
+        "B": "Células estromales",
+        "C": "Solo basófilos",
+        "D": "Solo eosinófilos"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Células estromales. La entrada de DUT indica HSC y células estromales.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué conjunto de hallazgos da nombre a la entrada de DUT?",
+      "options": {
+        "A": "Ataxia, pancitopenia y sordera",
+        "B": "Sinostosis, microcefalia y albinismo",
+        "C": "Leucoplasia, fibrosis y enteropatía",
+        "D": "Fallo medular, macrocitosis y leucemia"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fallo medular, macrocitosis y leucemia. La denominación de la entidad incluye fallo medular, macrocitosis y leucemia.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué conjunto contiene exclusivamente las tres nuevas entidades de la tabla 9?",
+      "options": {
+        "A": "SAMD9, SAMD9L y MECOM",
+        "B": "DCLRE1B, DUT y RAD50",
+        "C": "SRP72, TP53 y ERCC6L2",
+        "D": "TERT, TERC y TINF2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DCLRE1B, DUT y RAD50. La nota final de la tabla identifica estas tres incorporaciones.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué gen NO pertenece al grupo Fanconi de la tabla 9?",
+      "options": {
+        "A": "BRIP1",
+        "B": "PALB2",
+        "C": "TERC",
+        "D": "BRCA2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t9-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TERC. TERC pertenece a disqueratosis congénita.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué gen NO corresponde a disqueratosis congénita?",
+      "options": {
+        "A": "TINF2",
+        "B": "DKC1",
+        "C": "WRAP53",
+        "D": "FANCB"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t9-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FANCB. FANCB corresponde a Fanconi B.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "SRP72 - sordera",
+        "B": "SAMD9L - MIRAGE",
+        "C": "SAMD9 - MIRAGE",
+        "D": "MECOM - sinostosis radiocubital"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t9-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SAMD9L - MIRAGE. MIRAGE corresponde a SAMD9, no SAMD9L.",
+      "subtopic": "IUIS 2024 · Tabla 9"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

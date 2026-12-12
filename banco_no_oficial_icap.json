@@ -1,0 +1,2010 @@
+{
+  "exam": "Patrones ICAP en HEp-2",
+  "official": false,
+  "group": "Autoinmunidad",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Cuál es la distribución de los códigos clásicos AC-1 a AC-28?",
+      "options": {
+        "A": "Nucleares 1-14; citoplasmáticos 15-23; mitóticos 24-28",
+        "B": "Nucleares 1-14; citoplasmáticos 15-24; mitóticos 25-28",
+        "C": "Nucleares 1-13; citoplasmáticos 14-23; mitóticos 24-28",
+        "D": "Nucleares 1-15; citoplasmáticos 16-22; mitóticos 23-28"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-1",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-29, AC-30 y AC-31 también son nucleares, fuera de esos intervalos clásicos.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: gránulos nucleolares y hasta cinco pares de nor brillantes en mitosis?",
+      "options": {
+        "A": "AC-9",
+        "B": "AC-10",
+        "C": "AC-11",
+        "D": "AC-8"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-2",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nucleolar punteado (AC-10).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: red granular filamentosa por todo el citoplasma?",
+      "options": {
+        "A": "AC-23",
+        "B": "AC-18",
+        "C": "AC-21",
+        "D": "AC-19"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-3",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático reticular/AMA (AC-21).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-15 (citoplasmático fibrilar lineal)?",
+      "options": {
+        "A": "Vimentina y citoqueratina",
+        "B": "Lámina B",
+        "C": "Actina",
+        "D": "gp210"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-4",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-15 se asocia a Actina; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-22 (polar tipo golgi)?",
+      "options": {
+        "A": "Giantina y golgina-245",
+        "B": "PL-7",
+        "C": "Pericentrina",
+        "D": "Antimitocondriales"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-5",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-22 se asocia a Giantina y golgina-245; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué denominación corresponde al patrón AC-4?",
+      "options": {
+        "A": "Puntos nucleares múltiples",
+        "B": "Nuclear moteado fino simple",
+        "C": "Nuclear moteado fino denso",
+        "D": "Nuclear moteado grueso"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-6",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-4: Nuclear moteado fino simple.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué denominación corresponde al patrón AC-2?",
+      "options": {
+        "A": "Nuclear moteado fino denso",
+        "B": "Centromérico",
+        "C": "Nuclear moteado fino simple",
+        "D": "Nuclear homogéneo"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-7",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-2: Nuclear moteado fino denso.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué denominación corresponde al patrón AC-28?",
+      "options": {
+        "A": "Moteado fino con placa mitótica",
+        "B": "Fibras del huso mitótico",
+        "C": "Cromosómico mitótico",
+        "D": "Tipo topoisomerasa I"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-8",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-28: Cromosómico mitótico.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué anticuerpo se asocia clásicamente a enfermedad mixta del tejido conectivo?",
+      "options": {
+        "A": "Anti-gp210",
+        "B": "Anti-NOR90",
+        "C": "Anti-U1-RNP",
+        "D": "Anti-DFS70"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-9",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "U1-RNP es una especificidad típica de esta enfermedad.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: gránulos gruesos nucleares con cromatina mitótica negativa?",
+      "options": {
+        "A": "AC-3",
+        "B": "AC-6",
+        "C": "AC-5",
+        "D": "AC-2"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-10",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nuclear moteado grueso (AC-5).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué denominación corresponde al patrón AC-12?",
+      "options": {
+        "A": "Envoltura nuclear punteada",
+        "B": "Nucleolar punteado",
+        "C": "Tipo CENP-F",
+        "D": "Envoltura nuclear lisa"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-11",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-12: Envoltura nuclear punteada.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué denominación corresponde al patrón AC-15?",
+      "options": {
+        "A": "Citoplasmático fibrilar segmentario",
+        "B": "Citoplasmático fibrilar lineal",
+        "C": "Tipo PCNA",
+        "D": "Envoltura nuclear punteada"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-12",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-15: Citoplasmático fibrilar lineal.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué denominación corresponde al patrón AC-7?",
+      "options": {
+        "A": "Pocos puntos nucleares",
+        "B": "Nuclear moteado grueso",
+        "C": "Nuclear moteado fino simple",
+        "D": "Nucleolar homogéneo"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-13",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-7: Pocos puntos nucleares.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-29 (tipo topoisomerasa i)?",
+      "options": {
+        "A": "Topoisomerasa I (Scl-70)",
+        "B": "IMPDH2",
+        "C": "HsEg5",
+        "D": "TROVE2/Ro60"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-14",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-29 se asocia a Topoisomerasa I (Scl-70); la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-5 (nuclear moteado grueso)?",
+      "options": {
+        "A": "Sp100",
+        "B": "PM-Scl y Th/To",
+        "C": "Sm y U1-RNP",
+        "D": "CENP-B"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-15",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-5 se asocia a Sm y U1-RNP; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué denominación corresponde al patrón AC-31?",
+      "options": {
+        "A": "Cromosómico mitótico",
+        "B": "Miriada de puntos discretos",
+        "C": "Tipo topoisomerasa I",
+        "D": "Moteado fino con placa mitótica"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-16",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-31: Miriada de puntos discretos.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-20 (citoplasmático moteado fino)?",
+      "options": {
+        "A": "PL-7",
+        "B": "Jo-1",
+        "C": "Vimentina y citoqueratina",
+        "D": "Giantina y golgina-245"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-17",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-20 se asocia a Jo-1; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: moteado nuclear junto con fibras del huso teñidas?",
+      "options": {
+        "A": "AC-26",
+        "B": "AC-25",
+        "C": "AC-27",
+        "D": "AC-28"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-18",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Tipo NuMA (AC-26).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué cuadro orienta anti-Jo-1?",
+      "options": {
+        "A": "Síndrome de Good",
+        "B": "Lupus farmacológico",
+        "C": "Colangitis biliar primaria",
+        "D": "Síndrome antisintetasa"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-19",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Jo-1 reconoce histidil-ARNt sintetasa.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: puntos minúsculos discretos nucleares, nucléolos y cromatina mitótica negativos?",
+      "options": {
+        "A": "AC-30",
+        "B": "AC-28",
+        "C": "AC-31",
+        "D": "AC-27"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-20",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Miriada de puntos discretos (AC-31).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-31 (miriada de puntos discretos)?",
+      "options": {
+        "A": "NuMA",
+        "B": "Topoisomerasa I (Scl-70)",
+        "C": "TROVE2/Ro60",
+        "D": "Pericentrina"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-21",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-31 se asocia a TROVE2/Ro60; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: intensidad máxima en g2 y puntos centroméricos en prometafase y metafase?",
+      "options": {
+        "A": "AC-14",
+        "B": "AC-12",
+        "C": "AC-15",
+        "D": "AC-16"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-22",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Tipo CENP-F (AC-14).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué enfermedad se asocia a AMA y AC-21?",
+      "options": {
+        "A": "Dermatomiositis",
+        "B": "Enfermedad mixta del tejido conectivo",
+        "C": "Lupus neonatal",
+        "D": "Colangitis biliar primaria"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-23",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AMA es marcador de colangitis biliar primaria.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: cromosomas punteados en profase y metafase sin tinción de interfase?",
+      "options": {
+        "A": "AC-25",
+        "B": "AC-26",
+        "C": "AC-28",
+        "D": "AC-27"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-24",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Cromosómico mitótico (AC-28).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué denominación corresponde al patrón AC-10?",
+      "options": {
+        "A": "Envoltura nuclear lisa",
+        "B": "Envoltura nuclear punteada",
+        "C": "Nucleolar punteado",
+        "D": "Pocos puntos nucleares"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-25",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-10: Nucleolar punteado.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-4 (nuclear moteado fino simple)?",
+      "options": {
+        "A": "Sp100",
+        "B": "DFS70",
+        "C": "Coilina p80",
+        "D": "Mi-2, TIF1γ o Ku"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-26",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-4 se asocia a Mi-2, TIF1γ o Ku; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué denominación corresponde al patrón AC-17?",
+      "options": {
+        "A": "Citoplasmático fibrilar filamentoso",
+        "B": "Citoplasmático fibrilar segmentario",
+        "C": "Citoplasmático moteado fino denso",
+        "D": "Tipo CENP-F"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-27",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-17: Citoplasmático fibrilar segmentario.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-9 (nucleolar grumoso)?",
+      "options": {
+        "A": "Sp100",
+        "B": "Fibrilarina",
+        "C": "Sm y U1-RNP",
+        "D": "gp210"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-28",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-9 se asocia a Fibrilarina; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué denominación corresponde al patrón AC-1?",
+      "options": {
+        "A": "Nuclear moteado grueso",
+        "B": "Nuclear homogéneo",
+        "C": "Puntos nucleares múltiples",
+        "D": "Nuclear moteado fino denso"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-29",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-1: Nuclear homogéneo.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-13 (tipo pcna)?",
+      "options": {
+        "A": "NOR90 y ARN polimerasa I",
+        "B": "Lámina B",
+        "C": "PCNA",
+        "D": "Actina"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-30",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-13 se asocia a PCNA; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué denominación corresponde al patrón AC-16?",
+      "options": {
+        "A": "Puntos citoplasmáticos discretos",
+        "B": "Citoplasmático fibrilar filamentoso",
+        "C": "Citoplasmático fibrilar lineal",
+        "D": "Citoplasmático fibrilar segmentario"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-31",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-16: Citoplasmático fibrilar filamentoso.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué denominación corresponde al patrón AC-25?",
+      "options": {
+        "A": "Puente intercelular",
+        "B": "Bastones y anillos",
+        "C": "Fibras del huso mitótico",
+        "D": "Centrosoma"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-32",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-25: Fibras del huso mitótico.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-18 (puntos citoplasmáticos discretos)?",
+      "options": {
+        "A": "Vinculina y alfa-actinina",
+        "B": "Antimitocondriales",
+        "C": "PL-7",
+        "D": "GW182 y Ago2"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-33",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-18 se asocia a GW182 y Ago2; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué cuadro se asocia a anti-PM-Scl?",
+      "options": {
+        "A": "Colangitis esclerosante primaria",
+        "B": "Solapamiento esclerosis sistémica-miositis",
+        "C": "Lupus farmacológico",
+        "D": "Síndrome antifosfolípido aislado"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-34",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PM-Scl es típico de solapamiento entre esclerosis sistémica y miositis.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-3 (centromérico)?",
+      "options": {
+        "A": "Sm y U1-RNP",
+        "B": "CENP-B",
+        "C": "Mi-2, TIF1γ o Ku",
+        "D": "PM-Scl y Th/To"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-35",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-3 se asocia a CENP-B; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-26 (tipo numa)?",
+      "options": {
+        "A": "NuMA",
+        "B": "IMPDH2",
+        "C": "MKLP1",
+        "D": "Pericentrina"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-36",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-26 se asocia a NuMA; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-6 (puntos nucleares múltiples)?",
+      "options": {
+        "A": "Fibrilarina",
+        "B": "PM-Scl y Th/To",
+        "C": "CENP-B",
+        "D": "Sp100"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-37",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-6 se asocia a Sp100; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: filamentos que irradian desde el borde nuclear?",
+      "options": {
+        "A": "AC-15",
+        "B": "AC-13",
+        "C": "AC-16",
+        "D": "AC-18"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-38",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático fibrilar filamentoso (AC-16).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: pequeños gránulos citoplasmáticos dispersos?",
+      "options": {
+        "A": "AC-20",
+        "B": "AC-18",
+        "C": "AC-21",
+        "D": "AC-19"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-39",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático moteado fino (AC-20).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-21 (citoplasmático reticular/ama)?",
+      "options": {
+        "A": "Antimitocondriales",
+        "B": "Giantina y golgina-245",
+        "C": "Pericentrina",
+        "D": "Jo-1"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-40",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-21 se asocia a Antimitocondriales; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: nucléolo teñido uniformemente y placa metafásica negativa?",
+      "options": {
+        "A": "AC-7",
+        "B": "AC-6",
+        "C": "AC-8",
+        "D": "AC-10"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-41",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nucleolar homogéneo (AC-8).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué denominación corresponde al patrón AC-6?",
+      "options": {
+        "A": "Puntos nucleares múltiples",
+        "B": "Nuclear moteado grueso",
+        "C": "Centromérico",
+        "D": "Nuclear moteado fino simple"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-42",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-6: Puntos nucleares múltiples.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: haces de actina a lo largo del eje mayor celular?",
+      "options": {
+        "A": "AC-15",
+        "B": "AC-12",
+        "C": "AC-16",
+        "D": "AC-17"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-43",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático fibrilar lineal (AC-15).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-7 (pocos puntos nucleares)?",
+      "options": {
+        "A": "Sm y U1-RNP",
+        "B": "PM-Scl y Th/To",
+        "C": "CENP-B",
+        "D": "Coilina p80"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-44",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-7 se asocia a Coilina p80; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: uno o dos puntos citoplasmáticos y polos del huso?",
+      "options": {
+        "A": "AC-25",
+        "B": "AC-26",
+        "C": "AC-24",
+        "D": "AC-22"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-45",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Centrosoma (AC-24).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: citoplasma de aspecto nuboso casi homogéneo?",
+      "options": {
+        "A": "AC-20",
+        "B": "AC-21",
+        "C": "AC-19",
+        "D": "AC-17"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-46",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático moteado fino denso (AC-19).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-12 (envoltura nuclear punteada)?",
+      "options": {
+        "A": "Actina",
+        "B": "PCNA",
+        "C": "PM-Scl y Th/To",
+        "D": "gp210"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-47",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-12 se asocia a gp210; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué denominación corresponde al patrón AC-18?",
+      "options": {
+        "A": "Citoplasmático fibrilar lineal",
+        "B": "Puntos citoplasmáticos discretos",
+        "C": "Citoplasmático fibrilar segmentario",
+        "D": "Citoplasmático moteado fino"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-48",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-18: Puntos citoplasmáticos discretos.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué denominación corresponde al patrón AC-29?",
+      "options": {
+        "A": "Tipo NuMA",
+        "B": "Miriada de puntos discretos",
+        "C": "Moteado fino con placa mitótica",
+        "D": "Tipo topoisomerasa I"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-49",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-29: Tipo topoisomerasa I.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-1 (nuclear homogéneo)?",
+      "options": {
+        "A": "ADN bicatenario, histonas y nucleosomas",
+        "B": "CENP-B",
+        "C": "Coilina p80",
+        "D": "Mi-2, TIF1γ o Ku"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-50",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-1 se asocia a ADN bicatenario, histonas y nucleosomas; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué denominación corresponde al patrón AC-23?",
+      "options": {
+        "A": "Citoplasmático moteado fino",
+        "B": "Bastones y anillos",
+        "C": "Centrosoma",
+        "D": "Citoplasmático reticular/AMA"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-51",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-23: Bastones y anillos.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: 6-20 puntos nucleares por célula?",
+      "options": {
+        "A": "AC-8",
+        "B": "AC-4",
+        "C": "AC-7",
+        "D": "AC-6"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-52",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Puntos nucleares múltiples (AC-6).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-10 (nucleolar punteado)?",
+      "options": {
+        "A": "Lámina B",
+        "B": "NOR90 y ARN polimerasa I",
+        "C": "Sp100",
+        "D": "Fibrilarina"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-53",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-10 se asocia a NOR90 y ARN polimerasa I; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué denominación corresponde al patrón AC-30?",
+      "options": {
+        "A": "Tipo topoisomerasa I",
+        "B": "Moteado fino con placa mitótica",
+        "C": "Tipo NuMA",
+        "D": "Miriada de puntos discretos"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-54",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-30: Moteado fino con placa mitótica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: cuerpos gw más numerosos en s tardía y g2?",
+      "options": {
+        "A": "AC-15",
+        "B": "AC-20",
+        "C": "AC-19",
+        "D": "AC-18"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-55",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Puntos citoplasmáticos discretos (AC-18).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué denominación corresponde al patrón AC-14?",
+      "options": {
+        "A": "Citoplasmático fibrilar lineal",
+        "B": "Tipo CENP-F",
+        "C": "Tipo PCNA",
+        "D": "Envoltura nuclear punteada"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-56",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-14: Tipo CENP-F.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: borde nuclear discontinuo punteado y cromatina mitótica negativa?",
+      "options": {
+        "A": "AC-11",
+        "B": "AC-13",
+        "C": "AC-9",
+        "D": "AC-12"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-57",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Envoltura nuclear punteada (AC-12).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-19 (citoplasmático moteado fino denso)?",
+      "options": {
+        "A": "Vinculina y alfa-actinina",
+        "B": "PL-7",
+        "C": "Jo-1",
+        "D": "Antimitocondriales"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-58",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-19 se asocia a PL-7; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué denominación corresponde al patrón AC-27?",
+      "options": {
+        "A": "Cromosómico mitótico",
+        "B": "Centrosoma",
+        "C": "Tipo topoisomerasa I",
+        "D": "Puente intercelular"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-59",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-27: Puente intercelular.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué denominación corresponde al patrón AC-11?",
+      "options": {
+        "A": "Envoltura nuclear punteada",
+        "B": "Tipo PCNA",
+        "C": "Nucleolar homogéneo",
+        "D": "Envoltura nuclear lisa"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-60",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-11: Envoltura nuclear lisa.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: estructuras citoplasmáticas en forma de bastones y anillos?",
+      "options": {
+        "A": "AC-25",
+        "B": "AC-22",
+        "C": "AC-20",
+        "D": "AC-23"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-61",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Bastones y anillos (AC-23).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué autoanticuerpo debe investigarse ante AC-1 y sospecha de LES?",
+      "options": {
+        "A": "Anti-CENP-B",
+        "B": "Anti-gp210",
+        "C": "Anti-Jo-1",
+        "D": "Anti-ADN bicatenario"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-62",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "El ADN bicatenario es una especificidad relevante en LES.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué enfermedad es característica de anti-Sm?",
+      "options": {
+        "A": "Hepatitis autoinmune tipo 2",
+        "B": "Colangitis biliar primaria",
+        "C": "Lupus eritematoso sistémico",
+        "D": "Esclerosis múltiple"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-63",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-Sm es un marcador de LES.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué enfermedad orienta la presencia de anti-Sp100?",
+      "options": {
+        "A": "Síndrome antisintetasa",
+        "B": "Colangitis biliar primaria",
+        "C": "Lupus neonatal",
+        "D": "Miastenia gravis"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-64",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Sp100 es una diana de anticuerpos asociados a colangitis biliar primaria.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: nucleoplasma uniforme y cromatina mitótica intensamente uniforme?",
+      "options": {
+        "A": "AC-6",
+        "B": "AC-1",
+        "C": "AC-3",
+        "D": "AC-5"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-65",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nuclear homogéneo (AC-1).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué enfermedad orienta la presencia de anti-gp210?",
+      "options": {
+        "A": "Colangitis biliar primaria",
+        "B": "Enfermedad mixta del tejido conectivo",
+        "C": "Síndrome antisintetasa",
+        "D": "Dermatomiositis"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-66",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "gp210 es una diana de la envoltura nuclear asociada a colangitis biliar primaria.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: gránulos finos nucleares con cromatina mitótica negativa?",
+      "options": {
+        "A": "AC-5",
+        "B": "AC-4",
+        "C": "AC-1",
+        "D": "AC-3"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-67",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nuclear moteado fino simple (AC-4).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué especificidad se investiga ante sospecha de lupus inducido por fármacos con AC-1?",
+      "options": {
+        "A": "Antihistonas",
+        "B": "Anti-GW182",
+        "C": "Anti-Th/To",
+        "D": "Anti-giantina"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-68",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Las histonas son dianas habituales en lupus farmacológico.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-14 (tipo cenp-f)?",
+      "options": {
+        "A": "CENP-F",
+        "B": "Actina",
+        "C": "gp210",
+        "D": "Vinculina y alfa-actinina"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-69",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-14 se asocia a CENP-F; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué denominación corresponde al patrón AC-9?",
+      "options": {
+        "A": "Nucleolar homogéneo",
+        "B": "Nucleolar grumoso",
+        "C": "Pocos puntos nucleares",
+        "D": "Puntos nucleares múltiples"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-70",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-9: Nucleolar grumoso.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué enfermedad se asocia especialmente a anti-CENP-B?",
+      "options": {
+        "A": "Lupus farmacológico",
+        "B": "Dermatomiositis juvenil",
+        "C": "Esclerosis sistémica cutánea limitada",
+        "D": "Hepatitis autoinmune tipo 2"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-71",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Los anticentrómero se asocian a esclerosis sistémica limitada.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-17 (citoplasmático fibrilar segmentario)?",
+      "options": {
+        "A": "Vinculina y alfa-actinina",
+        "B": "Actina",
+        "C": "Jo-1",
+        "D": "PCNA"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-72",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-17 se asocia a Vinculina y alfa-actinina; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: 40-80 puntos nucleares alineados en la placa mitótica?",
+      "options": {
+        "A": "AC-1",
+        "B": "AC-5",
+        "C": "AC-6",
+        "D": "AC-3"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-73",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Centromérico (AC-3).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-8 (nucleolar homogéneo)?",
+      "options": {
+        "A": "PM-Scl y Th/To",
+        "B": "Sm y U1-RNP",
+        "C": "Mi-2, TIF1γ o Ku",
+        "D": "NOR90 y ARN polimerasa I"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-74",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-8 se asocia a PM-Scl y Th/To; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: fibras entre polos mitóticos con decoración polar cónica?",
+      "options": {
+        "A": "AC-22",
+        "B": "AC-23",
+        "C": "AC-26",
+        "D": "AC-25"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-75",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Fibras del huso mitótico (AC-25).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-11 (envoltura nuclear lisa)?",
+      "options": {
+        "A": "gp210",
+        "B": "PCNA",
+        "C": "Lámina B",
+        "D": "Fibrilarina"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-76",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-11 se asocia a Lámina B; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué denominación corresponde al patrón AC-26?",
+      "options": {
+        "A": "Tipo NuMA",
+        "B": "Centrosoma",
+        "C": "Bastones y anillos",
+        "D": "Cromosómico mitótico"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-77",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-26: Tipo NuMA.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: cinta granular perinuclear de distribución polar?",
+      "options": {
+        "A": "AC-23",
+        "B": "AC-19",
+        "C": "AC-21",
+        "D": "AC-22"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-78",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Polar tipo Golgi (AC-22).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-16 (citoplasmático fibrilar filamentoso)?",
+      "options": {
+        "A": "CENP-F",
+        "B": "Vimentina y citoqueratina",
+        "C": "PCNA",
+        "D": "GW182 y Ago2"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-79",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-16 se asocia a Vimentina y citoqueratina; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: 1-6 puntos correspondientes a cuerpos de cajal?",
+      "options": {
+        "A": "AC-9",
+        "B": "AC-8",
+        "C": "AC-6",
+        "D": "AC-7"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-80",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Pocos puntos nucleares (AC-7).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué denominación corresponde al patrón AC-24?",
+      "options": {
+        "A": "Centrosoma",
+        "B": "Fibras del huso mitótico",
+        "C": "Citoplasmático reticular/AMA",
+        "D": "Bastones y anillos"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-81",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-24: Centrosoma.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: nucléolos irregulares y tinción pericromosómica en metafase?",
+      "options": {
+        "A": "AC-8",
+        "B": "AC-7",
+        "C": "AC-6",
+        "D": "AC-9"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-82",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Nucleolar grumoso (AC-9).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué especificidad antigénica se asocia de forma característica al patrón AC-2 (nuclear moteado fino denso)?",
+      "options": {
+        "A": "Mi-2, TIF1γ o Ku",
+        "B": "ADN bicatenario, histonas y nucleosomas",
+        "C": "PM-Scl y Th/To",
+        "D": "DFS70"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-83",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-2 se asocia a DFS70; la morfología no sustituye la confirmación antigénica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué denominación corresponde al patrón AC-20?",
+      "options": {
+        "A": "Citoplasmático fibrilar segmentario",
+        "B": "Citoplasmático reticular/AMA",
+        "C": "Citoplasmático moteado fino denso",
+        "D": "Citoplasmático moteado fino"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-84",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-20: Citoplasmático moteado fino.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: intensidad máxima en fase s y células mitóticas negativas?",
+      "options": {
+        "A": "AC-14",
+        "B": "AC-12",
+        "C": "AC-13",
+        "D": "AC-15"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-85",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Tipo PCNA (AC-13).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué denominación corresponde al patrón AC-13?",
+      "options": {
+        "A": "Tipo PCNA",
+        "B": "Tipo CENP-F",
+        "C": "Envoltura nuclear lisa",
+        "D": "Envoltura nuclear punteada"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-86",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-13: Tipo PCNA.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: moteado nuclear y cromatina mitótica positiva con nor intensos?",
+      "options": {
+        "A": "AC-31",
+        "B": "AC-27",
+        "C": "AC-30",
+        "D": "AC-29"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-87",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Tipo topoisomerasa I (AC-29).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: borde nuclear continuo con cromatina mitótica negativa?",
+      "options": {
+        "A": "AC-12",
+        "B": "AC-13",
+        "C": "AC-11",
+        "D": "AC-10"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-88",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Envoltura nuclear lisa (AC-11).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: segmentos cortos a intervalos en fibras de estrés?",
+      "options": {
+        "A": "AC-14",
+        "B": "AC-16",
+        "C": "AC-17",
+        "D": "AC-18"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-89",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Citoplasmático fibrilar segmentario (AC-17).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué enfermedad se relaciona con anti-fibrilarina?",
+      "options": {
+        "A": "Artritis reactiva",
+        "B": "Esclerosis múltiple",
+        "C": "Esclerosis sistémica",
+        "D": "Hepatitis autoinmune tipo 2"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-90",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La fibrilarina se asocia a esclerosis sistémica.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué enfermedad se asocia a anti-TIF1γ?",
+      "options": {
+        "A": "Dermatomiositis",
+        "B": "Esclerosis múltiple",
+        "C": "Colangitis biliar primaria",
+        "D": "Lupus farmacológico"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-91",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-TIF1γ se asocia a dermatomiositis y, en adultos, a riesgo de malignidad.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué denominación corresponde al patrón AC-22?",
+      "options": {
+        "A": "Citoplasmático reticular/AMA",
+        "B": "Citoplasmático moteado fino",
+        "C": "Polar tipo Golgi",
+        "D": "Citoplasmático moteado fino denso"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-92",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-22: Polar tipo Golgi.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué denominación corresponde al patrón AC-5?",
+      "options": {
+        "A": "Nuclear moteado fino simple",
+        "B": "Nuclear moteado grueso",
+        "C": "Centromérico",
+        "D": "Nuclear moteado fino denso"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-93",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-5: Nuclear moteado grueso.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué denominación corresponde al patrón AC-8?",
+      "options": {
+        "A": "Pocos puntos nucleares",
+        "B": "Nuclear moteado grueso",
+        "C": "Nucleolar grumoso",
+        "D": "Nucleolar homogéneo"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-94",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-8: Nucleolar homogéneo.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué denominación corresponde al patrón AC-3?",
+      "options": {
+        "A": "Nuclear moteado grueso",
+        "B": "Centromérico",
+        "C": "Nuclear moteado fino denso",
+        "D": "Nuclear moteado fino simple"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-95",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-3: Centromérico.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué intervalo comprende los patrones nucleolares?",
+      "options": {
+        "A": "AC-8 a AC-10",
+        "B": "AC-9 a AC-11",
+        "C": "AC-11 a AC-13",
+        "D": "AC-6 a AC-8"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-96",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Los tres nucleolares son homogéneo, grumoso y punteado.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: puente entre células hijas al final de la división?",
+      "options": {
+        "A": "AC-27",
+        "B": "AC-28",
+        "C": "AC-24",
+        "D": "AC-29"
+      },
+      "correct": "A",
+      "id": "nooficial-icap-97",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Puente intercelular (AC-27).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué patrón sugiere la siguiente descripción de la IFI HEp-2: moteado uniforme en interfase y placa metafásica?",
+      "options": {
+        "A": "AC-26",
+        "B": "AC-30",
+        "C": "AC-28",
+        "D": "AC-31"
+      },
+      "correct": "B",
+      "id": "nooficial-icap-98",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La descripción corresponde a Moteado fino con placa mitótica (AC-30).",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué denominación corresponde al patrón AC-19?",
+      "options": {
+        "A": "Citoplasmático reticular/AMA",
+        "B": "Puntos citoplasmáticos discretos",
+        "C": "Citoplasmático moteado fino denso",
+        "D": "Citoplasmático moteado fino"
+      },
+      "correct": "C",
+      "id": "nooficial-icap-99",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-19: Citoplasmático moteado fino denso.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué denominación corresponde al patrón AC-21?",
+      "options": {
+        "A": "Puntos citoplasmáticos discretos",
+        "B": "Citoplasmático moteado fino",
+        "C": "Citoplasmático moteado fino denso",
+        "D": "Citoplasmático reticular/AMA"
+      },
+      "correct": "D",
+      "id": "nooficial-icap-100",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AC-21: Citoplasmático reticular/AMA.",
+      "subtopic": "Patrones ICAP en HEp-2"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Fuente: ICAP, ANApatterns.org. La morfología no sustituye la confirmación antigénica."
+}

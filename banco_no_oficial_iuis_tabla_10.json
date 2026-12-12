@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 10 · Fenocopias de errores innatos de la inmunidad",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué entidad incluye signos neurológicos junto con artropatía y exantema urticarial?",
+      "options": {
+        "A": "SHU atípico autoinmune",
+        "B": "Criopirinopatía somática",
+        "C": "Good",
+        "D": "RALD por KRAS"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Criopirinopatía somática. La combinación aparece en la entrada NLRP3 somática.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué infección vírica se menciona en la entrada de anti-IFN-gamma?",
+      "options": {
+        "A": "Virus del Nilo Occidental",
+        "B": "Virus varicela-zóster",
+        "C": "VPH",
+        "D": "Rotavirus"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Virus varicela-zóster. La tabla menciona infecciones por VZV.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué virus se asocia a encefalitis en la entrada de anti-IFN tipo I?",
+      "options": {
+        "A": "Virus del Nilo Occidental",
+        "B": "EBV",
+        "C": "Rotavirus",
+        "D": "VPH"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Virus del Nilo Occidental. La encefalitis por virus del Nilo Occidental aparece en esta entrada.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 4,
+      "stem": "¿Cuántas entidades recoge la tabla 10?",
+      "options": {
+        "A": "8",
+        "B": "19",
+        "C": "9",
+        "D": "17"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "17. Son ocho entradas somáticas y nueve asociadas a autoanticuerpos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 5,
+      "stem": "¿Cuál es el mecanismo asociado a JAK1 GOF somático?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-27",
+        "B": "Mutación somática GOF de JAK1 S703I",
+        "C": "Mutación somática GOF de STAT5B",
+        "D": "Mutación somática de NLRP3"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática GOF de JAK1 S703I. JAK1 GOF somático: Mutación somática GOF de JAK1 S703I. Nevus epidérmico verrugoso inflamatorio lineal y colitis eosinofílica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para ALPS-SFAS?",
+      "options": {
+        "A": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada",
+        "B": "Activación espontánea de la vía alternativa del complemento",
+        "C": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes",
+        "D": "Nevus epidérmico verrugoso inflamatorio lineal y colitis eosinofílica"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes. ALPS-SFAS: Mutación somática de FAS (TNFRSF6). Apoptosis linfocitaria defectuosa y citopenias autoinmunes.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué diana de autoanticuerpos se relaciona con activación espontánea de la vía alternativa?",
+      "options": {
+        "A": "IFN-gamma",
+        "B": "IL-27",
+        "C": "IL-17A",
+        "D": "Factor H"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Factor H. La entrada de SHU atípico autoinmune especifica factor H.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué infección bacteriana diseminada se recoge con anti-GM-CSF?",
+      "options": {
+        "A": "Nocardiosis",
+        "B": "Salmonelosis",
+        "C": "Infección estafilocócica cutánea",
+        "D": "Tuberculosis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Nocardiosis. La nocardiosis diseminada figura junto a proteinosis y meningitis criptocócica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-ifn tipo i (alfa y omega)?",
+      "options": {
+        "A": "Mononucleosis esporádica y EBV crónico",
+        "B": "Inmunodeficiencia adquirida antimicobacteriana",
+        "C": "Infecciones víricas críticas por autoanticuerpos",
+        "D": "RALD por NRAS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Infecciones víricas críticas por autoanticuerpos. Infecciones víricas críticas por autoanticuerpos: Autoanticuerpos anti-IFN tipo I (alfa y omega). COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Síndrome de Good?",
+      "options": {
+        "A": "COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental",
+        "B": "Exantema urticarial, artropatía y signos neurológicos",
+        "C": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja",
+        "D": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja. Síndrome de Good: Autoanticuerpos contra diversas citocinas, incluidos IFN tipo I. Timoma, hipogammaglobulinemia y aplasia pura de serie roja.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a Criopirinopatía somática?",
+      "options": {
+        "A": "CAPS",
+        "B": "JAK1 germinal",
+        "C": "MSMD",
+        "D": "ALPS-like"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CAPS. La tabla vincula Criopirinopatía somática con CAPS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 12,
+      "stem": "¿Cuál es el mecanismo asociado a VEXAS?",
+      "options": {
+        "A": "Mutación somática GOF de NRAS",
+        "B": "Mutación somática de UBA1",
+        "C": "Autoanticuerpos anti-IFN-gamma",
+        "D": "Mutación somática de FAS (TNFRSF6)"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática de UBA1. VEXAS: Mutación somática de UBA1. Anemia macrocítica, condritis y dermatosis neutrofílica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 13,
+      "stem": "¿Cuál es el mecanismo asociado a Síndrome hipereosinofílico por STAT5B?",
+      "options": {
+        "A": "Mutación somática GOF de NRAS",
+        "B": "Autoanticuerpos anti-factor H",
+        "C": "Mutación somática GOF de STAT5B",
+        "D": "Autoanticuerpos anti-GM-CSF"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática GOF de STAT5B. Síndrome hipereosinofílico por STAT5B: Mutación somática GOF de STAT5B. Eosinofilia, dermatitis atópica, urticaria y diarrea.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para JAK1 GOF somático?",
+      "options": {
+        "A": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas",
+        "B": "Aumento de fosforilación de STAT3 en T y STAT6 en B",
+        "C": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "D": "T normales y linfocitosis B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de fosforilación de STAT3 en T y STAT6 en B. JAK1 GOF somático: Aumento de fosforilación de STAT3 en T y STAT6 en B.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 15,
+      "stem": "¿Cuál es el mecanismo asociado a ALPS-SFAS?",
+      "options": {
+        "A": "Mutación somática GOF de STAT5B",
+        "B": "Mutación somática de FAS (TNFRSF6)",
+        "C": "Autoanticuerpos anti-IFN tipo I (alfa y omega)",
+        "D": "Autoanticuerpos anti-IL-17A y/o anti-IL-17F"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática de FAS (TNFRSF6). ALPS-SFAS: Mutación somática de FAS (TNFRSF6). Apoptosis linfocitaria defectuosa y citopenias autoinmunes.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué entidad se asocia a mutación somática gof de nras?",
+      "options": {
+        "A": "RALD por NRAS",
+        "B": "Candidiasis mucocutánea por autoanticuerpos",
+        "C": "JAK1 GOF somático",
+        "D": "Mononucleosis esporádica y EBV crónico"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RALD por NRAS. RALD por NRAS: Mutación somática GOF de NRAS. Esplenomegalia, adenopatías y autoanticuerpos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué hallazgo renal se recoge en JAK1 GOF somático?",
+      "options": {
+        "A": "Glomerulonefritis membranosa",
+        "B": "Nefritis intersticial",
+        "C": "Ausencia renal congénita",
+        "D": "SHU atípico"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Glomerulonefritis membranosa. La entrada de JAK1 incluye glomerulonefritis membranosa.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a Mononucleosis esporádica y EBV crónico?",
+      "options": {
+        "A": "Deficiencia de IL27RA",
+        "B": "CAPS",
+        "C": "Deficiencia de CSF2RA",
+        "D": "Angioedema hereditario"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiencia de IL27RA. La tabla vincula Mononucleosis esporádica y EBV crónico con Deficiencia de IL27RA.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué tipo de anemia se recoge en VEXAS?",
+      "options": {
+        "A": "Microcítica",
+        "B": "Macrocítica",
+        "C": "Drepanocítica",
+        "D": "Sideroblástica congénita"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Macrocítica. La anemia macrocítica forma parte del cuadro descrito.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué pareja constituye las novedades de 2024?",
+      "options": {
+        "A": "JAK1 somático y anti-IL-27",
+        "B": "UBA1 y anti-IL-6",
+        "C": "NLRP3 y anti-factor H",
+        "D": "KRAS y anti-GM-CSF"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 somático y anti-IL-27. Son las dos nuevas fenocopias declaradas en la nota de la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 21,
+      "stem": "¿Cuál es el mecanismo asociado a Proteinosis alveolar pulmonar autoinmune?",
+      "options": {
+        "A": "Mutación somática de NLRP3",
+        "B": "Autoanticuerpos anti-GM-CSF",
+        "C": "Autoanticuerpos anti-IL-27",
+        "D": "Mutación somática GOF de STAT5B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-GM-CSF. Proteinosis alveolar pulmonar autoinmune: Autoanticuerpos anti-GM-CSF. Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 22,
+      "stem": "¿Cuántas entradas se atribuyen a autoanticuerpos?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "17",
+        "D": "9"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "9. La tabla enumera nueve entradas por autoanticuerpos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Infección cutánea estafilocócica recurrente?",
+      "options": {
+        "A": "Infecciones cutáneas recurrentes por estafilococos",
+        "B": "Citopenias graves, infecciones y médula hipocelular",
+        "C": "Micobacterias ambientales, Talaromyces y Salmonella",
+        "D": "Mononucleosis infecciosa e infección activa crónica por EBV"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Infecciones cutáneas recurrentes por estafilococos. Infección cutánea estafilocócica recurrente: Autoanticuerpos anti-IL-6. Infecciones cutáneas recurrentes por estafilococos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Criopirinopatía somática?",
+      "options": {
+        "A": "T naïve reducidos, B e Ig normales",
+        "B": "T normales y linfocitosis B",
+        "C": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas",
+        "D": "T, B e Ig normales"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T, B e Ig normales. Criopirinopatía somática: T, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-inhibidor de c1?",
+      "options": {
+        "A": "Criopirinopatía somática",
+        "B": "Angioedema adquirido",
+        "C": "Infección cutánea estafilocócica recurrente",
+        "D": "RALD por KRAS"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Angioedema adquirido. Angioedema adquirido: Autoanticuerpos anti-inhibidor de C1. Angioedema por autoanticuerpos contra un regulador de C1.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para RALD por KRAS?",
+      "options": {
+        "A": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada",
+        "B": "Anemia macrocítica, condritis y dermatosis neutrofílica",
+        "C": "Esplenomegalia, adenopatías y autoanticuerpos",
+        "D": "Granulocitosis y monocitosis con esplenomegalia"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Granulocitosis y monocitosis con esplenomegalia. RALD por KRAS: Mutación somática GOF de KRAS. Granulocitosis y monocitosis con esplenomegalia.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a SHU atípico autoinmune?",
+      "options": {
+        "A": "ALPS-FAS",
+        "B": "Deficiencia de CSF2RA",
+        "C": "MSMD",
+        "D": "SHU atípico"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SHU atípico. La tabla vincula SHU atípico autoinmune con SHU atípico.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Proteinosis alveolar pulmonar autoinmune?",
+      "options": {
+        "A": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "B": "T, B e Ig normales",
+        "C": "Aumento de T alfa-beta CD4-CD8- y de B CD5+",
+        "D": "Linfopenia T, B reducidos e Ig normales"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T, B e Ig normales. Proteinosis alveolar pulmonar autoinmune: T, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué entidad se asocia a mutación somática gof de kras?",
+      "options": {
+        "A": "Criopirinopatía somática",
+        "B": "Proteinosis alveolar pulmonar autoinmune",
+        "C": "RALD por KRAS",
+        "D": "Infecciones víricas críticas por autoanticuerpos"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RALD por KRAS. RALD por KRAS: Mutación somática GOF de KRAS. Granulocitosis y monocitosis con esplenomegalia.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué entidad combina asma y colitis eosinofílica con lesiones cutáneas asimétricas?",
+      "options": {
+        "A": "Good",
+        "B": "JAK1 GOF somático",
+        "C": "VEXAS",
+        "D": "RALD por NRAS"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 GOF somático. La combinación figura en la entrada de JAK1.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Angioedema adquirido?",
+      "options": {
+        "A": "Linfopenia T, B reducidos e Ig normales",
+        "B": "T naïve reducidos, B e Ig normales",
+        "C": "T, B e Ig normales",
+        "D": "NK y dendríticas plasmocitoides reducidas"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T, B e Ig normales. Angioedema adquirido: T, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué hallazgo renal se recoge en VEXAS?",
+      "options": {
+        "A": "Agenesia renal",
+        "B": "Glomerulonefritis membranosa",
+        "C": "Nefritis intersticial",
+        "D": "SHU atípico"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Nefritis intersticial. La tabla incluye nefritis intersticial en VEXAS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué vacuna se asocia a reacciones adversas en la entrada de anti-IFN tipo I?",
+      "options": {
+        "A": "Fiebre amarilla YFV-17D",
+        "B": "Tétanos",
+        "C": "Neumococo conjugada",
+        "D": "Hepatitis B"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebre amarilla YFV-17D. La tabla recoge reacciones a la vacuna viva atenuada YFV-17D.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Inmunodeficiencia adquirida antimicobacteriana?",
+      "options": {
+        "A": "T e Ig normales, B reducidos",
+        "B": "T naïve reducidos, B e Ig normales",
+        "C": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "D": "NK y dendríticas plasmocitoides reducidas"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T naïve reducidos, B e Ig normales. Inmunodeficiencia adquirida antimicobacteriana: T naïve reducidos, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 35,
+      "stem": "¿Cuál es el mecanismo asociado a Infecciones víricas críticas por autoanticuerpos?",
+      "options": {
+        "A": "Mutación somática GOF de TLR8",
+        "B": "Mutación somática GOF de KRAS",
+        "C": "Autoanticuerpos anti-IFN tipo I (alfa y omega)",
+        "D": "Mutación somática GOF de NRAS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-IFN tipo I (alfa y omega). Infecciones víricas críticas por autoanticuerpos: Autoanticuerpos anti-IFN tipo I (alfa y omega). COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Criopirinopatía somática?",
+      "options": {
+        "A": "Micobacterias ambientales, Talaromyces y Salmonella",
+        "B": "Activación espontánea de la vía alternativa del complemento",
+        "C": "Exantema urticarial, artropatía y signos neurológicos",
+        "D": "Nevus epidérmico verrugoso inflamatorio lineal y colitis eosinofílica"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Exantema urticarial, artropatía y signos neurológicos. Criopirinopatía somática: Mutación somática de NLRP3. Exantema urticarial, artropatía y signos neurológicos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué asociación es correcta?",
+      "options": {
+        "A": "Anti-GM-CSF y angioedema",
+        "B": "Anti-factor H y candidiasis",
+        "C": "Anti-IL-6 y fenotipo similar a deficiencia de STAT3",
+        "D": "Anti-IL-27 y proteinosis"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-IL-6 y fenotipo similar a deficiencia de STAT3. La entrada anti-IL-6 se vincula a infecciones estafilocócicas y STAT3.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a Inmunodeficiencia adquirida antimicobacteriana?",
+      "options": {
+        "A": "CMC",
+        "B": "CAPS",
+        "C": "SHU atípico",
+        "D": "MSMD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MSMD. La tabla vincula Inmunodeficiencia adquirida antimicobacteriana con MSMD.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 39,
+      "stem": "¿Cuál es el mecanismo asociado a Candidiasis mucocutánea por autoanticuerpos?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-17A y/o anti-IL-17F",
+        "B": "Mutación somática GOF de NRAS",
+        "C": "Mutación somática GOF de STAT5B",
+        "D": "Mutación somática GOF de JAK1 S703I"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-IL-17A y/o anti-IL-17F. Candidiasis mucocutánea por autoanticuerpos: Autoanticuerpos anti-IL-17A y/o anti-IL-17F. Candidiasis mucocutánea crónica y endocrinopatía.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para ALPS-SFAS?",
+      "options": {
+        "A": "T, B e Ig normales",
+        "B": "T naïve reducidos, B e Ig normales",
+        "C": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "D": "Aumento de T alfa-beta CD4-CD8- y de B CD5+"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de T alfa-beta CD4-CD8- y de B CD5+. ALPS-SFAS: Aumento de T alfa-beta CD4-CD8- y de B CD5+.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 41,
+      "stem": "¿Cuál es el mecanismo asociado a Mononucleosis esporádica y EBV crónico?",
+      "options": {
+        "A": "Autoanticuerpos anti-inhibidor de C1",
+        "B": "Mutación somática de NLRP3",
+        "C": "Autoanticuerpos anti-factor H",
+        "D": "Autoanticuerpos anti-IL-27"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-IL-27. Mononucleosis esporádica y EBV crónico: Autoanticuerpos anti-IL-27. Mononucleosis infecciosa e infección activa crónica por EBV.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Síndrome de Good?",
+      "options": {
+        "A": "T, B e Ig normales",
+        "B": "T normales y linfocitosis B",
+        "C": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "D": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas. Síndrome de Good: CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-ifn-gamma?",
+      "options": {
+        "A": "Síndrome de Good",
+        "B": "Mononucleosis esporádica y EBV crónico",
+        "C": "Proteinosis alveolar pulmonar autoinmune",
+        "D": "Inmunodeficiencia adquirida antimicobacteriana"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Inmunodeficiencia adquirida antimicobacteriana. Inmunodeficiencia adquirida antimicobacteriana: Autoanticuerpos anti-IFN-gamma. Micobacterias ambientales, Talaromyces y Salmonella.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para SHU atípico autoinmune?",
+      "options": {
+        "A": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja",
+        "B": "Citopenias graves, infecciones y médula hipocelular",
+        "C": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada",
+        "D": "Activación espontánea de la vía alternativa del complemento"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Activación espontánea de la vía alternativa del complemento. SHU atípico autoinmune: Autoanticuerpos anti-factor H. Activación espontánea de la vía alternativa del complemento.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 45,
+      "stem": "¿Cuál es el mecanismo asociado a Angioedema adquirido?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-17A y/o anti-IL-17F",
+        "B": "Autoanticuerpos anti-IL-27",
+        "C": "Mutación somática GOF de TLR8",
+        "D": "Autoanticuerpos anti-inhibidor de C1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-inhibidor de C1. Angioedema adquirido: Autoanticuerpos anti-inhibidor de C1. Angioedema por autoanticuerpos contra un regulador de C1.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para RALD por NRAS?",
+      "options": {
+        "A": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "B": "T e Ig normales, B reducidos",
+        "C": "Aumento de fosforilación de STAT3 en T y STAT6 en B",
+        "D": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aumento de T alfa-beta dobles negativos y linfocitosis B. RALD por NRAS: Aumento de T alfa-beta dobles negativos y linfocitosis B.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 47,
+      "stem": "¿Cuál es el mecanismo asociado a Criopirinopatía somática?",
+      "options": {
+        "A": "Mutación somática GOF de KRAS",
+        "B": "Mutación somática de NLRP3",
+        "C": "Mutación somática GOF de TLR8",
+        "D": "Autoanticuerpos anti-IL-17A y/o anti-IL-17F"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática de NLRP3. Criopirinopatía somática: Mutación somática de NLRP3. Exantema urticarial, artropatía y signos neurológicos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para TLR8 GOF somático?",
+      "options": {
+        "A": "Mononucleosis infecciosa e infección activa crónica por EBV",
+        "B": "Candidiasis mucocutánea crónica y endocrinopatía",
+        "C": "Citopenias graves, infecciones y médula hipocelular",
+        "D": "Exantema urticarial, artropatía y signos neurológicos"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Citopenias graves, infecciones y médula hipocelular. TLR8 GOF somático: Mutación somática GOF de TLR8. Citopenias graves, infecciones y médula hipocelular.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué autoanticuerpo se menciona específicamente en el contexto de timoma en una nota de la tabla?",
+      "options": {
+        "A": "Anti-IL-23",
+        "B": "Anti-inhibidor de C1",
+        "C": "Anti-factor H",
+        "D": "Anti-IL-27"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-IL-23. La nota b menciona anti-IL-23 en timoma.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué entidad se asocia a mutación somática de nlrp3?",
+      "options": {
+        "A": "Criopirinopatía somática",
+        "B": "Inmunodeficiencia adquirida antimicobacteriana",
+        "C": "Mononucleosis esporádica y EBV crónico",
+        "D": "RALD por KRAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Criopirinopatía somática. Criopirinopatía somática: Mutación somática de NLRP3. Exantema urticarial, artropatía y signos neurológicos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a ALPS-SFAS?",
+      "options": {
+        "A": "Deficiencia de STAT3",
+        "B": "JAK1 germinal",
+        "C": "ALPS-FAS",
+        "D": "MSMD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPS-FAS. La tabla vincula ALPS-SFAS con ALPS-FAS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué pareja de citocinas figura en la entrada de candidiasis mucocutánea?",
+      "options": {
+        "A": "IFN-alfa e IFN-omega",
+        "B": "IL-17A e IL-17F",
+        "C": "IL-12 e IL-23",
+        "D": "IL-6 e IL-27"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL-17A e IL-17F. La tabla recoge autoanticuerpos contra IL-17A y/o IL-17F.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué entidad incluye una disminución de células dendríticas plasmocitoides?",
+      "options": {
+        "A": "RALD por KRAS",
+        "B": "ALPS-SFAS",
+        "C": "TLR8 GOF somático",
+        "D": "Criopirinopatía somática"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR8 GOF somático. La reducción de pDC figura en TLR8 GOF.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 54,
+      "stem": "¿Cuál es el mecanismo asociado a RALD por NRAS?",
+      "options": {
+        "A": "Autoanticuerpos anti-GM-CSF",
+        "B": "Autoanticuerpos contra diversas citocinas, incluidos IFN tipo I",
+        "C": "Mutación somática GOF de TLR8",
+        "D": "Mutación somática GOF de NRAS"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática GOF de NRAS. RALD por NRAS: Mutación somática GOF de NRAS. Esplenomegalia, adenopatías y autoanticuerpos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 55,
+      "stem": "¿Cuál es el mecanismo asociado a Infección cutánea estafilocócica recurrente?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-6",
+        "B": "Autoanticuerpos anti-factor H",
+        "C": "Autoanticuerpos anti-IFN-gamma",
+        "D": "Mutación somática GOF de STAT5B"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-IL-6. Infección cutánea estafilocócica recurrente: Autoanticuerpos anti-IL-6. Infecciones cutáneas recurrentes por estafilococos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué citocina es la diana de los autoanticuerpos que fenocopian la deficiencia de IL27RA?",
+      "options": {
+        "A": "GM-CSF",
+        "B": "IL-17F",
+        "C": "IL-6",
+        "D": "IL-27"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL-27. La nueva entrada anti-IL-27 se vincula a la deficiencia de IL27RA.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a Candidiasis mucocutánea por autoanticuerpos?",
+      "options": {
+        "A": "Deficiencia de IL27RA",
+        "B": "Deficiencia de CSF2RA",
+        "C": "MSMD",
+        "D": "CMC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CMC. La tabla vincula Candidiasis mucocutánea por autoanticuerpos con CMC.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué entidad se asocia a mutación somática gof de tlr8?",
+      "options": {
+        "A": "Infección cutánea estafilocócica recurrente",
+        "B": "TLR8 GOF somático",
+        "C": "Inmunodeficiencia adquirida antimicobacteriana",
+        "D": "JAK1 GOF somático"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR8 GOF somático. TLR8 GOF somático: Mutación somática GOF de TLR8. Citopenias graves, infecciones y médula hipocelular.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos contra diversas citocinas, incluidos ifn tipo i?",
+      "options": {
+        "A": "Inmunodeficiencia adquirida antimicobacteriana",
+        "B": "RALD por KRAS",
+        "C": "Síndrome de Good",
+        "D": "Criopirinopatía somática"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Síndrome de Good. Síndrome de Good: Autoanticuerpos contra diversas citocinas, incluidos IFN tipo I. Timoma, hipogammaglobulinemia y aplasia pura de serie roja.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué entidad se asocia a mutación somática gof de jak1 s703i?",
+      "options": {
+        "A": "ALPS-SFAS",
+        "B": "Candidiasis mucocutánea por autoanticuerpos",
+        "C": "Angioedema adquirido",
+        "D": "JAK1 GOF somático"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 GOF somático. JAK1 GOF somático: Mutación somática GOF de JAK1 S703I. Nevus epidérmico verrugoso inflamatorio lineal y colitis eosinofílica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Síndrome hipereosinofílico por STAT5B?",
+      "options": {
+        "A": "Candidiasis mucocutánea crónica y endocrinopatía",
+        "B": "Eosinofilia, dermatitis atópica, urticaria y diarrea",
+        "C": "Exantema urticarial, artropatía y signos neurológicos",
+        "D": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Eosinofilia, dermatitis atópica, urticaria y diarrea. Síndrome hipereosinofílico por STAT5B: Mutación somática GOF de STAT5B. Eosinofilia, dermatitis atópica, urticaria y diarrea.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-gm-csf?",
+      "options": {
+        "A": "Proteinosis alveolar pulmonar autoinmune",
+        "B": "Síndrome de Good",
+        "C": "RALD por KRAS",
+        "D": "ALPS-SFAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteinosis alveolar pulmonar autoinmune. Proteinosis alveolar pulmonar autoinmune: Autoanticuerpos anti-GM-CSF. Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para TLR8 GOF somático?",
+      "options": {
+        "A": "T naïve reducidos, B e Ig normales",
+        "B": "T e Ig normales, B reducidos",
+        "C": "NK y dendríticas plasmocitoides reducidas",
+        "D": "T normales y linfocitosis B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NK y dendríticas plasmocitoides reducidas. TLR8 GOF somático: NK y dendríticas plasmocitoides reducidas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para VEXAS?",
+      "options": {
+        "A": "Anemia macrocítica, condritis y dermatosis neutrofílica",
+        "B": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada",
+        "C": "Candidiasis mucocutánea crónica y endocrinopatía",
+        "D": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anemia macrocítica, condritis y dermatosis neutrofílica. VEXAS: Mutación somática de UBA1. Anemia macrocítica, condritis y dermatosis neutrofílica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a RALD por NRAS?",
+      "options": {
+        "A": "Deficiencia de STAT3",
+        "B": "ALPS-like",
+        "C": "CAPS",
+        "D": "CMC"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPS-like. La tabla vincula RALD por NRAS con ALPS-like.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué patrón de Ig se recoge en ALPS-SFAS y ambas entradas RALD?",
+      "options": {
+        "A": "Solo IgA ausente",
+        "B": "Siempre ausentes",
+        "C": "Normales o elevadas",
+        "D": "Siempre IgG baja"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Normales o elevadas. Las tres entradas indican Ig normales o elevadas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué entidad se asocia a mutación somática de uba1?",
+      "options": {
+        "A": "VEXAS",
+        "B": "Criopirinopatía somática",
+        "C": "Infección cutánea estafilocócica recurrente",
+        "D": "RALD por NRAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VEXAS. VEXAS: Mutación somática de UBA1. Anemia macrocítica, condritis y dermatosis neutrofílica.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a Proteinosis alveolar pulmonar autoinmune?",
+      "options": {
+        "A": "Deficiencia de IL27RA",
+        "B": "Deficiencia de CSF2RA",
+        "C": "JAK1 germinal",
+        "D": "CMC"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiencia de CSF2RA. La tabla vincula Proteinosis alveolar pulmonar autoinmune con Deficiencia de CSF2RA.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Angioedema adquirido?",
+      "options": {
+        "A": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja",
+        "B": "Eosinofilia, dermatitis atópica, urticaria y diarrea",
+        "C": "Granulocitosis y monocitosis con esplenomegalia",
+        "D": "Angioedema por autoanticuerpos contra un regulador de C1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Angioedema por autoanticuerpos contra un regulador de C1. Angioedema adquirido: Autoanticuerpos anti-inhibidor de C1. Angioedema por autoanticuerpos contra un regulador de C1.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué citocina se asocia a la defensa antimicobacteriana en la fenocopia de MSMD?",
+      "options": {
+        "A": "IFN-omega",
+        "B": "IL-6",
+        "C": "IFN-gamma",
+        "D": "IL-27"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFN-gamma. La fenocopia de MSMD se atribuye a anti-IFN-gamma.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Infección cutánea estafilocócica recurrente?",
+      "options": {
+        "A": "Linfopenia T, B reducidos e Ig normales",
+        "B": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas",
+        "C": "T e Ig normales, B reducidos",
+        "D": "Aumento de fosforilación de STAT3 en T y STAT6 en B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T e Ig normales, B reducidos. Infección cutánea estafilocócica recurrente: T e Ig normales, B reducidos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué entidad se asocia a mutación somática gof de stat5b?",
+      "options": {
+        "A": "Síndrome hipereosinofílico por STAT5B",
+        "B": "Síndrome de Good",
+        "C": "RALD por KRAS",
+        "D": "Candidiasis mucocutánea por autoanticuerpos"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Síndrome hipereosinofílico por STAT5B. Síndrome hipereosinofílico por STAT5B: Mutación somática GOF de STAT5B. Eosinofilia, dermatitis atópica, urticaria y diarrea.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-factor h?",
+      "options": {
+        "A": "VEXAS",
+        "B": "SHU atípico autoinmune",
+        "C": "Infección cutánea estafilocócica recurrente",
+        "D": "Mononucleosis esporádica y EBV crónico"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SHU atípico autoinmune. SHU atípico autoinmune: Autoanticuerpos anti-factor H. Activación espontánea de la vía alternativa del complemento.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué mecanismo comparten las dos entradas RALD?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-6",
+        "B": "GOF somática de genes RAS",
+        "C": "Autoanticuerpos anti-IFN",
+        "D": "LOF germinal de FAS"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GOF somática de genes RAS. KRAS y NRAS se describen como GOF somáticas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "Anti-GM-CSF y proteinosis",
+        "B": "Anti-IL-27 y angioedema adquirido",
+        "C": "Anti-IL-6 e infección estafilocócica",
+        "D": "Anti-factor H y SHU atípico"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-IL-27 y angioedema adquirido. Anti-IL-27 se asocia a EBV, no a angioedema.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué inmunoglobulinas pueden estar elevadas en TLR8 GOF somático?",
+      "options": {
+        "A": "Solo IgG",
+        "B": "Solo IgE",
+        "C": "Ninguna en todos los casos",
+        "D": "IgM e IgA"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM e IgA. La tabla indica IgG normal o baja e IgM/IgA elevadas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para RALD por NRAS?",
+      "options": {
+        "A": "Activación espontánea de la vía alternativa del complemento",
+        "B": "Exantema urticarial, artropatía y signos neurológicos",
+        "C": "Esplenomegalia, adenopatías y autoanticuerpos",
+        "D": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Esplenomegalia, adenopatías y autoanticuerpos. RALD por NRAS: Mutación somática GOF de NRAS. Esplenomegalia, adenopatías y autoanticuerpos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para Candidiasis mucocutánea por autoanticuerpos?",
+      "options": {
+        "A": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "B": "NK y dendríticas plasmocitoides reducidas",
+        "C": "T, B e Ig normales",
+        "D": "Aumento de fosforilación de STAT3 en T y STAT6 en B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T, B e Ig normales. Candidiasis mucocutánea por autoanticuerpos: T, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 79,
+      "stem": "¿Cuántas entradas se atribuyen a variantes somáticas?",
+      "options": {
+        "A": "2",
+        "B": "17",
+        "C": "9",
+        "D": "8"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "8. La tabla enumera ocho entradas somáticas.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-il-27?",
+      "options": {
+        "A": "RALD por KRAS",
+        "B": "SHU atípico autoinmune",
+        "C": "Síndrome de Good",
+        "D": "Mononucleosis esporádica y EBV crónico"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mononucleosis esporádica y EBV crónico. Mononucleosis esporádica y EBV crónico: Autoanticuerpos anti-IL-27. Mononucleosis infecciosa e infección activa crónica por EBV.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para VEXAS?",
+      "options": {
+        "A": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "B": "Aumento de T alfa-beta CD4-CD8- y de B CD5+",
+        "C": "T e Ig normales, B reducidos",
+        "D": "Linfopenia T, B reducidos e Ig normales"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfopenia T, B reducidos e Ig normales. VEXAS: Linfopenia T, B reducidos e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Mononucleosis esporádica y EBV crónico?",
+      "options": {
+        "A": "Timoma, hipogammaglobulinemia y aplasia pura de serie roja",
+        "B": "Mononucleosis infecciosa e infección activa crónica por EBV",
+        "C": "COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental",
+        "D": "Esplenomegalia, adenopatías y autoanticuerpos"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mononucleosis infecciosa e infección activa crónica por EBV. Mononucleosis esporádica y EBV crónico: Autoanticuerpos anti-IL-27. Mononucleosis infecciosa e infección activa crónica por EBV.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Infecciones víricas críticas por autoanticuerpos?",
+      "options": {
+        "A": "Eosinofilia, dermatitis atópica, urticaria y diarrea",
+        "B": "Nevus epidérmico verrugoso inflamatorio lineal y colitis eosinofílica",
+        "C": "COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental",
+        "D": "Granulocitosis y monocitosis con esplenomegalia"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental. Infecciones víricas críticas por autoanticuerpos: Autoanticuerpos anti-IFN tipo I (alfa y omega). COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Inmunodeficiencia adquirida antimicobacteriana?",
+      "options": {
+        "A": "Micobacterias ambientales, Talaromyces y Salmonella",
+        "B": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes",
+        "C": "Angioedema por autoanticuerpos contra un regulador de C1",
+        "D": "Exantema urticarial, artropatía y signos neurológicos"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Micobacterias ambientales, Talaromyces y Salmonella. Inmunodeficiencia adquirida antimicobacteriana: Autoanticuerpos anti-IFN-gamma. Micobacterias ambientales, Talaromyces y Salmonella.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué enfermedad o grupo de enfermedades figura como equivalente o similar a JAK1 GOF somático?",
+      "options": {
+        "A": "Deficiencia de STAT3",
+        "B": "CMC",
+        "C": "ALPS-like",
+        "D": "JAK1 germinal"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 germinal. La tabla vincula JAK1 GOF somático con JAK1 germinal.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 86,
+      "stem": "¿Cuál es el mecanismo asociado a RALD por KRAS?",
+      "options": {
+        "A": "Autoanticuerpos anti-IL-6",
+        "B": "Autoanticuerpos anti-GM-CSF",
+        "C": "Autoanticuerpos anti-IL-27",
+        "D": "Mutación somática GOF de KRAS"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática GOF de KRAS. RALD por KRAS: Mutación somática GOF de KRAS. Granulocitosis y monocitosis con esplenomegalia.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 87,
+      "stem": "¿Cuál es el mecanismo asociado a Inmunodeficiencia adquirida antimicobacteriana?",
+      "options": {
+        "A": "Autoanticuerpos anti-IFN-gamma",
+        "B": "Autoanticuerpos anti-inhibidor de C1",
+        "C": "Mutación somática de NLRP3",
+        "D": "Autoanticuerpos anti-IL-6"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-IFN-gamma. Inmunodeficiencia adquirida antimicobacteriana: Autoanticuerpos anti-IFN-gamma. Micobacterias ambientales, Talaromyces y Salmonella.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué variante concreta de JAK1 se recoge?",
+      "options": {
+        "A": "S703I",
+        "B": "D816V",
+        "C": "V617F",
+        "D": "S505N"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "S703I. La entrada especifica JAK1 S703I.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 89,
+      "stem": "¿Cuál es el mecanismo asociado a TLR8 GOF somático?",
+      "options": {
+        "A": "Autoanticuerpos anti-GM-CSF",
+        "B": "Autoanticuerpos anti-IL-27",
+        "C": "Mutación somática GOF de TLR8",
+        "D": "Mutación somática de UBA1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mutación somática GOF de TLR8. TLR8 GOF somático: Mutación somática GOF de TLR8. Citopenias graves, infecciones y médula hipocelular.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué entidad combina timoma con ausencia de linfocitos B?",
+      "options": {
+        "A": "RALD",
+        "B": "Good",
+        "C": "ALPS-SFAS",
+        "D": "VEXAS"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Good. Good presenta timoma, ausencia de B e hipogammaglobulinemia.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué entidad se asocia a autoanticuerpos anti-il-6?",
+      "options": {
+        "A": "Infección cutánea estafilocócica recurrente",
+        "B": "TLR8 GOF somático",
+        "C": "Síndrome hipereosinofílico por STAT5B",
+        "D": "VEXAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Infección cutánea estafilocócica recurrente. Infección cutánea estafilocócica recurrente: Autoanticuerpos anti-IL-6. Infecciones cutáneas recurrentes por estafilococos.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué distingue a RALD por KRAS del perfil T descrito para ALPS-SFAS?",
+      "options": {
+        "A": "Aumento obligatorio de T dobles negativos",
+        "B": "Ausencia de todos los T",
+        "C": "T circulantes normales",
+        "D": "Ausencia de CD8"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T circulantes normales. La tabla describe T normales en KRAS y aumento de dobles negativos en ALPS-SFAS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué entidad incluye un aumento de B CD5+ con número total de B normal?",
+      "options": {
+        "A": "ALPS-SFAS",
+        "B": "TLR8 GOF",
+        "C": "VEXAS",
+        "D": "Good"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPS-SFAS. Es el perfil B descrito para ALPS-SFAS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué entidad se asocia a inflamación refractaria de inicio tardío?",
+      "options": {
+        "A": "Criopirinopatía somática",
+        "B": "ALPS-SFAS",
+        "C": "VEXAS",
+        "D": "RALD por NRAS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VEXAS. La descripción de VEXAS destaca el inicio tardío y refractariedad.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué entidad presenta fosforilación aumentada de STAT3 en linfocitos T?",
+      "options": {
+        "A": "JAK1 GOF somático",
+        "B": "RALD por KRAS",
+        "C": "TLR8 GOF somático",
+        "D": "VEXAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 GOF somático. La tabla recoge este hallazgo en JAK1 S703I.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 96,
+      "stem": "¿Cuál es el mecanismo asociado a SHU atípico autoinmune?",
+      "options": {
+        "A": "Mutación somática GOF de STAT5B",
+        "B": "Autoanticuerpos anti-factor H",
+        "C": "Mutación somática GOF de KRAS",
+        "D": "Autoanticuerpos anti-IFN-gamma"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoanticuerpos anti-factor H. SHU atípico autoinmune: Autoanticuerpos anti-factor H. Activación espontánea de la vía alternativa del complemento.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para RALD por KRAS?",
+      "options": {
+        "A": "NK y dendríticas plasmocitoides reducidas",
+        "B": "CD4 reducidos, CD8 aumentados, ausencia de B e Ig bajas",
+        "C": "Linfopenia T, B reducidos e Ig normales",
+        "D": "T normales y linfocitosis B"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t10-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T normales y linfocitosis B. RALD por KRAS: T normales y linfocitosis B.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué asociación de mecanismo y enfermedad es incorrecta?",
+      "options": {
+        "A": "UBA1 somático y RALD",
+        "B": "NLRP3 somático y criopirinopatía",
+        "C": "FAS somático y ALPS-SFAS",
+        "D": "KRAS somático y RALD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t10-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "UBA1 somático y RALD. UBA1 se asocia a VEXAS.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué manifestación o conjunto de manifestaciones recoge la IUIS para Proteinosis alveolar pulmonar autoinmune?",
+      "options": {
+        "A": "COVID-19 crítico, gripe crítica o encefalitis por virus del Nilo Occidental",
+        "B": "Apoptosis linfocitaria defectuosa y citopenias autoinmunes",
+        "C": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada",
+        "D": "Activación espontánea de la vía alternativa del complemento"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t10-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada. Proteinosis alveolar pulmonar autoinmune: Autoanticuerpos anti-GM-CSF. Proteinosis alveolar, meningitis criptocócica y nocardiosis diseminada.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué perfil inmunológico recoge la tabla 10 para SHU atípico autoinmune?",
+      "options": {
+        "A": "Aumento de T alfa-beta dobles negativos y linfocitosis B",
+        "B": "T, B e Ig normales",
+        "C": "Aumento de T alfa-beta CD4-CD8- y de B CD5+",
+        "D": "T normales y linfocitosis B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t10-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "T, B e Ig normales. SHU atípico autoinmune: T, B e Ig normales.",
+      "subtopic": "IUIS 2024 · Tabla 10"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

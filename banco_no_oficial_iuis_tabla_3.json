@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 3 · Deficiencias predominantemente de anticuerpos",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen causa la agammaglobulinemia ligada al X?",
+      "options": {
+        "A": "IGLL1",
+        "B": "BTK",
+        "C": "BLNK",
+        "D": "IGHM"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BTK BTK es el defecto clásico ligado al X.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué patrón de herencia presenta la deficiencia de cadena pesada μ?",
+      "options": {
+        "A": "AD",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR IGHM presenta herencia autosómica recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué gen codifica la cadena ligera sustituta λ5?",
+      "options": {
+        "A": "CD79A",
+        "B": "IGHM",
+        "C": "IGKC",
+        "D": "IGLL1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IGLL1 IGLL1 corresponde a λ5.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué gen corresponde a Igα?",
+      "options": {
+        "A": "CD79B",
+        "B": "CD79A",
+        "C": "CD81",
+        "D": "CD19"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD79A Igα es CD79A.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué gen corresponde a Igβ?",
+      "options": {
+        "A": "CD21",
+        "B": "CD79A",
+        "C": "CD20",
+        "D": "CD79B"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD79B Igβ es CD79B.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué perfil caracteriza a la agammaglobulinemia clásica?",
+      "options": {
+        "A": "Ig normales y B elevados",
+        "B": "IgA aislada baja",
+        "C": "IgM alta y B normales",
+        "D": "Descenso de todos los isotipos y B muy reducidos"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Descenso de todos los isotipos y B muy reducidos La primera subtabla agrupa defectos con B muy reducidos o ausentes.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué defecto conserva típicamente el número de pro-B pese a la agammaglobulinemia?",
+      "options": {
+        "A": "NFKB2",
+        "B": "PIK3R1 bialélico",
+        "C": "BTK",
+        "D": "IKZF1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BTK En BTK se describen pro-B normales.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué defecto de PI3K se asocia a agammaglobulinemia AR y enfermedad inflamatoria intestinal?",
+      "options": {
+        "A": "PIK3R1 APDS2",
+        "B": "PIK3CD deficiencia",
+        "C": "PTEN LOF",
+        "D": "PIK3CD GOF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3CD deficiencia La deficiencia de p110δ puede asociar EII.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué defecto de PI3K AR se asocia a citopenias y pro-B disminuidos?",
+      "options": {
+        "A": "PIK3CG",
+        "B": "PIK3R1",
+        "C": "PIK3CD GOF",
+        "D": "PTEN"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3R1 La deficiencia de p85 reduce los pro-B.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué factor de transcripción E47 puede causar agammaglobulinemia AD o AR?",
+      "options": {
+        "A": "IKZF1",
+        "B": "SPI1",
+        "C": "TCF3",
+        "D": "PAX5"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TCF3 La tabla recoge ambas herencias para TCF3.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué gen causa deficiencia de ZIP7?",
+      "options": {
+        "A": "SLC39A7",
+        "B": "SLC19A1",
+        "C": "SEC61A1",
+        "D": "ATP6AP1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC39A7 ZIP7 corresponde a SLC39A7.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué asociación orienta a deficiencia de ZIP7?",
+      "options": {
+        "A": "Atresia intestinal y polimicrogiria",
+        "B": "Alopecia y endocrinopatía",
+        "C": "Sordera y anemia sideroblástica",
+        "D": "Dermatosis ampollosa y trombocitopenia"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Dermatosis ampollosa y trombocitopenia La dermatosis ampollosa es un rasgo diferencial de ZIP7.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué gen causa el síndrome de Hoffman de la tabla 3?",
+      "options": {
+        "A": "TCF3",
+        "B": "FNIP1",
+        "C": "TOP2B",
+        "D": "TRNT1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TOP2B TOP2B se asocia a dismorfia facial y anomalías de extremidades.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué herencia presenta el síndrome de Hoffman por TOP2B?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD TOP2B figura como autosómico dominante.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué defecto asocia agammaglobulinemia, neutropenia y neumonía intersticial?",
+      "options": {
+        "A": "FNIP1",
+        "B": "CD81",
+        "C": "IGLL1",
+        "D": "BTK"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FNIP1 FNIP1 puede asociar neutropenia grave o intermitente y fibrosis pulmonar.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué gen codifica PU.1?",
+      "options": {
+        "A": "IKZF1",
+        "B": "SPI1",
+        "C": "TCF3",
+        "D": "PAX5"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SPI1 SPI1 codifica PU.1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué herencia presenta la deficiencia de PU.1?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD SPI1 figura como AD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué perfil de Ig corresponde a la IDCV sin defecto genético especificado?",
+      "options": {
+        "A": "Todos los isotipos normales",
+        "B": "IgA aislada baja",
+        "C": "IgM aislada ausente",
+        "D": "IgG baja e IgA y/o IgM bajas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgG baja e IgA y/o IgM bajas Es el perfil descrito en la tabla para IDCV.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué complicación no infecciosa se recoge en IDCV?",
+      "options": {
+        "A": "Dermatosis ampollosa obligatoria",
+        "B": "Citopenias autoinmunes",
+        "C": "Atresia intestinal universal",
+        "D": "Sordera congénita obligatoria"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Citopenias autoinmunes La IDCV puede asociar citopenias, granulomas y linfoproliferación.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué gen causa APDS1?",
+      "options": {
+        "A": "PIK3CD",
+        "B": "PIK3CG",
+        "C": "PTEN",
+        "D": "PIK3R1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3CD APDS1 se debe a GOF de PIK3CD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué gen causa APDS2?",
+      "options": {
+        "A": "PIK3CD",
+        "B": "PI4KA",
+        "C": "PIK3R1",
+        "D": "PIK3CG"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3R1 APDS2 se asocia a PIK3R1 AD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué mecanismo caracteriza APDS1?",
+      "options": {
+        "A": "LOF de AICDA",
+        "B": "GOF de CARD11",
+        "C": "GOF de PIK3CD",
+        "D": "LOF bialélica de PIK3CD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GOF de PIK3CD APDS1 implica activación de p110δ.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué perfil de B es típico de APDS?",
+      "options": {
+        "A": "Expansión exclusiva de plasmablastos",
+        "B": "Memoria reducida y transicionales aumentados",
+        "C": "Memoria aumentada y transicionales ausentes",
+        "D": "Ausencia universal de todos los B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Memoria reducida y transicionales aumentados La tabla recoge memoria baja y transicionales altos.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué perfil de Ig es típico de APDS1?",
+      "options": {
+        "A": "IgG alta e IgM ausente",
+        "B": "IgA alta aislada",
+        "C": "IgM normal o alta con IgG e IgA bajas",
+        "D": "Ig normales obligatoriamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM normal o alta con IgG e IgA bajas APDS1 puede simular un perfil hiper-IgM.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué complicación vírica se describe en APDS1?",
+      "options": {
+        "A": "Viremia EBV con o sin CMV",
+        "B": "Encefalitis por HSV como rasgo exclusivo",
+        "C": "Ninguna infección vírica",
+        "D": "Viremia por VIH obligatoria"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Viremia EBV con o sin CMV EBV y CMV aparecen en la descripción de APDS1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué defecto AD por LOF asocia hipogammaglobulinemia, linfoproliferación y retraso del desarrollo?",
+      "options": {
+        "A": "CD79A",
+        "B": "AICDA",
+        "C": "PTEN",
+        "D": "UNG"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PTEN PTEN LOF presenta esa combinación.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué defecto puede abolir la expresión de CD19 sin afectar directamente a su gen?",
+      "options": {
+        "A": "CD21",
+        "B": "TACI",
+        "C": "CD81",
+        "D": "CD20"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD81 CD81 puede fenocopiar la deficiencia de CD19.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué gen codifica CD20?",
+      "options": {
+        "A": "TNFRSF13C",
+        "B": "CD79B",
+        "C": "MS4A1",
+        "D": "CR2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MS4A1 MS4A1 corresponde a CD20.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué gen codifica CD21?",
+      "options": {
+        "A": "CR2",
+        "B": "TNFRSF13B",
+        "C": "MS4A1",
+        "D": "CD81"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CR2 CR2 corresponde a CD21.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué defecto se asocia a IgG baja con IgM e IgA normales o elevadas?",
+      "options": {
+        "A": "IGKC",
+        "B": "BTK",
+        "C": "CD20",
+        "D": "AID AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD20 Es el perfil recogido para CD20.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué gen codifica TACI?",
+      "options": {
+        "A": "TNFRSF13B",
+        "B": "TNFSF13",
+        "C": "TNFSF12",
+        "D": "TNFRSF13C"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFRSF13B TACI es TNFRSF13B.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué gen codifica BAFF-R?",
+      "options": {
+        "A": "TNFSF12",
+        "B": "TNFSF13",
+        "C": "TNFRSF13B",
+        "D": "TNFRSF13C"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFRSF13C BAFF-R es TNFRSF13C.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué gen codifica APRIL?",
+      "options": {
+        "A": "TNFRSF13C",
+        "B": "TNFRSF13B",
+        "C": "TNFSF12",
+        "D": "TNFSF13"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFSF13 APRIL corresponde a TNFSF13.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué gen codifica TWEAK?",
+      "options": {
+        "A": "TNFSF13",
+        "B": "TNFRSF13C",
+        "C": "TNFSF12",
+        "D": "TNFRSF13B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFSF12 TWEAK corresponde a TNFSF12.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué afirmación sobre variantes monoalélicas de TACI es correcta?",
+      "options": {
+        "A": "Siempre causan enfermedad plenamente penetrante",
+        "B": "Solo existen variantes ligadas al X",
+        "C": "Nunca modifican el riesgo de enfermedad",
+        "D": "Pueden encontrarse en personas sanas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pueden encontrarse en personas sanas La nota de la tabla advierte de penetrancia variable y efecto modificador.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué patrón de herencia presenta BAFF-R en la tabla?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR TNFRSF13C figura como AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué defecto asocia verrugas, trombocitopenia y neutropenia?",
+      "options": {
+        "A": "APRIL",
+        "B": "BAFF-R",
+        "C": "TWEAK",
+        "D": "CD21"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TWEAK TWEAK puede presentar estas manifestaciones.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué defecto asocia anemia sideroblástica congénita y sordera?",
+      "options": {
+        "A": "TRNT1",
+        "B": "SLC39A7",
+        "C": "NFKB2",
+        "D": "TOP2B"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TRNT1 TRNT1 presenta anemia sideroblástica, sordera y retraso del desarrollo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen se asocia a hipogammaglobulinemia y endocrinopatías?",
+      "options": {
+        "A": "UNG",
+        "B": "NFKB2",
+        "C": "IGLL1",
+        "D": "CD79B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NFKB2 Las endocrinopatías son un rasgo de NFKB2.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué herencia comparten las deficiencias NFKB1 y NFKB2 de esta tabla?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "XL",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD Ambas figuran como AD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué defecto asocia EPOC, citopenias autoinmunes y tiroiditis autoinmune?",
+      "options": {
+        "A": "IGKC",
+        "B": "CD20",
+        "C": "INO80",
+        "D": "NFKB1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NFKB1 NFKB1 presenta estas complicaciones.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué gen codifica IKAROS?",
+      "options": {
+        "A": "TCF3",
+        "B": "IKZF1",
+        "C": "SPI1",
+        "D": "IKZF2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKZF1 IKZF1 codifica IKAROS.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué neoplasia se asocia a haploinsuficiencia de IKZF1?",
+      "options": {
+        "A": "Leucemia linfoblástica aguda",
+        "B": "Melanoma como rasgo exclusivo",
+        "C": "Carcinoma renal como rasgo típico",
+        "D": "Feocromocitoma"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Leucemia linfoblástica aguda La tabla recoge riesgo aumentado de LLA.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué evolución de B e Ig se describe en haploinsuficiencia de IKZF1?",
+      "options": {
+        "A": "Disminución con la edad",
+        "B": "Aumento constante con la edad",
+        "C": "Normalización obligatoria neonatal",
+        "D": "Ausencia de cambios en todos los pacientes"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Disminución con la edad Los B y las Ig pueden disminuir con la edad.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué defecto AD se asocia a hipogammaglobulinemia con IgA ausente e inflamación?",
+      "options": {
+        "A": "CD79A",
+        "B": "IGKC",
+        "C": "IRF2BP2",
+        "D": "IGHM"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF2BP2 IRF2BP2 presenta ese perfil.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué defecto ligado al X asocia hepatopatía y cobre bajo?",
+      "options": {
+        "A": "SH3KBP1",
+        "B": "ATP6AP1",
+        "C": "BTK",
+        "D": "CD40LG"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ATP6AP1 ATP6AP1 asocia hepatopatía, leucopenia y cobre bajo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué defecto AR asocia hipogammaglobulinemia, falta de anticuerpos y bronquiectasias?",
+      "options": {
+        "A": "NFKB2",
+        "B": "SEC61A1",
+        "C": "ARHGEF1",
+        "D": "SPI1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ARHGEF1 ARHGEF1 figura con ese fenotipo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué gen codifica CIN85?",
+      "options": {
+        "A": "ARHGEF1",
+        "B": "SH3KBP1",
+        "C": "PIK3CG",
+        "D": "SEC61A1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SH3KBP1 CIN85 corresponde a SH3KBP1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué herencia presenta CIN85?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL SH3KBP1 figura como ligado al X.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué defecto AD asocia hipogammaglobulinemia e infecciones respiratorias graves recurrentes?",
+      "options": {
+        "A": "ARHGEF1",
+        "B": "MOGS",
+        "C": "SEC61A1",
+        "D": "UNG"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SEC61A1 SEC61A1 presenta herencia AD y ese fenotipo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué defecto de glucosilación se incluye en la tabla 3?",
+      "options": {
+        "A": "CD81",
+        "B": "TCF3",
+        "C": "MOGS",
+        "D": "AICDA"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MOGS MOGS corresponde al trastorno congénito de glucosilación IIb.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué perfil de B se describe en MOGS?",
+      "options": {
+        "A": "B normales con IgA alta aislada",
+        "B": "B siempre ausentes",
+        "C": "B de memoria siempre aumentados",
+        "D": "B aumentados con Ig bajas"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B aumentados con Ig bajas MOGS puede presentar B elevados pese a hipogammaglobulinemia.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué defecto de PI3K se asocia a eosinofilia y cuadro similar a HLH?",
+      "options": {
+        "A": "PI4KA",
+        "B": "PIK3R1 APDS2",
+        "C": "PIK3CD GOF",
+        "D": "PIK3CG"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3CG PIK3CG AR puede asociar citopenias, eosinofilia y HLH-like.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué gen codifica BOB1?",
+      "options": {
+        "A": "POU2AF1",
+        "B": "SPI1",
+        "C": "TCF3",
+        "D": "PAX5"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POU2AF1 BOB1 corresponde a POU2AF1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué complicación neurológica se describe como posible en BOB1?",
+      "options": {
+        "A": "Ataxia sin infección en todos los casos",
+        "B": "Polimicrogiria universal",
+        "C": "Sordera aislada obligatoria",
+        "D": "Tetraparesia progresiva por posible infección vírica crónica del SNC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Tetraparesia progresiva por posible infección vírica crónica del SNC La tabla recoge posible infección crónica del SNC con tetraparesia.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué gen causa deficiencia de AID?",
+      "options": {
+        "A": "INO80",
+        "B": "AICDA",
+        "C": "MSH6",
+        "D": "UNG"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AICDA AICDA codifica AID.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué diferencia la deficiencia AR de AID de la forma AD descrita?",
+      "options": {
+        "A": "Ambas son ligadas al X",
+        "B": "La AR conserva hipermutación y la AD la elimina",
+        "C": "La AD siempre elimina los B",
+        "D": "La AR altera hipermutación somática y la AD la conserva"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La AR altera hipermutación somática y la AD la conserva La tabla diferencia ambas formas por hipermutación somática.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 58,
+      "stem": "¿Dónde se localizan las variantes de AICDA AD descritas?",
+      "options": {
+        "A": "Dominio de BTK",
+        "B": "Señal de exportación nuclear",
+        "C": "Región transmembrana de CD19",
+        "D": "Promotor de IGHM"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Señal de exportación nuclear La forma AD se vincula a la señal de exportación nuclear.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué hallazgo histológico es característico de AID y UNG?",
+      "options": {
+        "A": "Granulomas caseificantes universales",
+        "B": "Ausencia obligatoria de centros germinales",
+        "C": "Ausencia de folículos en todos los casos",
+        "D": "Centros germinales aumentados"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Centros germinales aumentados Ambas deficiencias pueden presentar centros germinales grandes.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué herencia presenta UNG?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR UNG figura como AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué defecto AR presenta IgG e IgA bajas, IgM alta e infecciones bacterianas graves?",
+      "options": {
+        "A": "INO80",
+        "B": "NFKB2",
+        "C": "IGKC",
+        "D": "CD21"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "INO80 INO80 aparece en el grupo hiper-IgM.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué defecto del grupo hiper-IgM se asocia a historia personal o familiar de cáncer?",
+      "options": {
+        "A": "APRIL",
+        "B": "UNG",
+        "C": "CD20",
+        "D": "MSH6"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MSH6 MSH6 se asocia a predisposición a cáncer.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué defecto asocia alteraciones de cambio de isotipo e hipermutación, citopenias autoinmunes y centros germinales hiperplásicos?",
+      "options": {
+        "A": "BAFF-R",
+        "B": "IGKC",
+        "C": "CD81",
+        "D": "CTNNBL1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CTNNBL1 CTNNBL1 presenta esa combinación.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué defecto asocia alopecia areata, infecciones leves e hipogammaglobulinemia?",
+      "options": {
+        "A": "CD79B",
+        "B": "IGHM",
+        "C": "BTK",
+        "D": "APRIL"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "APRIL La deficiencia de APRIL puede asociar alopecia areata.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué perfil de B se describe en APRIL?",
+      "options": {
+        "A": "Expansión exclusiva de pro-B",
+        "B": "Ausencia completa de B",
+        "C": "B totales normales y memoria reducida",
+        "D": "B de memoria aumentados"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B totales normales y memoria reducida APRIL reduce B de memoria sin reducir necesariamente los totales.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué región cromosómica contiene los defectos de cadena pesada de Ig descritos?",
+      "options": {
+        "A": "14q32",
+        "B": "11q23",
+        "C": "22q11",
+        "D": "Xq28"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "14q32 La tabla indica mutaciones o deleciones en 14q32.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué perfil de cadenas ligeras caracteriza la deficiencia de IGKC?",
+      "options": {
+        "A": "Todas las Ig presentan cadena lambda",
+        "B": "Solo IgM con cadena kappa",
+        "C": "Ausencia de ambas cadenas",
+        "D": "Todas las Ig presentan cadena kappa"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Todas las Ig presentan cadena lambda La deficiencia de kappa deja Ig con cadena lambda.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué herencia presenta IGKC?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR IGKC figura como AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué perfil caracteriza la deficiencia selectiva de IgA?",
+      "options": {
+        "A": "IgA alta con IgG baja",
+        "B": "Todos los isotipos bajos",
+        "C": "IgA ausente con otros isotipos normales",
+        "D": "IgG e IgM ausentes"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgA ausente con otros isotipos normales La deficiencia selectiva de IgA conserva los demás isotipos.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué alteración define la deficiencia específica de anticuerpos con Ig normales?",
+      "options": {
+        "A": "Respuesta reducida a antígenos específicos",
+        "B": "Ausencia total de B",
+        "C": "IgG indetectable",
+        "D": "IgM persistentemente elevada"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Respuesta reducida a antígenos específicos La alteración es funcional, con Ig y B normales.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué respuesta vacunal se describe en hipogammaglobulinemia transitoria de la infancia?",
+      "options": {
+        "A": "Conservada",
+        "B": "Exclusivamente IgE",
+        "C": "Exclusivamente IgM sin especificidad",
+        "D": "Siempre ausente"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Conservada La tabla recoge capacidad normal de producir anticuerpos vacunales.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué perfil de Ig recoge la tabla para hipogammaglobulinemia transitoria de la infancia?",
+      "options": {
+        "A": "IgG e IgA disminuidas",
+        "B": "IgM aislada ausente",
+        "C": "IgG e IgA elevadas",
+        "D": "IgA aislada elevada"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgG e IgA disminuidas Se describe descenso de IgG e IgA.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué mecanismo causa BENTA?",
+      "options": {
+        "A": "CARD11 GOF",
+        "B": "AICDA LOF",
+        "C": "CARD11 LOF bialélica",
+        "D": "BTK LOF"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CARD11 GOF BENTA se asocia a CARD11 GOF AD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué vía está constitutivamente activada en BENTA?",
+      "options": {
+        "A": "JAK3 exclusivamente",
+        "B": "NF-κB",
+        "C": "Complemento terminal",
+        "D": "Recombinación V(D)J"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NF-κB CARD11 GOF activa constitutivamente NF-κB.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué perfil celular orienta a BENTA?",
+      "options": {
+        "A": "Linfocitosis B policlonal",
+        "B": "Ausencia de NK exclusivamente",
+        "C": "Ausencia de B",
+        "D": "Neutropenia aislada"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfocitosis B policlonal BENTA presenta expansión policlonal B.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué respuesta a vacunas se describe en BENTA?",
+      "options": {
+        "A": "Normal obligatoriamente",
+        "B": "Siempre aumentada",
+        "C": "Deficiente",
+        "D": "Exclusivamente mediada por IgE"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiente La respuesta vacunal puede ser pobre.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué infección se destaca en la deficiencia selectiva de IgM?",
+      "options": {
+        "A": "EBV universal",
+        "B": "Neumocócica",
+        "C": "Micobacteriana como rasgo exclusivo",
+        "D": "Candidiasis como rasgo exclusivo"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Neumocócica La tabla destaca infecciones neumocócicas y bacterianas.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "CD21 – MS4A1",
+        "B": "CD81 – CD81",
+        "C": "CD20 – MS4A1",
+        "D": "CD21 – CR2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD21 – MS4A1 CD21 es CR2, no MS4A1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué asociación de herencia es incorrecta?",
+      "options": {
+        "A": "BTK – AR clásica",
+        "B": "NFKB2 – AD",
+        "C": "CD19 – AR",
+        "D": "CD81 – AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BTK – AR clásica BTK clásica es ligada al X.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué asociación clínica es incorrecta?",
+      "options": {
+        "A": "ZIP7 – dermatosis ampollosa",
+        "B": "NFKB2 – endocrinopatías",
+        "C": "TRNT1 – dermatosis ampollosa como rasgo distintivo",
+        "D": "ATP6AP1 – hepatopatía"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TRNT1 – dermatosis ampollosa como rasgo distintivo La dermatosis ampollosa distingue ZIP7; TRNT1 asocia anemia sideroblástica.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué asociación es correcta?",
+      "options": {
+        "A": "PIK3CD GOF – APDS2",
+        "B": "PTEN – BENTA",
+        "C": "PIK3CG – APDS1",
+        "D": "PIK3R1 AD – APDS2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PIK3R1 AD – APDS2 APDS2 corresponde a PIK3R1 AD.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué pareja comparte un fenotipo hiper-IgM con B generalmente normales?",
+      "options": {
+        "A": "BTK e IGHM",
+        "B": "AID y UNG",
+        "C": "IGLL1 y CD79A",
+        "D": "PAX5 y BTK"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AID y UNG AID y UNG pertenecen al grupo de defectos de cambio de isotipo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué defecto de la tabla 3 puede presentar glomerulonefritis y fenotipo de deficiencia de CD19?",
+      "options": {
+        "A": "TCF3",
+        "B": "CD81",
+        "C": "IGKC",
+        "D": "AICDA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD81 CD81 puede abolir CD19 y se recoge glomerulonefritis en este grupo.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué defecto AR se asocia a glomerulonefritis postestreptocócica y urticaria?",
+      "options": {
+        "A": "NFKB2",
+        "B": "SH3KBP1",
+        "C": "RAC2",
+        "D": "SPI1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAC2 RAC2 presenta esas manifestaciones en la tabla 3.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué patrón de Ig se recoge para TWEAK?",
+      "options": {
+        "A": "IgM e IgA bajas y falta de anticuerpos antineumocócicos",
+        "B": "IgE aislada elevada",
+        "C": "IgM elevada con IgG ausente obligatoriamente",
+        "D": "Todas las Ig elevadas"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM e IgA bajas y falta de anticuerpos antineumocócicos TWEAK se asocia a IgM e IgA bajas y respuesta antineumocócica deficiente.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 86,
+      "stem": "¿Cuál de los siguientes genes es una incorporación de 2024 a la tabla 3?",
+      "options": {
+        "A": "AICDA",
+        "B": "CD19",
+        "C": "BTK",
+        "D": "PAX5"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PAX5 PAX5 es uno de los tres nuevos defectos.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué herencia presenta el nuevo defecto de PAX5?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La entrada de PAX5 se describe como AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué hallazgo de B se describe en el caso de PAX5?",
+      "options": {
+        "A": "CD19 e IgD reducidos en B transicionales y naïve maduros",
+        "B": "Plasmablastos aumentados",
+        "C": "CD19 aumentado en todos los B",
+        "D": "Memoria B expandida"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD19 e IgD reducidos en B transicionales y naïve maduros La tabla describe CD19 e IgD reducidos.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué rasgo no inmunológico se recoge en PAX5?",
+      "options": {
+        "A": "Trastorno del espectro autista",
+        "B": "Anemia sideroblástica congénita",
+        "C": "Endocrinopatía como rasgo principal",
+        "D": "Dermatosis ampollosa"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Trastorno del espectro autista El caso descrito presenta autismo y alteraciones sensoriomotoras y cognitivas.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué población se describe ausente en sangre en el caso de PAX5?",
+      "options": {
+        "A": "Todos los NK",
+        "B": "Todos los T CD4",
+        "C": "Todos los neutrófilos",
+        "D": "Plasmablastos y B de memoria"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Plasmablastos y B de memoria La entrada describe ausencia de B de memoria, efectores naturales y plasmablastos.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué nuevo defecto asocia alteración del metabolismo mitocondrial de los B?",
+      "options": {
+        "A": "CD81",
+        "B": "KARS1",
+        "C": "PAX5",
+        "D": "PI4KA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "KARS1 KARS1 reduce número y actividad mitocondrial en B.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué herencia presenta KARS1 en esta tabla?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR Aunque afecta metabolismo mitocondrial, la herencia descrita es AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué manifestación orienta a KARS1?",
+      "options": {
+        "A": "Sordera neurosensorial y afectación neurológica central y periférica",
+        "B": "Dermatosis ampollosa aislada",
+        "C": "Linfocitosis B policlonal",
+        "D": "Alopecia areata aislada"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t3-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Sordera neurosensorial y afectación neurológica central y periférica KARS1 puede asociar sordera y afectación neurológica multisistémica.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué perfil inmunológico se describe en KARS1?",
+      "options": {
+        "A": "Respuesta vacunal siempre normal",
+        "B": "Linfocitosis B con Ig elevadas",
+        "C": "IgA aislada alta",
+        "D": "Linfopenia B, hipogammaglobulinemia y respuesta vacunal alterada"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfopenia B, hipogammaglobulinemia y respuesta vacunal alterada Es el perfil descrito en la entrada de KARS1.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué nuevo defecto se asocia a atresias intestinales múltiples y polimicrogiria?",
+      "options": {
+        "A": "BTK",
+        "B": "PI4KA",
+        "C": "PAX5",
+        "D": "KARS1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PI4KA PI4KA asocia manifestaciones gastrointestinales y neurológicas.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué herencia presenta PI4KA?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR PI4KA figura como AR.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué perfil de B se describe en PI4KA?",
+      "options": {
+        "A": "B totales y memoria aumentados",
+        "B": "B totales reducidos y escasos B de memoria",
+        "C": "Expansión exclusiva de plasmablastos",
+        "D": "B normales con IgE alta aislada"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B totales reducidos y escasos B de memoria PI4KA reduce B totales y de memoria.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué asociación clínica es correcta entre los nuevos defectos?",
+      "options": {
+        "A": "PI4KA – linfocitosis B policlonal",
+        "B": "KARS1 – centros germinales hiperplásicos como rasgo principal",
+        "C": "PI4KA – espasticidad y atresia intestinal",
+        "D": "PAX5 – dermatosis ampollosa"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t3-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PI4KA – espasticidad y atresia intestinal PI4KA puede asociar espasticidad y atresias intestinales.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué conjunto contiene exclusivamente los tres nuevos defectos de la tabla 3?",
+      "options": {
+        "A": "KARS1, CD81, NFKB2",
+        "B": "PAX5, BTK, AICDA",
+        "C": "PI4KA, UNG, TCF3",
+        "D": "PAX5, KARS1, PI4KA"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t3-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PAX5, KARS1, PI4KA Son las tres incorporaciones identificadas en la actualización.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué asociación de los nuevos defectos es incorrecta?",
+      "options": {
+        "A": "KARS1 – AR",
+        "B": "KARS1 – herencia mitocondrial",
+        "C": "PAX5 – AR",
+        "D": "PI4KA – AR"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t3-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "KARS1 – herencia mitocondrial La alteración mitocondrial de KARS1 no implica herencia mitocondrial.",
+      "subtopic": "IUIS 2024 · Tabla 3"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

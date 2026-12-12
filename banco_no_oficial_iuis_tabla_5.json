@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 5 · Defectos congénitos de los fagocitos",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen causa la neutropenia congénita grave tipo 1 (SCN1)?",
+      "options": {
+        "A": "G6PC3",
+        "B": "HAX1",
+        "C": "ELANE",
+        "D": "VPS45"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ELANE. ELANE codifica la elastasa neutrofílica y se asocia a SCN1.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué patrón de herencia presenta la neutropenia por ELANE?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD. La clasificación recoge herencia autosómica dominante.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué gen puede causar tanto neutropenia cíclica como neutropenia congénita grave?",
+      "options": {
+        "A": "USB1",
+        "B": "CTSC",
+        "C": "TAZ",
+        "D": "ELANE"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ELANE. Ambos fenotipos se recogen en la entrada ELANE.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué complicación hematológica se asocia a SCN1?",
+      "options": {
+        "A": "Esferocitosis hereditaria",
+        "B": "Hemofilia A",
+        "C": "Mielodisplasia o leucemia",
+        "D": "Talasemia alfa"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mielodisplasia o leucemia. La susceptibilidad a MDS/leucemia figura en la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué gen causa SCN2?",
+      "options": {
+        "A": "HAX1",
+        "B": "G6PC3",
+        "C": "GFI1",
+        "D": "ELANE"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GFI1. GFI1 corresponde a SCN2.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué hallazgo adicional orienta a deficiencia de GFI1?",
+      "options": {
+        "A": "Hiperqueratosis palmoplantar",
+        "B": "Proteinosis alveolar",
+        "C": "Linfopenia B y T",
+        "D": "Grupo sanguíneo Bombay"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfopenia B y T. GFI1 puede asociar linfopenia B/T.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué gen causa la enfermedad de Kostmann (SCN3)?",
+      "options": {
+        "A": "ELANE",
+        "B": "GFI1",
+        "C": "VPS45",
+        "D": "HAX1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HAX1. HAX1 es el defecto clásico de SCN3.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué herencia presenta SCN3 por HAX1?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. La deficiencia de HAX1 es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué manifestación se asocia a defectos de ambas isoformas de HAX1?",
+      "options": {
+        "A": "Grupo Bombay",
+        "B": "Alteraciones cognitivas y neurológicas",
+        "C": "Cardiopatía dilatada aislada",
+        "D": "Periodontitis aislada"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteraciones cognitivas y neurológicas. La afectación de ambas isoformas se vincula a manifestaciones neurológicas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué gen causa SCN4?",
+      "options": {
+        "A": "GFI1",
+        "B": "CSF3R",
+        "C": "G6PD",
+        "D": "G6PC3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "G6PC3. G6PC3 corresponde a SCN4.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué asociación orienta a deficiencia de G6PC3?",
+      "options": {
+        "A": "Obesidad y dismorfia facial",
+        "B": "Miopatía y aciduria metilglutacónica tipo II",
+        "C": "Cardiopatía estructural y angiectasias venosas",
+        "D": "Poiquilodermia y retinopatía"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cardiopatía estructural y angiectasias venosas. G6PC3 se asocia a anomalías cardíacas, urogenitales y venosas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué gen causa SCN5?",
+      "options": {
+        "A": "JAGN1",
+        "B": "VPS45",
+        "C": "HAX1",
+        "D": "VPS13B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VPS45. VPS45 corresponde a SCN5.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué combinación es característica de VPS45?",
+      "options": {
+        "A": "Fibrosis medular y nefromegalia",
+        "B": "Albinismo parcial y cardiomiopatía",
+        "C": "Hipoglucemia y cloro elevado en sudor",
+        "D": "Hiperqueratosis y periodontitis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fibrosis medular y nefromegalia. VPS45 asocia fibrosis medular, hematopoyesis extramedular y nefromegalia.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué gen está implicado en la glucogenosis tipo Ib?",
+      "options": {
+        "A": "G6PC3",
+        "B": "SLC37A4",
+        "C": "HYOU1",
+        "D": "G6PD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC37A4. SLC37A4, también denominado G6PT1, causa glucogenosis Ib.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué perfil metabólico orienta a glucogenosis Ib?",
+      "options": {
+        "A": "Hipoglucemia de ayuno, acidosis láctica e hiperlipidemia",
+        "B": "Hipercalcemia y cetosis aislada",
+        "C": "Hiperamonemia aislada",
+        "D": "Hiperglucemia y alcalosis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipoglucemia de ayuno, acidosis láctica e hiperlipidemia. La glucogenosis Ib asocia estos hallazgos y hepatomegalia.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué mecanismo de WAS causa neutropenia ligada al X?",
+      "options": {
+        "A": "Ganancia de función",
+        "B": "Pérdida completa de función bialélica",
+        "C": "Haploinsuficiencia autosómica",
+        "D": "Defecto mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ganancia de función. La neutropenia ligada al X por WAS se debe a GOF.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué gen causa el síndrome de Barth?",
+      "options": {
+        "A": "USB1",
+        "B": "CLPB",
+        "C": "TAZ",
+        "D": "SBDS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TAZ. TAZ es el gen del síndrome de Barth.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué combinación orienta a síndrome de Barth?",
+      "options": {
+        "A": "Retinopatía, poiquilodermia y neutropenia",
+        "B": "Cardiomiopatía, miopatía y neutropenia",
+        "C": "Fibrosis medular y nefromegalia",
+        "D": "Periodontitis e hiperqueratosis"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cardiomiopatía, miopatía y neutropenia. Barth combina afectación muscular y cardíaca con neutropenia.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué herencia presenta el síndrome de Barth?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AR",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL. Aunque afecta la función mitocondrial, TAZ tiene herencia ligada al X.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué gen causa el síndrome de Cohen?",
+      "options": {
+        "A": "USB1",
+        "B": "CLPB",
+        "C": "VPS13B",
+        "D": "VPS45"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VPS13B. VPS13B es el gen del síndrome de Cohen.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué rasgo orienta al síndrome de Cohen?",
+      "options": {
+        "A": "Obesidad con dismorfia y neutropenia",
+        "B": "Hemorragia por defecto de agregación",
+        "C": "Hipoglucemia de ayuno con acidosis láctica",
+        "D": "Proteinosis alveolar"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Obesidad con dismorfia y neutropenia. Cohen asocia obesidad, alteración del desarrollo y dismorfia.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué gen causa el síndrome de Clericuzio?",
+      "options": {
+        "A": "CTSC",
+        "B": "TAZ",
+        "C": "USB1",
+        "D": "FPR1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "USB1. USB1 causa poiquilodermia con neutropenia.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué manifestación distingue al síndrome de Clericuzio?",
+      "options": {
+        "A": "Nefromegalia",
+        "B": "Poiquilodermia y retinopatía",
+        "C": "Grupo Bombay",
+        "D": "Cardiomiopatía"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Poiquilodermia y retinopatía. La poiquilodermia y la retinopatía se recogen en la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué defecto se asocia a osteopenia y bloqueo de maduración mieloide?",
+      "options": {
+        "A": "JAGN1",
+        "B": "CCR2",
+        "C": "FPR1",
+        "D": "CYBB"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAGN1. JAGN1 asocia osteopenia y bloqueo madurativo.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué gen puede causar aciduria 3-metilglutacónica con cataratas y convulsiones?",
+      "options": {
+        "A": "GFI1",
+        "B": "CLPB",
+        "C": "ELANE",
+        "D": "TAZ"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CLPB. CLPB se asocia a alteraciones neurológicas y cataratas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué patrones de herencia recoge la tabla para CLPB?",
+      "options": {
+        "A": "Solo AD",
+        "B": "Solo XL",
+        "C": "AD y AR",
+        "D": "Solo mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD y AR. Se describen formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué gen codifica el receptor de G-CSF?",
+      "options": {
+        "A": "CSF2RA",
+        "B": "CXCR2",
+        "C": "CSF2RB",
+        "D": "CSF3R"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CSF3R. CSF3R codifica el receptor de G-CSF.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué defecto se asocia a falta de respuesta a G-CSF y respuesta a GM-CSF en el algoritmo fenotípico?",
+      "options": {
+        "A": "CYBA",
+        "B": "CSF3R",
+        "C": "ELANE",
+        "D": "ITGB2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CSF3R. La figura 13 señala esta diferencia para CSF3R.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué gen participa en remodelado de cromatina y diferenciación mieloide?",
+      "options": {
+        "A": "SMARCD2",
+        "B": "CYBB",
+        "C": "FPR1",
+        "D": "CTSC"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SMARCD2. SMARCD2 se relaciona con remodelado de cromatina y diferenciación mieloide.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué gen se asocia a neutrófilos con núcleos bilobulados y mala quimiotaxis?",
+      "options": {
+        "A": "CEBPE",
+        "B": "TAZ",
+        "C": "HAX1",
+        "D": "ELANE"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CEBPE. CEBPE afecta la maduración terminal y los gránulos específicos.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué gen clásico causa el síndrome de Shwachman-Diamond?",
+      "options": {
+        "A": "SBDS",
+        "B": "SRP54",
+        "C": "USB1",
+        "D": "G6PC3"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SBDS. SBDS es el gen clásico del síndrome.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué combinación orienta a Shwachman-Diamond?",
+      "options": {
+        "A": "Periodontitis aislada",
+        "B": "Pancitopenia, insuficiencia pancreática exocrina y condrodisplasia",
+        "C": "Proteinosis alveolar y BCG diseminada",
+        "D": "Neutrofilia, onfalitis y hemorragia"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pancitopenia, insuficiencia pancreática exocrina y condrodisplasia. La tríada se recoge para SBDS.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué otro gen se incluye en Shwachman-Diamond además de SBDS y EFL1?",
+      "options": {
+        "A": "DNAJC21",
+        "B": "GFI1",
+        "C": "ACTB",
+        "D": "DBF4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DNAJC21. DNAJC21 figura junto a SBDS y EFL1.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué herencia comparten SBDS, DNAJC21 y EFL1 en esta tabla?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. Los tres se clasifican como recesivos.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué defecto se asocia a hipoglucemia y complicaciones inflamatorias por alteración de la respuesta a proteínas desplegadas?",
+      "options": {
+        "A": "FERMT3",
+        "B": "CYBC1",
+        "C": "HYOU1",
+        "D": "G6PD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HYOU1. HYOU1 afecta la respuesta a proteínas desplegadas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué gen causa neutropenia con insuficiencia pancreática exocrina de herencia AD?",
+      "options": {
+        "A": "SRPRA",
+        "B": "SRP19",
+        "C": "SRP54",
+        "D": "SBDS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SRP54. SRP54 se distingue por herencia dominante.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué receptor está alterado en la neutropenia con mielocatexis y respuesta deficiente a CXCL8?",
+      "options": {
+        "A": "CXCR2",
+        "B": "CCR2",
+        "C": "CSF3R",
+        "D": "CSF2RB"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CXCR2. CXCR2 participa en la respuesta a CXCL8.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué perfil acompaña a la deficiencia de CXCR2?",
+      "options": {
+        "A": "Cardiomiopatía y miopatía",
+        "B": "Hemorragia grave y neutrofilia",
+        "C": "Gingivitis, úlceras orales e hipergammaglobulinemia",
+        "D": "Hipogammaglobulinemia y albinismo parcial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Gingivitis, úlceras orales e hipergammaglobulinemia. CXCR2 se asocia a mielocatexis y manifestaciones orales.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen causa LAD1?",
+      "options": {
+        "A": "FERMT3",
+        "B": "SLC35C1",
+        "C": "ITGB2",
+        "D": "RAC2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ITGB2. ITGB2 codifica CD18.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué marcador se evalúa por citometría en LAD1?",
+      "options": {
+        "A": "CD19",
+        "B": "CD40L",
+        "C": "CD127",
+        "D": "CD18"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CD18. La expresión de CD18 se correlaciona con la gravedad de LAD1.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué hallazgo orienta a LAD1?",
+      "options": {
+        "A": "Neutropenia cíclica",
+        "B": "Hipoglucemia de ayuno",
+        "C": "Cardiomiopatía",
+        "D": "Retraso en la caída del cordón umbilical con onfalitis"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Retraso en la caída del cordón umbilical con onfalitis. El retraso en la separación del cordón es característico.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué patrón hematológico es típico de LAD clásica?",
+      "options": {
+        "A": "Linfocitosis B aislada",
+        "B": "Eosinopenia aislada",
+        "C": "Leucocitosis con neutrofilia",
+        "D": "Agranulocitosis persistente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Leucocitosis con neutrofilia. La migración deficiente produce neutrofilia circulante.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué gen causa LAD2?",
+      "options": {
+        "A": "ITGB2",
+        "B": "WDR1",
+        "C": "FERMT3",
+        "D": "SLC35C1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC35C1. SLC35C1 corresponde a LAD2.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué fase de la adhesión leucocitaria está especialmente afectada en LAD2?",
+      "options": {
+        "A": "Síntesis de inmunoglobulinas",
+        "B": "Rodamiento",
+        "C": "Degranulación NK exclusivamente",
+        "D": "Estallido respiratorio"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Rodamiento. La tabla indica alteración del rolling y la quimiotaxis.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué grupo sanguíneo orienta a LAD2?",
+      "options": {
+        "A": "Bombay (hh)",
+        "B": "O convencional",
+        "C": "Rh negativo",
+        "D": "AB"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Bombay (hh). LAD2 se asocia al fenotipo hh.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué gen causa LAD3?",
+      "options": {
+        "A": "ACTB",
+        "B": "FERMT3",
+        "C": "ITGB2",
+        "D": "SLC35C1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FERMT3. FERMT3 corresponde a LAD3.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué dato distingue LAD3 de LAD1?",
+      "options": {
+        "A": "Úlceras cutáneas como único hallazgo",
+        "B": "Retraso del cordón como único hallazgo",
+        "C": "Neutrofilia como único hallazgo",
+        "D": "Diátesis hemorrágica por defecto de agregación plaquetaria"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Diátesis hemorrágica por defecto de agregación plaquetaria. LAD3 añade un defecto de agregación plaquetaria.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué herencia comparten LAD1, LAD2 y LAD3?",
+      "options": {
+        "A": "AD",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. Las tres se clasifican como autosómicas recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué mecanismo se recoge para RAC2 en la sección de motilidad?",
+      "options": {
+        "A": "AR GOF",
+        "B": "XL LOF",
+        "C": "Mitocondrial",
+        "D": "AD LOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD LOF. La entrada RAC2 de tabla 5 especifica AD LOF.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué defecto de motilidad puede presentar DHR anormal y fenotipo similar a EGC?",
+      "options": {
+        "A": "CCR2",
+        "B": "FPR1",
+        "C": "CTSC",
+        "D": "RAC2 LOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RAC2 LOF. La figura 14 destaca el fenotipo similar a EGC de RAC2.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué gen codifica beta-actina y se asocia a defecto de motilidad AD?",
+      "options": {
+        "A": "WDR1",
+        "B": "MKL1",
+        "C": "ACTB",
+        "D": "ITGB2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ACTB. ACTB se clasifica como dominante.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué gen se asocia a periodontitis juvenil localizada sin otros rasgos destacados?",
+      "options": {
+        "A": "CTSC",
+        "B": "FPR1",
+        "C": "FERMT3",
+        "D": "G6PC3"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FPR1. FPR1 altera la quimiotaxis inducida por péptidos formilados.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué gen causa el síndrome de Papillon-Lefèvre?",
+      "options": {
+        "A": "VPS13B",
+        "B": "USB1",
+        "C": "FPR1",
+        "D": "CTSC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CTSC. CTSC es el gen de Papillon-Lefèvre.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué hallazgo distingue Papillon-Lefèvre de periodontitis juvenil por FPR1?",
+      "options": {
+        "A": "Hipoglucemia",
+        "B": "Hiperqueratosis palmoplantar",
+        "C": "Cardiomiopatía",
+        "D": "Mielocatexis"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hiperqueratosis palmoplantar. La hiperqueratosis puede acompañar a la periodontitis en CTSC.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué defecto asocia estomatitis grave y herniación del núcleo neutrofílico?",
+      "options": {
+        "A": "WDR1",
+        "B": "FPR1",
+        "C": "ACTB",
+        "D": "ITGB2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WDR1. WDR1 se asocia a estos hallazgos y mala cicatrización.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué gen se asocia a cloro elevado en sudor e insuficiencia pancreática?",
+      "options": {
+        "A": "SBDS",
+        "B": "CFTR",
+        "C": "DNAJC21",
+        "D": "SRP54"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CFTR. CFTR causa fibrosis quística.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué gen se relaciona con neutropenia, inmunodeficiencia combinada y expresión alterada de genes del citoesqueleto?",
+      "options": {
+        "A": "MKL1",
+        "B": "G6PD",
+        "C": "ELANE",
+        "D": "CSF3R"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MKL1. La entrada MKL1 describe alteración de genes del citoesqueleto.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué gen causa la forma ligada al X de enfermedad granulomatosa crónica (EGC)?",
+      "options": {
+        "A": "NCF2",
+        "B": "CYBB",
+        "C": "CYBA",
+        "D": "NCF1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CYBB. CYBB codifica gp91phox.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué subunidad de la NADPH oxidasa codifica CYBA?",
+      "options": {
+        "A": "gp91phox",
+        "B": "p67phox",
+        "C": "p47phox",
+        "D": "p22phox"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "p22phox. La figura 14 identifica CYBA con p22phox.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué gen codifica p47phox?",
+      "options": {
+        "A": "NCF1",
+        "B": "NCF2",
+        "C": "CYBA",
+        "D": "NCF4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NCF1. NCF1 corresponde a p47phox.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué gen codifica p67phox?",
+      "options": {
+        "A": "CYBB",
+        "B": "NCF1",
+        "C": "NCF4",
+        "D": "NCF2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NCF2. NCF2 corresponde a p67phox.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué gen codifica p40phox?",
+      "options": {
+        "A": "NCF1",
+        "B": "NCF4",
+        "C": "CYBA",
+        "D": "NCF2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NCF4. NCF4 corresponde a p40phox.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 63,
+      "stem": "¿Cuál de los siguientes genes causa EGC autosómica recesiva?",
+      "options": {
+        "A": "CYBB",
+        "B": "CYBC1",
+        "C": "ITGB2",
+        "D": "FERMT3"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CYBC1. CYBC1 figura entre los genes de EGC recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué asociación gen-herencia es INCORRECTA para EGC?",
+      "options": {
+        "A": "CYBB - XL",
+        "B": "NCF2 - AR",
+        "C": "CYBA - AR",
+        "D": "NCF1 - XL"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NCF1 - XL. NCF1 tiene herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué función está afectada en EGC?",
+      "options": {
+        "A": "Rodamiento dependiente de selectinas exclusivamente",
+        "B": "Recombinación V(D)J",
+        "C": "Cambio de isotipo",
+        "D": "Producción de superóxido y capacidad microbicida"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Producción de superóxido y capacidad microbicida. La tabla identifica defecto de producción de superóxido.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué prueba funcional se utiliza en el algoritmo de EGC?",
+      "options": {
+        "A": "KREC",
+        "B": "TREC",
+        "C": "DHR",
+        "D": "CH50"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DHR. La figura 14 emplea DHR o NBT.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué prueba alternativa a DHR aparece en el algoritmo de defectos funcionales?",
+      "options": {
+        "A": "ELISPOT de IFN-gamma",
+        "B": "AH50",
+        "C": "NBT",
+        "D": "Test de Coombs"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NBT. NBT es la alternativa indicada en la figura 14.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué manifestación no infecciosa es característica de EGC?",
+      "options": {
+        "A": "Poiquilodermia",
+        "B": "Cardiomiopatía congénita",
+        "C": "Hiperqueratosis palmoplantar aislada",
+        "D": "Granulomas obstructivos y enfermedad inflamatoria intestinal"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Granulomas obstructivos y enfermedad inflamatoria intestinal. EGC puede presentar inflamación granulomatosa y afectación intestinal.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué hongo aparece destacado entre los patógenos de EGC?",
+      "options": {
+        "A": "Malassezia exclusivamente",
+        "B": "Trichophyton exclusivamente",
+        "C": "Aspergillus",
+        "D": "Pneumocystis exclusivamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aspergillus. Aspergillus figura en la lista de patógenos de EGC.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué bacteria es característica de EGC según la figura 14?",
+      "options": {
+        "A": "Burkholderia cepacia",
+        "B": "Mycoplasma pneumoniae",
+        "C": "Treponema pallidum",
+        "D": "Bordetella pertussis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Burkholderia cepacia. Burkholderia cepacia figura entre los patógenos destacados.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué microorganismo se recoge como causa de infecciones invasivas en EGC?",
+      "options": {
+        "A": "Serratia marcescens",
+        "B": "Helicobacter pylori",
+        "C": "Clostridioides difficile",
+        "D": "Vibrio cholerae"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Serratia marcescens. La figura 14 menciona Serratia invasiva.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué complicación puede asociarse a deleciones de CYBB que alcanzan el locus Kell?",
+      "options": {
+        "A": "Síndrome de Barth",
+        "B": "Fenotipo Bombay",
+        "C": "Fenotipo McLeod",
+        "D": "Síndrome de Cohen"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fenotipo McLeod. La tabla genotípica describe esta deleción contigua.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué defecto ligado al X puede producir DHR anormal y anemia hemolítica?",
+      "options": {
+        "A": "G6PD clase I",
+        "B": "CSF2RA",
+        "C": "WAS GOF",
+        "D": "TAZ"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "G6PD clase I. La figura 14 incluye G6PD clase I con hemólisis e infecciones.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué gen de proteinosis alveolar codifica la cadena beta del receptor de GM-CSF?",
+      "options": {
+        "A": "CSF2RA",
+        "B": "CXCR2",
+        "C": "CSF2RB",
+        "D": "CSF3R"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CSF2RB. CSF2RB corresponde a la cadena beta.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué herencia recoge la tabla para CSF2RB?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. CSF2RB se clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué particularidad genética presenta CSF2RA en la tabla?",
+      "options": {
+        "A": "Impronta materna exclusiva",
+        "B": "Variantes bialélicas en un gen pseudoautosómico",
+        "C": "Variantes exclusivamente mitocondriales",
+        "D": "GOF autosómica dominante"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Variantes bialélicas en un gen pseudoautosómico. La tabla especifica mutaciones bialélicas en gen pseudoautosómico.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué célula está especialmente afectada en proteinosis por CSF2RA o CSF2RB?",
+      "options": {
+        "A": "Macrófago alveolar",
+        "B": "Eosinófilo",
+        "C": "Célula plasmática",
+        "D": "Linfocito B"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Macrófago alveolar. El defecto afecta la señalización de GM-CSF en macrófagos alveolares.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué resultado de DHR orienta a proteinosis alveolar por defecto del receptor GM-CSF en la figura 14?",
+      "options": {
+        "A": "Patrón mosaico obligatorio",
+        "B": "Resultado necesariamente bimodal",
+        "C": "Ausencia universal de fluorescencia",
+        "D": "Normal"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Normal. La proteinosis se sitúa en la rama DHR normal.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué autoanticuerpo puede causar una fenocopia de proteinosis alveolar?",
+      "options": {
+        "A": "Anti-C1q",
+        "B": "Anti-CD40L",
+        "C": "Anti-IL-17A",
+        "D": "Anti-GM-CSF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-GM-CSF. La figura 14 recoge autoanticuerpos anti-GM-CSF.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué asociación es INCORRECTA?",
+      "options": {
+        "A": "LAMTOR2 - hiperqueratosis palmoplantar",
+        "B": "LAMTOR2 - retraso del crecimiento",
+        "C": "LAMTOR2 - hipogammaglobulinemia",
+        "D": "LAMTOR2 - albinismo parcial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LAMTOR2 - hiperqueratosis palmoplantar. La hiperqueratosis orienta a CTSC, no a LAMTOR2.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué gen se asocia a neutropenia, albinismo parcial y citotoxicidad CD8 reducida?",
+      "options": {
+        "A": "USB1",
+        "B": "TAZ",
+        "C": "LAMTOR2",
+        "D": "CEBPE"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LAMTOR2. LAMTOR2 afecta la biogénesis endosomal.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué asociación de herencia es INCORRECTA?",
+      "options": {
+        "A": "HAX1 - AR",
+        "B": "GFI1 - AR",
+        "C": "VPS45 - AR",
+        "D": "ELANE - AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GFI1 - AR. GFI1 se clasifica como AD.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué asociación clínica es INCORRECTA?",
+      "options": {
+        "A": "G6PC3 - anomalías urogenitales",
+        "B": "VPS13B - fibrosis medular y nefromegalia",
+        "C": "USB1 - poiquilodermia",
+        "D": "VPS45 - fibrosis medular"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VPS13B - fibrosis medular y nefromegalia. La fibrosis medular y nefromegalia orientan a VPS45.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué asociación de función es CORRECTA?",
+      "options": {
+        "A": "FPR1 - quimiotaxis inducida por péptidos formilados",
+        "B": "SLC35C1 - señalización GM-CSF",
+        "C": "CYBB - rodamiento leucocitario",
+        "D": "CSF2RB - síntesis de elastasa"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FPR1 - quimiotaxis inducida por péptidos formilados. FPR1 participa en quimiotaxis inducida por péptidos formilados.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué gen de neutropenia se asocia a alteración de translocación proteica al retículo endoplásmico?",
+      "options": {
+        "A": "HAX1",
+        "B": "GFI1",
+        "C": "VPS45",
+        "D": "SRP54"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SRP54. SRP54 interviene en la translocación proteica al RE.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 86,
+      "stem": "¿Cuál de los siguientes es un nuevo defecto de la tabla 5 de IUIS 2024?",
+      "options": {
+        "A": "CYBB",
+        "B": "ITGB2",
+        "C": "ELANE",
+        "D": "DBF4"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DBF4. DBF4 es una de las cuatro novedades declaradas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué herencia presenta la deficiencia de DBF4?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. DBF4 se clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué proceso está alterado en DBF4?",
+      "options": {
+        "A": "Ciclo celular",
+        "B": "Producción de anticuerpos",
+        "C": "Rodamiento leucocitario",
+        "D": "Señalización GM-CSF"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ciclo celular. La tabla señala alteración del ciclo celular.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué manifestación adicional se describe en DBF4?",
+      "options": {
+        "A": "Grupo Bombay",
+        "B": "Alteraciones del desarrollo neurocognitivo",
+        "C": "Proteinosis alveolar",
+        "D": "Hemorragia por agregación plaquetaria"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alteraciones del desarrollo neurocognitivo. DBF4 asocia alteraciones neurocognitivas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué pareja de genes nuevos se asocia a neutropenia e insuficiencia pancreática exocrina?",
+      "options": {
+        "A": "ITGB2 y FERMT3",
+        "B": "SRP19 y SRPRA",
+        "C": "CYBB y CYBA",
+        "D": "DBF4 y CCR2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SRP19 y SRPRA. SRP19 y SRPRA comparten esta entrada clínica.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué herencia presentan SRP19 y SRPRA?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. Ambos se clasifican como recesivos.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué rasgo ultraestructural se describe en SRP19/SRPRA?",
+      "options": {
+        "A": "Aumento de gránulos electrodensos plaquetarios",
+        "B": "Inclusiones eritrocitarias de hierro",
+        "C": "Ausencia de cilios respiratorios",
+        "D": "Reducción de gránulos electrodensos neutrofílicos"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Reducción de gránulos electrodensos neutrofílicos. La tabla describe reducción de gránulos electrodensos.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué complicación respiratoria se describe en SRP19/SRPRA?",
+      "options": {
+        "A": "Proteinosis alveolar como rasgo principal",
+        "B": "Hipertensión pulmonar aislada",
+        "C": "Neumotórax espontáneo aislado",
+        "D": "Bronquiectasias"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Bronquiectasias. Se describen infecciones pulmonares recurrentes con bronquiectasias.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué diferencia genética separa SRP54 de SRP19/SRPRA?",
+      "options": {
+        "A": "SRP54 es AR; los otros AD",
+        "B": "Todos son XL",
+        "C": "SRP54 es AD; SRP19/SRPRA son AR",
+        "D": "Todos son mitocondriales"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SRP54 es AD; SRP19/SRPRA son AR. La herencia permite distinguir estas entradas.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué nuevo defecto se incluye en el grupo de motilidad de tabla 5?",
+      "options": {
+        "A": "CCR2",
+        "B": "SRP19",
+        "C": "SRPRA",
+        "D": "DBF4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CCR2. CCR2 figura en el grupo de motilidad; los otros en neutropenias.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué herencia presenta la deficiencia de CCR2?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t5-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR. CCR2 se clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué ligando está implicado en el defecto migratorio de CCR2?",
+      "options": {
+        "A": "IL-7",
+        "B": "CCL2",
+        "C": "IL-21",
+        "D": "CXCL8"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t5-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CCL2. CCR2 altera la migración monocitaria dependiente de CCL2.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué célula presenta el defecto migratorio principal en CCR2?",
+      "options": {
+        "A": "Linfocito B",
+        "B": "Eritrocito",
+        "C": "Monocito",
+        "D": "Megacariocito"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t5-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Monocito. La tabla describe migración monocitaria deficiente.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué combinación orienta a CCR2?",
+      "options": {
+        "A": "Neutrofilia y hemorragia",
+        "B": "Cardiomiopatía y miopatía",
+        "C": "Poiquilodermia y retinopatía",
+        "D": "Proteinosis alveolar, enfermedad pulmonar poliquística e infección por BCG"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteinosis alveolar, enfermedad pulmonar poliquística e infección por BCG. CCR2 asocia proteinosis, enfermedad pulmonar poliquística progresiva e infecciones, incluida BCG.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué conjunto contiene exclusivamente los cuatro nuevos defectos de tabla 5?",
+      "options": {
+        "A": "CYBC1, NCF4, DBF4 y SRP19",
+        "B": "DBF4, HAX1, ITGB2 y SRPRA",
+        "C": "ELANE, SRP54, CCR2 y CYBB",
+        "D": "DBF4, SRP19, SRPRA y CCR2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t5-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DBF4, SRP19, SRPRA y CCR2. La nota final de la tabla genotípica enumera exactamente esos cuatro defectos.",
+      "subtopic": "IUIS 2024 · Tabla 5"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

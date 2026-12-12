@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 6 · Defectos de la inmunidad intrínseca e innata",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen codifica la cadena β1 compartida por los receptores de IL-12 e IL-23?",
+      "options": {
+        "A": "IL23R",
+        "B": "IL12RB1",
+        "C": "IL12RB2",
+        "D": "IFNGR1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL12RB1 IL12RB1 codifica la cadena β1 común.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué herencia presenta la deficiencia de IL12RB1?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La deficiencia es autosómica recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué gen codifica la subunidad p40 compartida por IL-12 e IL-23?",
+      "options": {
+        "A": "IL12B",
+        "B": "IL23R",
+        "C": "IL12RB1",
+        "D": "IL12RB2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL12B IL12B codifica p40.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué combinación infecciosa es característica del déficit de IL12RB1?",
+      "options": {
+        "A": "Dermatofitosis profunda aislada",
+        "B": "HSV-2 y VZV exclusivamente",
+        "C": "Neumococo y meningococo exclusivamente",
+        "D": "Micobacterias, Salmonella y candidiasis mucocutánea"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Micobacterias, Salmonella y candidiasis mucocutánea La tabla recoge las tres susceptibilidades.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué defecto afecta directamente a la unión y señalización del IFN-γ?",
+      "options": {
+        "A": "IFNGR1",
+        "B": "IL12B",
+        "C": "RORC",
+        "D": "TBX21"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFNGR1 IFNGR1 codifica la cadena receptora implicada en la unión.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué patrón de herencia puede presentar la deficiencia de IFNGR1?",
+      "options": {
+        "A": "AR o AD",
+        "B": "Solo XL",
+        "C": "Solo AD",
+        "D": "Solo AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR o AD Se describen formas dominantes y recesivas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué herencia presenta la deficiencia de IFNGR2 según la tabla?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR IFNGR2 se recoge como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué mecanismo de STAT1 se asocia a MSMD en la forma dominante?",
+      "options": {
+        "A": "LOF",
+        "B": "Ganancia de señal IL-17",
+        "C": "GOF",
+        "D": "Duplicación de CXCR4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LOF La pérdida de función dominante afecta a la respuesta a IFN-γ.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué gen puede causar MSMD ligada al X por defecto del estallido respiratorio restringido a macrófagos?",
+      "options": {
+        "A": "IFNGR2",
+        "B": "NCF1",
+        "C": "CYBB",
+        "D": "IL12B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CYBB Variantes específicas de CYBB afectan a monocitos y no a neutrófilos.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué variantes de CYBB recoge la tabla para MSMD aislada?",
+      "options": {
+        "A": "Q231P y T178P",
+        "B": "Q231P y P1104A",
+        "C": "P1104A y T178P",
+        "D": "P1104A en homocigosis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Q231P y T178P Q231P y T178P son las variantes indicadas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué gen se asocia a ausencia de monocitos y células dendríticas circulantes en su deficiencia recesiva?",
+      "options": {
+        "A": "IRF9",
+        "B": "IRF7",
+        "C": "IRF3",
+        "D": "IRF8"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF8 IRF8 AR altera el desarrollo mieloide.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué defecto dominante altera el desarrollo de cDC y células Th1* en MSMD?",
+      "options": {
+        "A": "STAT2",
+        "B": "IFNAR2",
+        "C": "IRF8",
+        "D": "IRF9"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF8 La forma AD de IRF8 afecta a estas poblaciones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué gen codifica la proteasa SPPL2a?",
+      "options": {
+        "A": "TRAF3IP2",
+        "B": "SPPL2A",
+        "C": "TICAM1",
+        "D": "TBX21"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SPPL2A SPPL2A se asocia a micobacterias y Salmonella.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué herencia tiene la deficiencia de SPPL2A?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR Se clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué variante homocigota de TYK2 se asocia a MSMD o tuberculosis?",
+      "options": {
+        "A": "P1104A",
+        "B": "Q231P",
+        "C": "T178P",
+        "D": "Ninguna de las anteriores"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "P1104A P1104A altera la respuesta a IL-23.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué citocina tiene alterada su respuesta en homocigotos TYK2 P1104A?",
+      "options": {
+        "A": "IL-17F",
+        "B": "IL-18",
+        "C": "IL-23",
+        "D": "CXCL12"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL-23 La tabla destaca el defecto de respuesta a IL-23.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué deficiencia asocia susceptibilidad a BCG y calcificaciones cerebrales?",
+      "options": {
+        "A": "FCGR3A",
+        "B": "ISG15",
+        "C": "CARD9",
+        "D": "TMC8"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ISG15 ISG15 AR presenta esta asociación.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué gen codifica RORγt?",
+      "options": {
+        "A": "TBX21",
+        "B": "IRF1",
+        "C": "STAT2",
+        "D": "RORC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RORC RORC codifica RORγt.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué defecto combina susceptibilidad a micobacterias y Candida con ausencia de células T productoras de IL-17A/F?",
+      "options": {
+        "A": "DBR1",
+        "B": "TMC6",
+        "C": "RORC",
+        "D": "IFNAR1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RORC RORC altera la producción de IFN-γ e IL-17.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué gen codifica T-bet?",
+      "options": {
+        "A": "IRF8",
+        "B": "IRF9",
+        "C": "TBX21",
+        "D": "RORC"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TBX21 TBX21 codifica T-bet.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué defecto impide la producción de IFN-γ por células T y NK del paciente?",
+      "options": {
+        "A": "IL17RC",
+        "B": "IFNGR2",
+        "C": "IFNAR2",
+        "D": "IFNG"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFNG IFNG afecta a la propia citocina.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué defecto de señalización se asocia a micobacterias, virus y carcinoma urotelial?",
+      "options": {
+        "A": "STAT1 GOF",
+        "B": "TLR8 GOF",
+        "C": "CXCR4 GOF",
+        "D": "JAK1 LOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "JAK1 LOF La tabla recoge JAK1 AR LOF con esas manifestaciones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué gen codifica EVER1?",
+      "options": {
+        "A": "TMC8",
+        "B": "CXCR4",
+        "C": "TMC6",
+        "D": "CIB1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TMC6 EVER1 corresponde a TMC6.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué gen codifica EVER2?",
+      "options": {
+        "A": "RPSA",
+        "B": "CIB1",
+        "C": "TMC6",
+        "D": "TMC8"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TMC8 EVER2 corresponde a TMC8.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué proteína forma un complejo con EVER1 y EVER2 en queratinocitos?",
+      "options": {
+        "A": "MYD88",
+        "B": "CARD9",
+        "C": "CIB1",
+        "D": "IRF9"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CIB1 CIB1 integra dicho complejo.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué virus se asocia a epidermodisplasia verruciforme típica?",
+      "options": {
+        "A": "CMV",
+        "B": "HSV-2",
+        "C": "VPH del grupo B1",
+        "D": "EBV"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "VPH del grupo B1 La tabla destaca VPH del grupo B1 y cáncer cutáneo.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué gen está afectado en el síndrome WHIM clásico?",
+      "options": {
+        "A": "CXCR2",
+        "B": "IL17RA",
+        "C": "CXCR4",
+        "D": "CCR2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CXCR4 WHIM se asocia a CXCR4.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué mecanismo genético caracteriza al WHIM clásico?",
+      "options": {
+        "A": "AR LOF",
+        "B": "AD GOF",
+        "C": "XL LOF",
+        "D": "AR GOF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF La señal de CXCR4 está aumentada.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué ligando induce una respuesta aumentada en WHIM?",
+      "options": {
+        "A": "CXCL8",
+        "B": "CCL2",
+        "C": "CXCL12",
+        "D": "IL-23"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CXCL12 CXCL12 es el ligando señalado.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué combinación es propia de WHIM?",
+      "options": {
+        "A": "Verrugas, hipercalcemia, ataxia y anemia",
+        "B": "Verrugas, hipogammaglobulinemia, infecciones y mielocatexis",
+        "C": "Micobacterias, calcificaciones, eczema y eosinofilia",
+        "D": "Candidiasis, sordera, neutrofilia y albinismo"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Verrugas, hipogammaglobulinemia, infecciones y mielocatexis Corresponde al acrónimo WHIM.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué mecanismo de STAT1 se asocia a infecciones víricas graves y micobacterias en la forma recesiva?",
+      "options": {
+        "A": "AD GOF de CXCR4",
+        "B": "AR LOF",
+        "C": "AD GOF",
+        "D": "XL LOF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR LOF La pérdida recesiva afecta a respuestas a interferones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué deficiencia se asocia a sarampión vacunal diseminado, gripe y Kawasaki atípico?",
+      "options": {
+        "A": "TMC8",
+        "B": "RPSA",
+        "C": "CARD9",
+        "D": "STAT2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT2 STAT2 AR presenta estas manifestaciones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué factor forma parte de la respuesta dependiente de ISGF3 y cuya deficiencia se asocia a gripe grave?",
+      "options": {
+        "A": "TBX21",
+        "B": "IRF1",
+        "C": "IRF8",
+        "D": "IRF9"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF9 IRF9 interviene en ISGF3.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué defecto altera la producción de interferones por células dendríticas plasmocitoides?",
+      "options": {
+        "A": "RPSA",
+        "B": "IRF7",
+        "C": "TMC6",
+        "D": "IL17RC"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF7 IRF7 interviene en la producción de interferones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué deficiencia se asocia a diseminación de la vacuna de fiebre amarilla y sarampión?",
+      "options": {
+        "A": "IL12RB2",
+        "B": "IFNAR1",
+        "C": "IL23R",
+        "D": "IFNGR1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFNAR1 IFNAR1 afecta a respuestas a IFN de tipo I.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué gen codifica CD16 en el defecto de función NK recogido en esta tabla?",
+      "options": {
+        "A": "CXCR4",
+        "B": "FCGR2A",
+        "C": "IFNAR2",
+        "D": "FCGR3A"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FCGR3A FCGR3A codifica CD16.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué gen codifica MDA5?",
+      "options": {
+        "A": "ZNFX1",
+        "B": "IRF7",
+        "C": "IFIH1",
+        "D": "NOS2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFIH1 IFIH1 codifica MDA5.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué mecanismo de IFIH1 se asocia a rinovirus y otros virus ARN?",
+      "options": {
+        "A": "AD GOF de STAT1",
+        "B": "AR LOF",
+        "C": "AD GOF",
+        "D": "XL GOF"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR LOF La tabla recoge pérdida de función recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué deficiencia se asocia a susceptibilidad grave a CMV con respuesta conservada a otros herpesvirus?",
+      "options": {
+        "A": "IL17F",
+        "B": "RPSA",
+        "C": "NOS2",
+        "D": "TMC6"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NOS2 NOS2 AR presenta esta susceptibilidad selectiva.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué gen se asocia a infecciones por virus ARN/ADN, micobacterias e inflamación multiorgánica precoz?",
+      "options": {
+        "A": "CIB1",
+        "B": "IL17RC",
+        "C": "ZNFX1",
+        "D": "RPSA"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ZNFX1 ZNFX1 AR combina infección e inflamación.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué grupo de genes de ARN polimerasa III se asocia a VZV grave?",
+      "options": {
+        "A": "TMC6, TMC8 y CIB1",
+        "B": "IL12B, IL12RB1 y IL23R",
+        "C": "IRF1, IRF8 y TBX21",
+        "D": "POLR3A, POLR3C y POLR3F"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POLR3A, POLR3C y POLR3F La tabla recoge los tres genes POLR3.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué herencia tienen los defectos de ARN polimerasa III asociados a VZV de esta tabla?",
+      "options": {
+        "A": "AR",
+        "B": "XL",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD Los tres se clasifican como AD.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué gen asociado a encefalitis herpética admite herencia AD y AR?",
+      "options": {
+        "A": "TLR3",
+        "B": "TBK1",
+        "C": "TRAF3",
+        "D": "IRF3"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR3 TLR3 tiene ambas formas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué gen codifica TRIF?",
+      "options": {
+        "A": "TRAF3IP2",
+        "B": "MYD88",
+        "C": "TICAM1",
+        "D": "TIRAP"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TICAM1 TICAM1 codifica TRIF.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué herencia tiene la deficiencia de UNC93B1 asociada a encefalitis HSV-1?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La tabla recoge UNC93B1 AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué gen asociado a encefalitis HSV-1 presenta herencia AD?",
+      "options": {
+        "A": "RIPK3",
+        "B": "TBK1",
+        "C": "UNC93B1",
+        "D": "DBR1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TBK1 TBK1 se clasifica como AD.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué factor presenta fosforilación disminuida en su deficiencia asociada a HSV-1?",
+      "options": {
+        "A": "TBX21",
+        "B": "IRF3",
+        "C": "RORC",
+        "D": "IRF8"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF3 La tabla describe menor fosforilación de IRF3.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué gen se asocia a encefalitis vírica del tronco encefálico?",
+      "options": {
+        "A": "DBR1",
+        "B": "SNORA31",
+        "C": "TMC8",
+        "D": "CARD9"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DBR1 DBR1 AR afecta especialmente al tronco.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué gen se asocia a encefalitis HSV-1 del prosencéfalo?",
+      "options": {
+        "A": "RPSA",
+        "B": "SNORA31",
+        "C": "IL17RA",
+        "D": "DBR1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SNORA31 SNORA31 AD presenta esta localización.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué proceso celular está alterado en la meningitis de Mollaret asociada a MAP1LC3B2?",
+      "options": {
+        "A": "Cambio de isotipo",
+        "B": "Autofagia inducida por HSV-2",
+        "C": "Recombinación VDJ",
+        "D": "Osteoclastogénesis"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autofagia inducida por HSV-2 La tabla describe autofagia defectuosa.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué gen se asocia a candidiasis invasiva y dermatofitosis profunda?",
+      "options": {
+        "A": "CARD9",
+        "B": "TMC6",
+        "C": "IL17F",
+        "D": "IFNAR1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CARD9 CARD9 afecta a la inmunidad antifúngica invasiva.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué herencia presenta la deficiencia de CARD9?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR CARD9 se clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué defecto de receptor de IL-17 se asocia a candidiasis mucocutánea y foliculitis?",
+      "options": {
+        "A": "IL17RA",
+        "B": "IL12RB2",
+        "C": "IFNGR1",
+        "D": "IFNAR2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL17RA IL17RA AR presenta ambas manifestaciones.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué receptor se asocia a candidiasis mucocutánea con defecto de respuesta a IL-17A/F en fibroblastos?",
+      "options": {
+        "A": "IL17RC",
+        "B": "IFNGR2",
+        "C": "IFNAR1",
+        "D": "IL23R"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL17RC IL17RC participa en la respuesta a IL-17A/F.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué defecto de citocina se asocia a candidiasis mucocutánea con herencia AD?",
+      "options": {
+        "A": "IFNG",
+        "B": "IL12B",
+        "C": "IL17RA",
+        "D": "IL17F"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL17F IL17F se clasifica como AD.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué mecanismo de STAT1 se asocia a candidiasis mucocutánea y autoinmunidad?",
+      "options": {
+        "A": "AD LOF",
+        "B": "AR LOF",
+        "C": "XL LOF",
+        "D": "AD GOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF STAT1 GOF reduce las células Th17.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué población se encuentra disminuida en STAT1 GOF?",
+      "options": {
+        "A": "Eritrocitos exclusivamente",
+        "B": "Osteoclastos",
+        "C": "Th17",
+        "D": "Queratinocitos"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Th17 La tabla indica disminución de Th17.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué gen codifica ACT1?",
+      "options": {
+        "A": "TRAF3IP2",
+        "B": "TIRAP",
+        "C": "TICAM1",
+        "D": "TRAF3"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TRAF3IP2 TRAF3IP2 codifica ACT1.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué defecto asocia candidiasis mucocutánea, blefaritis, foliculitis y macroglosia?",
+      "options": {
+        "A": "CARD9",
+        "B": "IFNGR2",
+        "C": "TMC8",
+        "D": "TRAF3IP2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TRAF3IP2 Es el perfil descrito para ACT1.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué gen se asocia a candidiasis mucocutánea y trastorno del tejido conectivo similar a Ehlers-Danlos?",
+      "options": {
+        "A": "CXCR4",
+        "B": "MAP1LC3B2",
+        "C": "IRF9",
+        "D": "MAPK8"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MAPK8 MAPK8 codifica JNK1.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué mecanismo caracteriza al defecto de JNK1 de la tabla?",
+      "options": {
+        "A": "GOF XL",
+        "B": "LOF AR de CARD9",
+        "C": "Haploinsuficiencia AD",
+        "D": "GOF AD de STAT1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Haploinsuficiencia AD La tabla recoge haploinsuficiencia de JNK1.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué pareja de genes se asocia a infecciones bacterianas piógenas por alteración de señalización TIR?",
+      "options": {
+        "A": "TMC6 y TMC8",
+        "B": "IFNAR1 e IFNAR2",
+        "C": "IL17RA e IL17RC",
+        "D": "IRAK4 y MYD88"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRAK4 y MYD88 IRAK4 y MYD88 intervienen en esta vía.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué herencia comparten las deficiencias clásicas de IRAK4 y MYD88?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR Ambas se clasifican como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué gen se asocia al síndrome NASA?",
+      "options": {
+        "A": "TLR7",
+        "B": "MYD88",
+        "C": "IRAK4",
+        "D": "IRAK1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRAK4 NASA es una entidad distinta del déficit clásico de IRAK4.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué perfil clínico caracteriza al síndrome NASA?",
+      "options": {
+        "A": "Encefalitis herpética aislada",
+        "B": "Verrugas y mielocatexis",
+        "C": "Fiebre recurrente, esplenomegalia masiva y anemia microcítica",
+        "D": "Candidiasis y macroglosia"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebre recurrente, esplenomegalia masiva y anemia microcítica La tabla destaca inflamación y anemia hipocrómica microcítica.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué gen de la vía TLR presenta deficiencia ligada al X y puede estar incluido en una deleción con MECP2?",
+      "options": {
+        "A": "MYD88",
+        "B": "IRAK1",
+        "C": "IRAK4",
+        "D": "TIRAP"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRAK1 IRAK1 se localiza en Xq28.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué defecto se asocia a enfermedad estafilocócica y ausencia de anticuerpos frente a ácido lipoteicoico?",
+      "options": {
+        "A": "TLR7",
+        "B": "IRF7",
+        "C": "CARD9",
+        "D": "TIRAP"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TIRAP TIRAP AR presenta este perfil.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué defecto ligado al X se asocia a COVID-19 grave?",
+      "options": {
+        "A": "TLR7",
+        "B": "TLR4",
+        "C": "LY96",
+        "D": "MYD88"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR7 TLR7 afecta a la producción de IFN tipo I.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué gen con GOF ligado al X o somático se asocia a citopenias graves y autoinflamación progresiva?",
+      "options": {
+        "A": "STAT2",
+        "B": "IRF9",
+        "C": "TLR7",
+        "D": "TLR8"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR8 TLR8 GOF presenta ese fenotipo.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué gen se asocia a asplenia congénita aislada AD?",
+      "options": {
+        "A": "RANBP2",
+        "B": "GATA2",
+        "C": "RPSA",
+        "D": "NBAS"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RPSA RPSA codifica una proteína ribosómica.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué tipo de microorganismos causa bacteriemia característica en la asplenia congénita?",
+      "options": {
+        "A": "Bacterias encapsuladas",
+        "B": "VPH exclusivamente",
+        "C": "Dermatofitos exclusivamente",
+        "D": "Micobacterias exclusivamente"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Bacterias encapsuladas La tabla destaca bacterias encapsuladas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué gen se asocia a tripanosomiasis en la tabla?",
+      "options": {
+        "A": "NCSTN",
+        "B": "RPSA",
+        "C": "NBAS",
+        "D": "APOL1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "APOL1 APOL1 codifica una proteína sérica formadora de poros.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué defecto AR se asocia a fallo hepático inducido por fiebre?",
+      "options": {
+        "A": "RPSA",
+        "B": "APOL1",
+        "C": "RANBP2",
+        "D": "NBAS"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NBAS NBAS se relaciona con estrés del retículo endoplásmico.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué gen AD se asocia a encefalopatía necrotizante aguda inducida por fiebre?",
+      "options": {
+        "A": "NBAS",
+        "B": "RANBP2",
+        "C": "TMC6",
+        "D": "IL17RC"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RANBP2 RANBP2 codifica una proteína del poro nuclear.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué gen de osteopetrosis admite herencia AR y AD?",
+      "options": {
+        "A": "CLCN7",
+        "B": "TCIRG1",
+        "C": "SNX10",
+        "D": "OSTM1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CLCN7 CLCN7 presenta ambas formas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué gen de osteopetrosis se asocia a afectación visual en la tabla?",
+      "options": {
+        "A": "NCSTN",
+        "B": "SNX10",
+        "C": "APOL1",
+        "D": "RPSA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SNX10 SNX10 AR se asocia a alteración visual.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué pareja participa en osteoclastogénesis según la tabla?",
+      "options": {
+        "A": "TMC6 y TMC8",
+        "B": "IRF7 e IRF9",
+        "C": "IL17RA e IL17RC",
+        "D": "TNFRSF11A y TNFSF11"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFRSF11A y TNFSF11 Ambos genes intervienen en osteoclastogénesis.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué gen se asocia a hidradenitis supurativa con acné y herencia AD?",
+      "options": {
+        "A": "NCSTN",
+        "B": "GATA2",
+        "C": "RPSA",
+        "D": "NBAS"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NCSTN NCSTN participa en la vía Notch/gamma-secretasa.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué defecto se asocia a enfermedad de Whipple?",
+      "options": {
+        "A": "Deficiencia de IRF3",
+        "B": "Haploinsuficiencia de IRF4",
+        "C": "Deficiencia de IRF9",
+        "D": "Deficiencia de IRF7"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Haploinsuficiencia de IRF4 IRF4 AD se recoge con enfermedad de Whipple.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué gen codifica una proteína neutralizadora de IL-18 cuya deficiencia se asocia a hepatitis vírica fulminante?",
+      "options": {
+        "A": "IL12B",
+        "B": "IL18BP",
+        "C": "IFNG",
+        "D": "IL17F"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL18BP IL18BP neutraliza IL-18 secretada.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué gen se asocia a monocitopenia, déficit de células dendríticas y NK, y riesgo de MDS/AML?",
+      "options": {
+        "A": "CARD9",
+        "B": "GATA2",
+        "C": "CXCR4",
+        "D": "RPSA"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GATA2 GATA2 AD causa citopenias multilineales y predisposición mieloide.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué herencia presenta la deficiencia de GATA2?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GATA2 se clasifica como AD.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué asociación distingue GATA2 de WHIM?",
+      "options": {
+        "A": "Proteinosis alveolar y predisposición a neoplasia mieloide",
+        "B": "Infecciones recurrentes",
+        "C": "Disminución de células B",
+        "D": "Verrugas por VPH"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Proteinosis alveolar y predisposición a neoplasia mieloide La proteinosis y MDS/AML se destacan en GATA2.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué defecto se trasladó a la tabla 6 desde la tabla de enfermedades no linfoides?",
+      "options": {
+        "A": "IL17F",
+        "B": "TLR3",
+        "C": "CARD9",
+        "D": "GATA2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GATA2 La nota final de la tabla indica el traslado de GATA2.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 85,
+      "stem": "¿Cuál de las siguientes asociaciones de herencia es incorrecta?",
+      "options": {
+        "A": "CARD9 – AD",
+        "B": "CXCR4 GOF – AD",
+        "C": "IL17F – AD",
+        "D": "IL17RA – AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CARD9 – AD CARD9 es AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué nuevo defecto AR se asocia a MSMD grave precoz por BCG o complejo M. avium y, en algunos pacientes, histoplasmosis?",
+      "options": {
+        "A": "IRF1",
+        "B": "IRF9",
+        "C": "IRF3",
+        "D": "IRF7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IRF1 IRF1 es una incorporación de 2024.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué respuesta permanece relativamente conservada en la deficiencia de IRF1 descrita?",
+      "options": {
+        "A": "Respuesta antifúngica en todos los pacientes",
+        "B": "Inmunidad intrínseca antiviral dependiente de IFN-α/β",
+        "C": "Control de BCG en todos los pacientes",
+        "D": "Control de micobacterias inducido por IFN-γ"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Inmunidad intrínseca antiviral dependiente de IFN-α/β La tabla diferencia la respuesta antiviral del defecto antimicobacteriano.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué nuevo defecto de MSMD presenta herencia recesiva ligada al X?",
+      "options": {
+        "A": "OAS1",
+        "B": "RIPK3",
+        "C": "IRF1",
+        "D": "MCTS1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MCTS1 MCTS1 se clasifica como XLR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué vía está especialmente afectada en la deficiencia de MCTS1?",
+      "options": {
+        "A": "Señalización de IL-17RC",
+        "B": "Autofagia inducida por HSV-2",
+        "C": "Inducción de IFN-γ dependiente de IL-23 en MAIT y T γδ",
+        "D": "Respuesta de CXCR4 a CXCL12"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Inducción de IFN-γ dependiente de IL-23 en MAIT y T γδ MCTS1 altera respuestas a IL-23 y parcialmente IL-12.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué tríada de nuevos genes se asocia a MIS-C?",
+      "options": {
+        "A": "OAS1, OAS2 y RNASEL",
+        "B": "TMC6, TMC8 y CIB1",
+        "C": "IRF1, MCTS1 y RIPK3",
+        "D": "LY96, TLR4 y IKBKE"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "OAS1, OAS2 y RNASEL Los tres se incorporan por MIS-C.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué herencia comparten los defectos OAS1, OAS2 y RNASEL asociados a MIS-C?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR Los tres se clasifican como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué alteración funcional comparten los defectos OAS1, OAS2 y RNASEL de esta tabla?",
+      "options": {
+        "A": "Ausencia de osteoclastos",
+        "B": "Defecto de respuesta a IL-17F",
+        "C": "Producción excesiva de citocinas inflamatorias por monocitos",
+        "D": "Aumento de respuesta a CXCL12"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Producción excesiva de citocinas inflamatorias por monocitos La tabla describe inflamación monocítica excesiva.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué nuevo gen se asocia a encefalitis herpética y defecto de apoptosis y necroptosis neuronal?",
+      "options": {
+        "A": "IKBKE",
+        "B": "LY96",
+        "C": "GTF3A",
+        "D": "RIPK3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RIPK3 RIPK3 AR afecta a muerte celular inducida por estímulos.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué herencia tiene el defecto de RIPK3 asociado a encefalitis herpética?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t6-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La tabla lo clasifica como AR.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué nuevo defecto reduce la expresión de RNA5SP141 y altera la activación de RIG-I ante HSV-1?",
+      "options": {
+        "A": "GTF3A",
+        "B": "OAS2",
+        "C": "MCTS1",
+        "D": "IKBKE"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GTF3A GTF3A AR presenta este mecanismo.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué perfil humoral se describe en el defecto de GTF3A?",
+      "options": {
+        "A": "Fenotipo IDCV, IgM ausente y escasas B de memoria con cambio de isotipo",
+        "B": "IgE elevada como único hallazgo",
+        "C": "Inmunoglobulinas siempre normales",
+        "D": "Hipergammaglobulinemia IgM aislada"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fenotipo IDCV, IgM ausente y escasas B de memoria con cambio de isotipo La tabla recoge un fenotipo IDCV con esos hallazgos.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué nuevo gen AD se asocia a meningitis recurrente por HSV-2 y alteración de la fosforilación de STING?",
+      "options": {
+        "A": "RIPK3",
+        "B": "IKBKE",
+        "C": "GTF3A",
+        "D": "IRF1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKBKE IKBKE altera la inducción de IFN-β1 en microglía.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué gen codifica MD2?",
+      "options": {
+        "A": "TLR4",
+        "B": "TIRAP",
+        "C": "MYD88",
+        "D": "LY96"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t6-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LY96 LY96 codifica MD2.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué nuevo defecto AR se asocia a disminución de endocitosis de TLR4, EII muy precoz e infecciones recurrentes?",
+      "options": {
+        "A": "RNASEL",
+        "B": "LY96",
+        "C": "IKBKE",
+        "D": "MCTS1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t6-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LY96 MD2 deficiente altera señalización NF-κB y producción de citocinas.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué nuevo defecto AR de receptor se asocia a enfermedad inflamatoria intestinal y alteración de su propia señalización?",
+      "options": {
+        "A": "TLR4",
+        "B": "IL17RC",
+        "C": "IFNAR1",
+        "D": "TLR7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t6-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TLR4 TLR4 AR se incorpora con EII.",
+      "subtopic": "IUIS 2024 · Tabla 6"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

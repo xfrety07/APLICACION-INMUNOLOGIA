@@ -1,0 +1,1760 @@
+{
+  "exam": "SAS FEA Inmunología 2007",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Según la Ley de Salud de Andalucía el Servicio Andaluz de Salud es:",
+      "options": {
+        "A": "Una Empresa Pública adscrita a la Consejería de Salud.",
+        "B": "Un Organismo Autónomo adscrito a la Consejería de Salud.",
+        "C": "Una Empresa Pública del Sistema Sanitario Público Andaluz.",
+        "D": "Una Sociedad Publica adscrita a la Consejería de Sanidad."
+      },
+      "correct": "B",
+      "id": "sas2007-1",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 2,
+      "stem": "El Decreto 96/2004 establece como plazo máximo de respuesta para los procedimientos diagnósticos el de:",
+      "options": {
+        "A": "45 días",
+        "B": "30 días",
+        "C": "15 días",
+        "D": "1 mes"
+      },
+      "correct": "B",
+      "id": "sas2007-2",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 3,
+      "stem": "De conformidad con la Ley 5/2003 la declaración de volunta vital anticipada podrá ser emitida:",
+      "options": {
+        "A": "Solamente por las personas mayores de edad",
+        "B": "Por las personas mayores y menores de edad, indistintamente",
+        "C": "Por las personas mayores de edad y menores de edad si éstos cuentan con autorización del padre, madre o tutor",
+        "D": "Por las personas mayores de edad y menores emancipados"
+      },
+      "correct": "D",
+      "id": "sas2007-3",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 4,
+      "stem": "En el Servicio Andaluz de Salud la carrera profesional se organiza en :",
+      "options": {
+        "A": "Tres niveles: inicial, intermedio y superior.",
+        "B": "Tres niveles: inicial, avanzado y excelente.",
+        "C": "Cinco niveles: 1, 11, 111 , IV y V.",
+        "D": "Dos niveles: experto y excelente."
+      },
+      "correct": "C",
+      "id": "sas2007-4",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 5,
+      "stem": "El 11 Plan de Calidad del Sistema Sanitario Público de Andalucía establece como herramientas fundamentales para avanzar en la gestión de la calidad de los Servicios Sanitarios:",
+      "options": {
+        "A": "La promoción de la salud pública y la prevención.",
+        "B": "La gestión de los servicios basada en el procedimiento diferencial.",
+        "C": "La gestión clínica, la gestión por procesos y la gestión de competencias.",
+        "D": "La gestión del conocimiento basada en la globalización."
+      },
+      "correct": "C",
+      "id": "sas2007-5",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 6,
+      "stem": "Cuál de las siguientes afirmaciones sobre la estandarización de tasas de mortalidad por edad es correcta:",
+      "options": {
+        "A": "La estandarización por edad permite la comparación de las tasas de mortalidad entre poblaciones con diferentes niveles de envejecimiento.",
+        "B": "El método que se utiliza más frecuentemente es el indirecto.",
+        "C": "El método directo es de elección cuando queremos estandarizar las tasas de mortalidad en poblaciones de pequeño tamaño.",
+        "D": "El método directo se utiliza en los casos en que desconocemos las tasas de mortalidad específicas por edad de la población cuyas tasas queremos estandarizar."
+      },
+      "correct": "A",
+      "id": "sas2007-6",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 7,
+      "stem": "Cuál de las siguientes no es una característica de los estudios de casos y controles:",
+      "options": {
+        "A": "Son estudios observacionales",
+        "B": "El criterio de selección de los sujetos es la ,presencia o no de enfermedad",
+        "C": "Son estudios longitudinales",
+        "D": "Son estudios prospectivos"
+      },
+      "correct": "D",
+      "id": "sas2007-7",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 8,
+      "stem": "Cuál de las siguientes afirmaciones sobre pruebas diagnósticas es correcta:",
+      "options": {
+        "A": "El valor predictivo positivo aumenta cuando la prevalencia de la enfermedad aumenta.",
+        "B": "La sensibilidad es la probabilidad de que un individuo sano tenga la prueba positiva.",
+        "C": "El valor predictivo negativo es la probabilidad de que un individuo enfermo tenga la prueba negativa.",
+        "D": "Los valores predictivos no dependen de la prevalencia de la enfermedad."
+      },
+      "correct": "A",
+      "id": "sas2007-8",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 9,
+      "stem": "¿Cuál de los siguientes estudios son los que aportan mayor evidencia científica?:",
+      "options": {
+        "A": "Los meta-análisis de estudios observacionales",
+        "B": "Los estudios de cohortes",
+        "C": "Los ensayos clínicos aleatorizados y controlados",
+        "D": "Los estudios de casos y controles"
+      },
+      "correct": "C",
+      "id": "sas2007-9",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 10,
+      "stem": "Cuál de estas medidas no es una medida de centralización :",
+      "options": {
+        "A": "Media",
+        "B": "Mediana",
+        "C": "Moda",
+        "D": "Rango o recorrido."
+      },
+      "correct": "D",
+      "id": "sas2007-10",
+      "type": "theory",
+      "topic": "Temas Comunes",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 11,
+      "stem": "Los Patrones Moleculares Asociados a Patógenos (PAMP) son elementos clave que permiten el reconocimiento de los patógenos a través de:",
+      "options": {
+        "A": "Receptores para los ácidos grasos poliinsaturados de la membrana celular y gangliósidos de membrana.",
+        "B": "Los receptores TLR (Toll-like receptors)",
+        "C": "Los receptores para la fracción Fe de las Inmunoglobulinas",
+        "D": "Los receptores para las fracciones C3b y C4b del Complemento"
+      },
+      "correct": "B",
+      "id": "sas2007-11",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 12,
+      "stem": "En el centro germinal tiene lugar:",
+      "options": {
+        "A": "La exclusión alélica de los genes de las inmunoglobulinas",
+        "B": "La aparición de IgM de membrana en células B",
+        "C": "La maduración de la afinidad de los antígenos",
+        "D": "El reordenamiento de los genes de las inmunoglobulinas"
+      },
+      "correct": null,
+      "id": "sas2007-12",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": true
+    },
+    {
+      "number": 13,
+      "stem": "Cuál de las siguientes afirmaciones con respecto a los superantígenos es incorrecta:",
+      "options": {
+        "A": "El síndrome de shock tóxico estafilocócico es un ejemplo de enfermedad asociada a superantígenos",
+        "B": "Las enfermedades asociadas a superantígenos se caracterizan por niveles marcadamente elevados de citoquinas proinflamatorias circulantes",
+        "C": "En humanos, un superantígeno reacciona, aproximadamente, con una de cada 50 células T",
+        "D": "Los superantígenos activan un gran número de células B"
+      },
+      "correct": "D",
+      "id": "sas2007-13",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 14,
+      "stem": "Cual de las siguientes citoquinas actúa como quimioatrayente para los eosinófilos:",
+      "options": {
+        "A": "IL-5",
+        "B": "C5a",
+        "C": "RANTES",
+        "D": "IL-1 O"
+      },
+      "correct": "C",
+      "id": "sas2007-14",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 15,
+      "stem": "La inmunodeficiencia por defecto en IRAK-4 está incluida en el grupo de:",
+      "options": {
+        "A": "Defectos congénitos de fagocitos",
+        "B": "Enfermedades de desregulación inmune",
+        "C": "Desórdenes autoinflamatorios",
+        "D": "Defectos de la inmunidad innata"
+      },
+      "correct": "D",
+      "id": "sas2007-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 16,
+      "stem": "La inmunodeficiencia transitoria de la infancia, generalmente:",
+      "options": {
+        "A": "Ocurre a los 1-2 meses de edad",
+        "B": "Es más pronunciada en niños prematuros",
+        "C": "Es debida a la absorción placenta! de IgG materna",
+        "D": "Afecta a las tres principales clases de inmunoglobulinas"
+      },
+      "correct": "B",
+      "id": "sas2007-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 17,
+      "stem": "Debe investigarse la posibilidad de Inmunodeficiencia en los siguientes supuestos excepto uno:",
+      "options": {
+        "A": "Paciente con ocho o más otitis medias al año",
+        "B": "Necesidad de usar antibióticos intravenosos para combatir infecciones conocidas",
+        "C": "Aftas persistentes en niños menores de 1 año",
+        "D": "Infecciones por microorganismos oportunistas"
+      },
+      "correct": "C",
+      "id": "sas2007-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 18,
+      "stem": "En la Inmunodeficiencia combinada severa por déficit de cadena gamma común, la señalización de una de las siguientes citocinas no se altera. Indique cuál:",
+      "options": {
+        "A": "IL-6",
+        "B": "IL-9",
+        "C": "IL-4",
+        "D": "IL-21"
+      },
+      "correct": "A",
+      "id": "sas2007-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 19,
+      "stem": "En la Inmunodeficiencia por déficit de Btk, es falso que:",
+      "options": {
+        "A": "Son frecuentes las infecciones por virus de Epstein-Barr.",
+        "B": "Los pacientes·presentan amígdalas palatinas invisibles.",
+        "C": "Las infecciones pulmonares recurrentes conducen con frecuencia a bronquiectasias.",
+        "D": "Esta enfermedad fue la 1ª descripción clínica de una Inmunodeficiencia primaria."
+      },
+      "correct": "A",
+      "id": "sas2007-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 20,
+      "stem": "En relación con la inmunodeficiencia primaria WHIM, es cierto que:",
+      "options": {
+        "A": "Se caracteriza por linfohistiocitosis, síndrome hemofagocítico y albinismo",
+        "B": "Se caracteriza por infección por HPV debida a mutaciones en los genes EVER1/2",
+        "C": "Se caracteriza por neutropenia y mielocatexis",
+        "D": "Se caracteriza por defecto en la expresión del receptor para quimioquinas CCR5"
+      },
+      "correct": "C",
+      "id": "sas2007-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 21,
+      "stem": "La enfermedad linfoproliferativa ligada al cromosoma X:",
+      "options": {
+        "A": "Es debida a déficit de SAP-SH2D1A",
+        "B": "Es debida a déficit de CD95 (fas)",
+        "C": "Es debida a déficit de ligando de CD95 (fasl)",
+        "D": "Se asocia a respuesta anómala al citomegalovirus"
+      },
+      "correct": "A",
+      "id": "sas2007-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 22,
+      "stem": "En cual de las siguientes inmunodeficiencias severas combinadas el número de células NK circulantes se encuentra muy descendido o ausente:",
+      "options": {
+        "A": "Deficiencia de la cadena alfa del receptor de IL-7",
+        "B": "Deficiencia de JAK3",
+        "C": "Deficiencia de CD45",
+        "D": "Deficiencia de RAG1/2"
+      },
+      "correct": "B",
+      "id": "sas2007-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 23,
+      "stem": "En el síndrome de Hiper IgM ligado' al cromosoma X:",
+      "options": {
+        "A": "Se encuentran mutaciones en el gen que codifica CD40",
+        "B": "Hay ausencia de centros germinales en los ganglios linfáticos",
+        "C": "No se afecta el proceso de hipermutación somática",
+        "D": "Todas las anteriores afirmaciones son ciertas"
+      },
+      "correct": "B",
+      "id": "sas2007-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 24,
+      "stem": "En relación con la enfermedad granulomatosa crónica:",
+      "options": {
+        "A": "Las infecciones más frecuentes que sufren los pacientes son por gérmenes catalasa negativos",
+        "B": "Las alteraciones en el gen CYBB que codifica la cadena p22 de la NADPH oxidasa están ligadas al cromosoma X",
+        "C": "Las alteraciones en el gen CYBA que codifica la cadena gp91 de la NADPH oxidasa son autosómicas recesivas",
+        "D": "Las alteraciones en el gen NCF1 que codifica la cadena p47 de la NADPH oxidasa son autosómicas recesivas"
+      },
+      "correct": "D",
+      "id": "sas2007-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 25,
+      "stem": "Señale lo correcto en relación a la deficiencia congénita de C2 tipo 1:",
+      "options": {
+        "A": "Se asocia al haplotipo A25, B27, DR2",
+        "B": "Se asocia a deficiencia de factor B",
+        "C": "Se asocia a C4A tipo 2 y C4B tipo 4",
+        "D": "Es debida a una delección de 28 bp en el locus C2 del cromosoma 6"
+      },
+      "correct": "D",
+      "id": "sas2007-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 26,
+      "stem": "Cual de las siguientes deficiencias de factores del Complemento se asocia a una alta susceptibilidad a infecciones por Neisseria:",
+      "options": {
+        "A": "Déficit de C3",
+        "B": "Déficit de C1s",
+        "C": "Déficit de factor H",
+        "D": "Déficit de factor D"
+      },
+      "correct": "D",
+      "id": "sas2007-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 27,
+      "stem": "¿Cuál de los siguientes hallazgos es el indicador más común de inmunodeficiencia combinada severa en un niño?:",
+      "options": {
+        "A": "Linfopenia",
+        "B": "Asma severo",
+        "C": "Neumonía",
+        "D": "Absceso estafi locócico"
+      },
+      "correct": "A",
+      "id": "sas2007-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 28,
+      "stem": "En relación con las inmunodeficiencias combinadas, señale cuál de las siguientes afirmaciones es CIERTA:",
+      "options": {
+        "A": "En la deficiencia de JAK3, los pacientes desarrollan hiperplasia de tejidos linfoides",
+        "B": "Los linfocitos T de pacientes con deficiencia de la cadena CD3epsilon expresan niveles normales de TCR",
+        "C": "En la inmunodeficiencia combinada severa ligada a X, es característica ia ausencia de linfocitos B en sangre periférica",
+        "D": "En la deficiencia de ZAP-70 se produce una depleción selectiva de linfocitos T CD8+"
+      },
+      "correct": "D",
+      "id": "sas2007-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 29,
+      "stem": "Con respecto a los procesos con deficiencia predominante de anticuerpos, es cierto que:",
+      "options": {
+        "A": "En niños menores de 2 años, la inmunización con antígenos polisacáridos es útil en la evaluación de una posible deficiencia de anticuerpos",
+        "B": "Los linfocitos B están generalmente ausentes o muy reducidos en la agammaglobulinemia autosómica recesiva o ligada a X",
+        "C": "Muchos pacientes afectados de inmudeficiencia variable común no responden al tratamiento con gammaglobulinas intravenosas",
+        "D": "La deficiencia de anticuerpos más común es el déficit de IgG1"
+      },
+      "correct": "B",
+      "id": "sas2007-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 30,
+      "stem": "Con respecto al defecto de adhesión leucocitaria tipo 1 (LAD-1 ), es falso que:",
+      "options": {
+        "A": "Una expresión normal de CD18 y CD11 a en neutrófilos es un criterio de exclusión diagnóstico",
+        "B": "La ausencia de mRNA de la cadena beta-2 de las integrinas es un criterio diagnóstico",
+        "C": "La periodontitis es un hallazgo común",
+        "D": "Una característica de la enfermedad es una marcada leucopenia"
+      },
+      "correct": "D",
+      "id": "sas2007-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 31,
+      "stem": "¿Cuál de las siguientes respuestas sobre el angioedema hereditario es correcta?",
+      "options": {
+        "A": "El tipo de herencia es autosómica recesiva",
+        "B": "En el tipo 11, la concentración plasmática de C1 inhibidor está muy disminuida",
+        "C": "La actividad funcional del C1 inhibidor está disminuida en el tipo 11",
+        "D": "En el tipo 1, los pacientes no responden al trntamiento con concentrado de C1 inhibidor"
+      },
+      "correct": "C",
+      "id": "sas2007-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 32,
+      "stem": "¿ Cuál de las siguientes vacunas no se incluye en las recomendaciones actuales de un paciente esplenectomizado?:",
+      "options": {
+        "A": "Vacuna frente a Heamophilus influenzae tipo B",
+        "B": "Vacuna frente al virus de la hepatitis A",
+        "C": "Vacuna frente al neumococo",
+        "D": "Vacuna meningocócica"
+      },
+      "correct": "B",
+      "id": "sas2007-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué síndrome de inmunodeficiencia puede deberse a mutaciones en el gen UNG (uracyl-DNA glicosilasa?",
+      "options": {
+        "A": "Un Síndrome de agammaglobulinemia autosómico recesivo.",
+        "B": "Un Síndrome hiperIgM autosómico recesivo.",
+        "C": "Un Síndrome de hipogammaglobulinemia de comienzo tardío.",
+        "D": "Un Síndrome de inmunodeficiencia variable común"
+      },
+      "correct": "B",
+      "id": "sas2007-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 34,
+      "stem": "¿Cuál de las siguientes inmunodeficiencias predominantemente de anticuerpos no cursa con linfocitos B muy disminuidos o ausentes?",
+      "options": {
+        "A": "Deficiencia de Btk",
+        "B": "Deficiencia de cadenas pesadasµ",
+        "C": "Deficiencia de 1'5",
+        "D": "Deficiencia de CD40L"
+      },
+      "correct": "D",
+      "id": "sas2007-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 35,
+      "stem": "En relación con el Síndrome de Wiskott-Aldrich, señale cuál de las siguientes es cierta:",
+      "options": {
+        "A": "El fenotipo varía desde infecciones graves que causan la muerte en etapas tempranas de la infancia hasta trombocitopenia de grado leve",
+        "B": "Sigue una herencia autosómica recesiva",
+        "C": "La incidencia en España es de aproximadamente 1 por cada 5000 nacidos/año",
+        "D": "La aparición de la trombocitopenia suele ser tardía"
+      },
+      "correct": "A",
+      "id": "sas2007-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 36,
+      "stem": "En los últimos años se han caracterizado muchos genotipos asociados a inmunodeficiencias combinadas severas (SCID). Señale la afirmación correcta:",
+      "options": {
+        "A": "El defecto del gen CD45 provoca una falta de tirosin quinasa requerida para la correcta activación linfocitaria",
+        "B": "El defecto de IL2RG es responsable de casi la mitad de los casos de SCID",
+        "C": "El defecto completo de RAG1 y RAG2 provoca el síndrome de Omenn",
+        "D": "La SCID más frecuente es debida al déficit de adenosin deaminasa (ADA)"
+      },
+      "correct": "B",
+      "id": "sas2007-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 37,
+      "stem": "En relación al déficit de adenosin deaminasa (ADA), señale cual de las siguientes afirmaciones es !a correcta:",
+      "options": {
+        "A": "El defecto de ADA se manifiesta siempre durante los dos primeros años de vida",
+        "B": "La eosinofilia es un hallazgo común en la forma clásica de déficit de ADA",
+        "C": "El timo es normal en tamaño e histología",
+        "D": "Un cierto número de pacientes sólo tiene manifestaciones clínicas cuando alcanza la edad adulta"
+      },
+      "correct": "D",
+      "id": "sas2007-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 38,
+      "stem": "Cual de las siguientes afirmaciones sobre la deficiencia de antígenos MHC de clase II es incorrecta:",
+      "options": {
+        "A": "Ambos tipos de respuesta inmune adaptativa, la humoral y la celular, están afectadas",
+        "B": "Se le conoce también como síndrome del linfocito desnudo",
+        "C": "La expresión de MHC de clase II puede ser parcialmente restablecida por IFN-y",
+        "D": "Es una enfermedad muy rara: menos de algunos centenares de casos han sido descritos hasta hoy en todo el mundo"
+      },
+      "correct": "C",
+      "id": "sas2007-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 39,
+      "stem": "Cual de las siguientes afirmaciones se corresponde mejor con la deficiencia selectiva de IgA en individuos clínicamente sanos:",
+      "options": {
+        "A": "Todos los casos pueden ser considerados normales, sin riesgo de infecciones",
+        "B": "Tienen un mayor riesgo de padecer enfermedades cardíacas que la población general.",
+        "C": "Tienen un alto riesgo de infección por VIH",
+        "D": "Tienen un riesgo de desarrollar enfermedades autoinmunes órgano-específicas superior al de la población general."
+      },
+      "correct": "D",
+      "id": "sas2007-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 40,
+      "stem": "Un niño de 2 años ha estado sano hasta que ingresó en el hospital debido a la presencia de dos bultos dolorosos a la palpación e inflamados en la ingle. Se trata de abscesos estafilocócicos y se observa la presencia de bacterias vivas en las células fagocíticas de la lesión. En sangre periférica, la cantidad y aspecto de los linfocitos circulantes, los leucocitos y los niveles de inmunoglobulinas son normales al igual que la prueba CH50. ¿Cuál es el trastorno más probable?:",
+      "options": {
+        "A": "Disgenesia reticular",
+        "B": "Enfermedad granulomatosa crónica",
+        "C": "Inmunodeficiencia combinada severa ligada al sexo",
+        "D": "Déficit de es"
+      },
+      "correct": "B",
+      "id": "sas2007-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 41,
+      "stem": "Uno de los siguientes es un co-receptor celular para el VIH:",
+      "options": {
+        "A": "CD8",
+        "B": "Ligando de Fas",
+        "C": "CD21",
+        "D": "CXCR4"
+      },
+      "correct": "D",
+      "id": "sas2007-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 42,
+      "stem": "En un paciente diagnosticado de celiaquía, en tratamiento desde hace un año, y que ha venido manteniendo serologías de celiaquía negativas, comienzan a detectarse anticuerpos anti-transglutaminasa tisular ¿Cuál es la causa más probable?:",
+      "options": {
+        "A": "Ha introducido gluten en la dieta",
+        "B": "Ha desarrollado una inmunodeficiencia común variable",
+        "C": "Ha dejado de responder a la dieta libre de gluten",
+        "D": "En este paciente, la enfermedad celíaca se asocia con un déficit de IgA"
+      },
+      "correct": "A",
+      "id": "sas2007-42",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 43,
+      "stem": "¿Cuál de los siguientes resultados de Laboratorio es el de mayor utilidad para confirmar el diagnóstico de esclerosis múltiple?",
+      "options": {
+        "A": "Anticuerpos anti-nucleares positivos en liquido cefalorraquídeo (LCR)",
+        "B": "Bandas oligoclonales de IgG en LCR y en suero, con patrón en espejo",
+        "C": "Bandas oligoclonales de IgG en LCR, sin bandas oligoclonales de IgG en el suero",
+        "D": "Anticuerpos anti-GM1 positivos en LCR"
+      },
+      "correct": "C",
+      "id": "sas2007-43",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué autoanticuerpo no estaría incluído en el perfil de hepatitis autoinmune?",
+      "options": {
+        "A": "Anticuerpos anti-Ki",
+        "B": "Anticuerpos anti-músculo liso",
+        "C": "Anticuerpos anti-LKM",
+        "D": "Anticuerpos anti-LC1"
+      },
+      "correct": "A",
+      "id": "sas2007-44",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 45,
+      "stem": "Mediante técnicas de inmunofluorescencia indirecta sobre células HEp-2, los anticuerpos anti-Jo1 dan un patrón de tinción:",
+      "options": {
+        "A": "Nucleolar",
+        "B": "Centromérico",
+        "C": "Nuclear homogéneo",
+        "D": "Citoplasmático"
+      },
+      "correct": "D",
+      "id": "sas2007-45",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 46,
+      "stem": "¿Cuál de los siguientes supuestos cumple los criterios diagnósticos de laboratorio de Síndrome anti-fosfolípido?:",
+      "options": {
+        "A": "Anticuerpos anti-cardiolipina de isotipo IgG a títulos altos en una única determ inací ón.",
+        "B": "Anticuerpos anti-cardiolipina de isotipo IgG a títulos altos en 2 determinaciones separadas 1 mes.",
+        "C": "Anticuerpos anti-¡32GPI de isotipo IgG a títulos moderados en 2 ocasiones separadas entre ellas 3 meses.",
+        "D": "Anticuerpos anti-¡32GPI de isotipo IgM a títulos bajos en 3 ocasiones separadas entre ellas 3 meses."
+      },
+      "correct": "C",
+      "id": "sas2007-46",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 47,
+      "stem": "Una de las siguientes enfermedades no forma parte del Síndrome poliglandular autoinmune tipo 11 :",
+      "options": {
+        "A": "Candidiasis mucocutánea crónica",
+        "B": "Enfermedad de Addison",
+        "C": "Tiroiditis autoinmune",
+        "D": "Diabetes Mellitus tipo 1"
+      },
+      "correct": "A",
+      "id": "sas2007-47",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 48,
+      "stem": "Ante la sospecha de un Síndrome neurológico paraneoplásico en un paciente con un carcinoma pulmonar de células en \"grano de avena\" que desarrolla una neuropatía sensorial, ¿cuál de los siguientes autoanticuerpos es más adecuado solicitar?",
+      "options": {
+        "A": "Anti-Hu",
+        "B": "Anti-NuMa-1",
+        "C": "ANTI-PCNA",
+        "D": "Anti-CENP-F"
+      },
+      "correct": "A",
+      "id": "sas2007-48",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 49,
+      "stem": "¿Cuál de los siguientes anticuerpos anti-gangliósidos aparece con mayor frecuencia en el Síndrome de Miller-Fisher?",
+      "options": {
+        "A": "Anti-GT1 b de isotipo IgM",
+        "B": "Anti-GQ 1b de isotipo IgG",
+        "C": "Anti-GM1 a de isotipo IgM",
+        "D": "Anti-LM-1 de isotipo IgG"
+      },
+      "correct": "B",
+      "id": "sas2007-49",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 50,
+      "stem": "En relación con las miositis inflamatorias idiopáticas:",
+      "options": {
+        "A": "En la polimiositis encontramos depósitos de anticuerpos y raramente infiltrado linfocitario en la biopsia muscular",
+        "B": "La presencia de anticuerpos anti aminoacil-ARNt sintetasas define un subtipo de polimiositis caracterizado por miositis poco agresiva, con poca afectación pulmonar intersticial y buena respuesta al tratamiento",
+        "C": "La presencia de autoanticuerpos anti-helicasa se asocia mayoritariamente a dermatomiositis",
+        "D": "La presencia de autoanticuerpos anti-SRP (partícula de reconocimiento de señal) define un subtipo de polimiositis caracterizado por su aparición en adultos y buen pronóstico"
+      },
+      "correct": "C",
+      "id": "sas2007-50",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 51,
+      "stem": "De los siguientes autoanticuerpos todos dan un patrón nucleolar, excepto:",
+      "options": {
+        "A": "Anti-RNA polimerasa 1",
+        "B": "Anti-fibrilarina",
+        "C": "Anti Mi-2",
+        "D": "Anti-PM-Scl"
+      },
+      "correct": "C",
+      "id": "sas2007-51",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 52,
+      "stem": "En relación a los autoanticuerpos antineutrófilos (ANCA):",
+      "options": {
+        "A": "Los P-ANCA son autoanticuerpos anti-proteinasa 3",
+        "B": "Los P-ANCA son autoanticuerpos anti-mieloperoxidasa",
+        "C": "Los P-ANCA aparecen en la mayoría de los pacientes con granulomatosis de Wegener",
+        "D": "Los P-ANCA atípicos aparecen en la poliangeítis microscópica"
+      },
+      "correct": "B",
+      "id": "sas2007-52",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 53,
+      "stem": "En relación con la enfermedad celíaca, señale la afirmación correcta:",
+      "options": {
+        "A": "Es una enfermedad inflamatoria del intestino delgado debida a la existencia de lg6: anti-gl iadina",
+        "B": "En la biopsia se encuentran lesiones de atrofia de las vellosidades intestinales que son independientes de la ingesta de gluten ·",
+        "C": "El 95% de los individuos HLA-OO2 padecen enfermedad celiaca",
+        "D": "El estudio de los anticuerpos IgA anti-transglutaminasa tisular y el de IgA anti- endomisio son equivalentes en sensibilidad y especificidad"
+      },
+      "correct": "D",
+      "id": "sas2007-53",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 54,
+      "stem": "En relación con la enfermedad de Crohn, una de las siguientes aseveraciones es correcta:",
+      "options": {
+        "A": "Se asocia al síndrome de Blau, una inmunodeficiencia por mutación en el gen de la criopirina",
+        "B": "Se relaciona con polimorfismos en el gen NOD2 (CARD15)",
+        "C": "En más del 70% de los casos se detectan anticuerpos anti P-ANCA atípicos",
+        "D": "En menos del 30% de los casos se detectan anticuerpos anti-saccharomyces cerevisae (ASCA)"
+      },
+      "correct": "B",
+      "id": "sas2007-54",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 55,
+      "stem": "Señale la asociación correcta en las siguientes enfermedades autoinmunes de la piel:",
+      "options": {
+        "A": "Pénfigo vulgar: Anticuerpos anti-desmogleína 1",
+        "B": "Pénfigo foliáceo: Anticuerpos anti-desmogleína 3",
+        "C": "Epidermolisis bullosa: Anticuerpos anti-colágeno tipo VII",
+        "D": "Penfigoide cicatricial: Anticuerpos anti-desmoplaquina 1"
+      },
+      "correct": "C",
+      "id": "sas2007-55",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 56,
+      "stem": "En cuanto a la asociación HLA con enfermedad es falso que:",
+      "options": {
+        "A": "Los pacientes con DRB 1*0402 posean mayor riesgo de padecer artritis reumatoide .",
+        "B": "Los pacientes con Cw6 posean mayor riesgo de padecer psoriasis vulgar",
+        "C": "Los pacientes con DRB1 *1501 posean mayor riesgo de padecer alergia al polen",
+        "D": "Los pacientes con DQA1 *0501/DOB1 *0201 posean mayor riesgo de padecer enfermedad celíaca"
+      },
+      "correct": "A",
+      "id": "sas2007-56",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 57,
+      "stem": "El uso de inmunoglobulinas intravenosas como agentes terapéuticos en las enfermedades autoinmunes / inflamatorias es cada vez mayor. Su efecto beneficioso se ha demostrado en ensayos clínicos randomizados en todas estas enfermedades, excepto:",
+      "options": {
+        "A": "Enfermedad de Kawasaki",
+        "B": "Dermatomiositis",
+        "C": "Síndrome de Guillain-Barré",
+        "D": "Artritis reumatoide"
+      },
+      "correct": "D",
+      "id": "sas2007-57",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 58,
+      "stem": "Los autoanticuerpos circulantes frente a antígenos específicos de la piel son de gran ayuda diagnóstica en una de las siguientes afecciones:",
+      "options": {
+        "A": "Pénfigo",
+        "B": "Vitíligo",
+        "C": "Dermatitis herpetiforme",
+        "D": "Lupus cutáneo subagudo"
+      },
+      "correct": "A",
+      "id": "sas2007-58",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 59,
+      "stem": "El marcador del lupus eritematoso neonatal es:",
+      "options": {
+        "A": "dsDNA",
+        "B": "Ro/SSA",
+        "C": "Factor reumatoideo presente en madre e hijo",
+        "D": "Jo-1"
+      },
+      "correct": "B",
+      "id": "sas2007-59",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 60,
+      "stem": "La ausencia de anticuerpos frente a U1-RNP prácticamente excluye el diagnóstico de:",
+      "options": {
+        "A": "Polimialgia reumática",
+        "B": "Síndrome de Sjógren primario",
+        "C": "Polimiositis",
+        "D": "Enfermedad mixta del tejido conectivo"
+      },
+      "correct": "D",
+      "id": "sas2007-60",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 61,
+      "stem": "Uno de los rasgos más característicos del lupus inducido por hidralazina es:",
+      "options": {
+        "A": "Presencia de anticuerpos anti-histonas",
+        "B": "Presencia de anticuerpos anti-U1-RNP",
+        "C": "Presencia de anticuerpos anti-ribosomales",
+        "D": "Presencia de anticuerpos anti-DNA de cadena sencilla."
+      },
+      "correct": "A",
+      "id": "sas2007-61",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 62,
+      "stem": "Una de las siguientes afirmaciones relativas a los anticuerpos Sm no es correcta:",
+      "options": {
+        "A": "Forma parte de los anticuerpos anti-snRNP",
+        "B": "Es un marcador diagnóstico del lupus eritematoso sistémico",
+        "C": "Para el diagnóstico de LES, tiene una sensibilidad superior al 50%",
+        "D": "Para el diagnóstico de LES, tiene una especificidad superior al 90%"
+      },
+      "correct": "C",
+      "id": "sas2007-62",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 63,
+      "stem": "El anticuerpo MPO-ANCA:",
+      "options": {
+        "A": "Se encuentra frecuentemente en el suero de individuos con granulomatosis de Wegener",
+        "B": "Es el anticuerpo marcador del síndrome de Goodpasture, encontrándose con una frecuencia superior al 80% de los casos",
+        "C": "El estudio rutinario de MPO-ANCA se realiza mediante l!F sobre un sustrato de tejido triple de rata",
+        "D": "Es el anticuerpo marcador de la poliangieitis microscópica"
+      },
+      "correct": "D",
+      "id": "sas2007-63",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 64,
+      "stem": "Cual de las siguientes afirmaciones sobre los anticuerpos anticentrómero es correcta:",
+      "options": {
+        "A": "Se asocian, sobre todo, con el síndrome de Sjógren primario",
+        "B": "Están dirigidos frente a diversas proteínas citoplasmáticas",
+        "C": "Producen un patrón moteado sobre células en interfase",
+        "D": "Reconocen las proteínas del centrómero CENT-1 , CENT-2 y, con menor frecuencia , CENT-3."
+      },
+      "correct": "C",
+      "id": "sas2007-64",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 65,
+      "stem": "Una de las siguientes afirmaciones sobre los anticuerpos frente a DNA nativo no es correcta:",
+      "options": {
+        "A": "Su presencia forma parte desde 1998 de los criterios del ACR para el diagnóstico de LES",
+        "B": "Su título correlaciona generalmente bien con la actividad clínica de la enfermedad",
+        "C": "Es el autoanticuerpo más frecuentemente encontrado en el LES",
+        "D": "Los anticuerpos contra DNA nativo que reaccionan también contra el DNA de cadena simple están dirigidos contra la cadena de fosforibosa"
+      },
+      "correct": "A",
+      "id": "sas2007-65",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 66,
+      "stem": "En relación con los anticuerpos anti-peroxidasa tiroidea (TPO), una de las siguientes afirmaciones no es correcta:",
+      "options": {
+        "A": "Están, prácticamente siempre, presentes en los pacientes con tiroiditis de Hashimoto",
+        "B": "Pueden cruzar la placenta y son los principales responsables de la disfunción tiroidea del recién nacido",
+        "C": "Están presentes en una gran proporción de pacientes con enfermedad de Graves",
+        "D": "Pueden evidenciarse varios años antes de que aparezcan las manifestaciones clínicas del hipotiroidismo"
+      },
+      "correct": "B",
+      "id": "sas2007-66",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 67,
+      "stem": "El método de \"Western blotting\":",
+      "options": {
+        "A": "Fue descrito por E.M. Western en 1975",
+        "B": "Se trata de la aplicación del método de transferencia e inmovilización de fragmentos de RNA",
+        "C": "Es el método de transferencia e inmovilización de fragmentos de DNA",
+        "D": "Permite obtener un patrón de proteínas cualitativamente idéntico al obtenido en la electroforesis"
+      },
+      "correct": "D",
+      "id": "sas2007-67",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 68,
+      "stem": "En relación al factor reumatoideo, señale cuál de las siguientes afirmaciones no es correcta:",
+      "options": {
+        "A": "Es un autoanticuerpo dirigido contra la fracción Fe de la IgG",
+        "B": "Está generalmente presente desde la fase de comienzo de la artritis reumatoide",
+        "C": "Su frecuencia en la artritis reumatoide puede llegar a ser del 80%",
+        "D": "No es específico de la artritis reumatoide, pudiendo estar presente en sujetos sanos."
+      },
+      "correct": "B",
+      "id": "sas2007-68",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 69,
+      "stem": "La prueba de degranulación de los basófilos se utiliza sobre todo en el estudio de la alergia provocada por:",
+      "options": {
+        "A": "Neumoalergenos",
+        "B": "Venenos de los insectos",
+        "C": "Medicamentos",
+        "D": "Alimentos"
+      },
+      "correct": "C",
+      "id": "sas2007-69",
+      "type": "theory",
+      "topic": "Hipersensibilidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 70,
+      "stem": "En cuál de los siguientes trastornos no se ha descrito como mecanismo patogénico la hipersensibilidad tipo IV?:",
+      "options": {
+        "A": "Diabetes mellitus tipo 1A",
+        "B": "Enfermedad celiaca",
+        "C": "Miastenia gravis",
+        "D": "Esclerosis múltiple"
+      },
+      "correct": "C",
+      "id": "sas2007-70",
+      "type": "theory",
+      "topic": "Hipersensibilidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 71,
+      "stem": "La hipersensibilidad a la droga Abacavir está asociada con:",
+      "options": {
+        "A": "HLA-8*5701",
+        "B": "HLA-DQB1 *0202",
+        "C": "CXCR4-a",
+        "D": "HLA-A 1, 88, DR3, DQ2"
+      },
+      "correct": "A",
+      "id": "sas2007-71",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 72,
+      "stem": "Señale cual de las siguientes asociaciones entre enfermedad y tipo de mecanismo de hipersensibilidad desencadenante es correcto:",
+      "options": {
+        "A": "Alveolitis alérgica extrínseca: Hipersensibilidad tipo 1",
+        "B": "Urticaria crónica idiopática: Hipersensibilidad tipo 11",
+        "C": "Penfigoide cicatricial : Hipersensibilidad tipo 111",
+        "D": "Aspergilosis broncopulmonar: Hipersensibilidad tipo IV"
+      },
+      "correct": "B",
+      "id": "sas2007-72",
+      "type": "theory",
+      "topic": "Hipersensibilidad",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 73,
+      "stem": "Cual de las siguientes afirmaciones sobre el angioedema hereditario es correcta:",
+      "options": {
+        "A": "Una concentración normal de C4 durante un episodio de angioedema excluye un diagnóstico de angioedema hereditario.",
+        "B": "La urticaria es un rasgo específico de la enfermedad",
+        "C": "Nunca se produce un edema laríngeo",
+        "D": "La herencia sigue un patrón ligado al cromosoma X"
+      },
+      "correct": "A",
+      "id": "sas2007-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 74,
+      "stem": "¿Cuál de los siguientes es el inmunofenotipo más frecuente de la leucemia linfoide crónica?",
+      "options": {
+        "A": "CD19+, CD5+, CD23+",
+        "B": "CD19+, CD5+, CD23-",
+        "C": "CD19+, CD10+, CD38+",
+        "D": "CD19+, CD10+, CD38-"
+      },
+      "correct": "A",
+      "id": "sas2007-74",
+      "type": "theory",
+      "topic": "Oncohematología",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 75,
+      "stem": "Las células de Reed-Stemberg:",
+      "options": {
+        "A": "Aparecen en el linfoma de Hodking nodular predominantemente linfocítico",
+        "B": "Son células gigantes de estirpe mielomonocítica CD15+, CD33+",
+        "C": "Expresan inmunoglobulinas de superficie sin hipermutación somática",
+        "D": "Son células gigantes de estirpe linfocítica B CD15+, CD30+"
+      },
+      "correct": "D",
+      "id": "sas2007-75",
+      "type": "theory",
+      "topic": "Oncohematología",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 76,
+      "stem": "La mayoría de las leucemias agudas en el niño son:",
+      "options": {
+        "A": "Leucemia linfoblástica aguda de células T",
+        "B": "Leucemia linfoblástica aguda de células B",
+        "C": "Leucemia linfoblástica aguda pre-B común",
+        "D": "Leucemia de células peludas."
+      },
+      "correct": "C",
+      "id": "sas2007-76",
+      "type": "theory",
+      "topic": "Oncohematología",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 77,
+      "stem": "De las siguientes afirmaciones cual es cierta:",
+      "options": {
+        "A": "La leishmaniasis cutánea se asocia con perfil predominante Th2",
+        "B": "La leishmaniasis visceral se asocia con perfil predominante Th1",
+        "C": "La lepra lepromatosa se asocia con perfil predominante Th2",
+        "D": "La vacunación con B. pertussis (microorganismo entero) desencadena una respuesta Th2"
+      },
+      "correct": "C",
+      "id": "sas2007-77",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 78,
+      "stem": "La principal célula infectada por el virus de Epstein-Barr es:",
+      "options": {
+        "A": "Linfocito T",
+        "B": "Célula NK",
+        "C": "Linfocito B",
+        "D": "Macrófago"
+      },
+      "correct": "C",
+      "id": "sas2007-78",
+      "type": "theory",
+      "topic": "Inmunología básica",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 79,
+      "stem": "Con respecto a los antígenos MICA. Es cierto que:",
+      "options": {
+        "A": "Aproximadamente uno de cada diez pacientes en lista de espern para trasplante renal posee anticuerpos anti-MICA y esto puede conducir al rechazo del injerto",
+        "B": "La asociación entre anticuerpos anti-MICA y rechazo se observa mejor en trasplantes realizados con pobre identidad HLA",
+        "C": "Está bien establecido que los anticuerpos anti-MiCA pueden causar rechazo renal porque se han aislado del injerto rechazado, tras la nefrectomía correspondiente",
+        "D": "A, By C son falsas"
+      },
+      "correct": "A",
+      "id": "sas2007-79",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 80,
+      "stem": "En relación con el empleo de órganos de cerdo para trasplante en humanos, cuál de las siguientes respuestas es la correcta:",
+      "options": {
+        "A": "Las barreras inmunológicas que se oponen al trasplante de órganos de cerdo son fácilmente superables ·",
+        "B": "La mayoría de los humanos tenemos anticuerpos circulantes que se unirían a células endoteliales porcinas causando rechazo",
+        "C": "Las proteínas reguladoras del complemento de la superficie de las células del cerdo inhiben el complemento humano",
+        "D": "Las personas que recibieran el órgano porcino no serían susceptibles a la infección por retrovirus endógenos porcinos"
+      },
+      "correct": "B",
+      "id": "sas2007-80",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 81,
+      "stem": "La calcineurina pertenece a la familia de enzimas serin treonina fosfatasas y tiene un papel importante en las señales de transducción celular mediadas por calcio que participan en la activación y proliferación de los linfocitos T. ¿Cómo está en pacientes con trasplante de órganos que reciben tratamiento con Sirolimus (Rapamicina)?.",
+      "options": {
+        "A": "Inhibida.",
+        "B": "Normal.",
+        "C": "Aumentada.",
+        "D": "Parcialmente reducida."
+      },
+      "correct": "B",
+      "id": "sas2007-81",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 82,
+      "stem": "En una familia de 4 miembros se realiza un fenotipaje HLA para establecer si los dos hermanos son HLA idénticos, con el siguiente resultado: Padre: A1 ,2 / Cw4,7 /B7, 35 / DR4, 7 / DQ 2,3 Madre: A 11 , 24 / Cw5, 7 / B8, 44 / DR11 , 15 / DQ2, 5 Hijo1: A 1, 11 / Cw7, - / B7, 8 / DR4, 15 / DQ2, 3 Hijo 2: A1 , 11 / Cw7, - / B7, 8 / DR4, 11 / DQ5, 3 Según este resultado se puede concluir que:",
+      "options": {
+        "A": "Ha ocurrido un crossover materno en el hijo 1",
+        "B": "Ha ocurrido un crossover materno en hijo 2",
+        "C": "Ha ocurrido un crossover B/A paterno o materno en uno de los hijos.",
+        "D": "Con la información facilitada no se puede establecer sin ambigüedad el genotipo completo de la familia ."
+      },
+      "correct": "D",
+      "id": "sas2007-82",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 83,
+      "stem": "Paciente de 46 años de edad que recibe un trasplante renal y a los cinco días presenta un rechazo agudo celular. ¿Cuál ha sido la vía de presentación del antígeno al sistema inmune del receptor más probable?",
+      "options": {
+        "A": "Linfocitos B activados del receptor",
+        "B": "Células presentadoras de antígeno del donante",
+        "C": "Macrófagos activados del receptor",
+        "D": "Células presentadoras de antígeno del receptor"
+      },
+      "correct": "B",
+      "id": "sas2007-83",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 84,
+      "stem": "En relación al trasplante de progenitores hematopoyéticos (TPH) señale cuál de las siguientes afirmaciones es correcta:",
+      "options": {
+        "A": "Es necesario mantener la inmunosupresión de por vida",
+        "B": "El riesgo de énfermedad injerto contra huésped es mayor entre varones que reciben progenitores hematopoyéticos de una mujer, en especial si ésta es multípara",
+        "C": "En las leucemias agudas de alto riesgo se debe realizar en 2ª remisión completa",
+        "D": "La edad es un factor de riesgo menor de mortalidad tóxica"
+      },
+      "correct": "B",
+      "id": "sas2007-84",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 85,
+      "stem": "La hepatitis que aparece característicamente en la enfermedad injerto contra huésped aguda es:",
+      "options": {
+        "A": "Por citomegalovirus",
+        "B": "Autoinmune",
+        "C": "Por virus de la hepatitis C",
+        "D": "Colestásica"
+      },
+      "correct": "D",
+      "id": "sas2007-85",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 86,
+      "stem": "En relación al rechazo crónico en el trasplante renal , es cierto que:",
+      "options": {
+        "A": "En la biopsia renal no suelen detectarse depósitos de C4d",
+        "B": "En la biopsia se observa estrechamiento de la luz arterial con infiltrados inflamatorios, fibrosis y lesiones características en \"piel de cebolla\"",
+        "C": "Al contrario que en el rechazo agudo vascular los niveles de CD30 soluble son bajos",
+        "D": "El tratamiento de elección son corticoides a altas dosis"
+      },
+      "correct": "B",
+      "id": "sas2007-86",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 87,
+      "stem": "En la reconstitución inmunitaria T tras el trasplante alogénico de médula ósea sin complicaciones es cierto que:",
+      "options": {
+        "A": "El período de reconstitución inmunitaria completa suele ser inferior a 9 meses.",
+        "B": "En el período inmediato tras el trasplante existen expansiones de linfocitos T CDS con una amplio repertorio T",
+        "C": "Las células CD4 naive suelen aparecer a partir de los 6 meses y son necesarias para restaurar el repertorio T",
+        "D": "Los TRECs identifican a los linfocitos T reguladores que han madurado en el timo"
+      },
+      "correct": "C",
+      "id": "sas2007-87",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 88,
+      "stem": "En relación al mecanismo de acción de fármacos inmunosupresores, es cierto que:",
+      "options": {
+        "A": "El tacrolimus se une a la ciclofilina e inhibe la acción de la calcineurina",
+        "B": "El sirolimus se une a FKBP12 e inhibe la acción de la calcineurina",
+        "C": "La ciclosporina A se une a ciclofilina e inhibe la acción de la calcineurina",
+        "D": "Tanto tacrolimus como sirolimus y ciclosporina A ejercen su acción bloqueando la desfosforilacion de NF AT"
+      },
+      "correct": "C",
+      "id": "sas2007-88",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 89,
+      "stem": "Cual de las siguientes afirmaciones es cierta:",
+      "options": {
+        "A": "Gentuzumab es un AcMo anti CD33 que se une al receptor de estrógenos bloqueando su función y está indicado en tumor de mama metastásico",
+        "B": "Anakinra es una forma recombinante del antagonista del receptor de IL-1 que está indicado en tratamiento del síndrome infantil neurológico, cutáneo y articular crónico (C INCA)",
+        "C": "lnfliximab es un AcMo que se une al TNF-alfa y que está indicado en el tratamiento del síndrome fiebre periódica asociado al receptor de TNF-alfa (TRAPS)",
+        "D": "Alemtuzumab es un AcMo anti-CD52 que está indicado en el tratamiento de la leucemia mieloblástica aguda"
+      },
+      "correct": "B",
+      "id": "sas2007-89",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 90,
+      "stem": "Entre las terapias biológicas aprobadas para su uso clínico señale cual de las siguientes afirmaciones es falsa :",
+      "options": {
+        "A": "El Glatiramer es un conjunto de péptidos sintéticos indicado en el tratamiento de la miastenia gravis",
+        "B": "El G-CSF es un factor hematopoyético indicado en el tratamiento del síndrome de Kostman",
+        "C": "El interferon alfa está indicado en el tratamiento de la hepatitis C",
+        "D": "El interferon beta está indicado en el tratamiento de la esclerosis múltiple"
+      },
+      "correct": "A",
+      "id": "sas2007-90",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 91,
+      "stem": "Cual de los siguientes forma parte de los criterios diagnósticos de rechazo de injerto rena l mediado por anticuerpos:",
+      "options": {
+        "A": "Presencia de anticuerpos anti-MICA en suero el día de la biopsia",
+        "B": "Depósitos de C3 y C4 en capilares peritubulares",
+        "C": "Depósitos de C4d en capilares peritubulares",
+        "D": "Depósitos de anticuerpos anti-HLA en glomérulo"
+      },
+      "correct": "C",
+      "id": "sas2007-91",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 92,
+      "stem": "Cual de las siguientes afirmaciones sobre la azatioprina es incorrecta:",
+      "options": {
+        "A": "Es inactiva hasta que es metabolizada",
+        "B": "Puede afectar a todas la células en división",
+        "C": "Afecta directamente a las células B en la producción de anticuerpos",
+        "D": "Puede causar una depresión severa de la médula ósea"
+      },
+      "correct": "C",
+      "id": "sas2007-92",
+      "type": "theory",
+      "topic": "Tratamientos",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 93,
+      "stem": "El haplotipo HLA-DRB1 *07 - DQB1 *0303, se asocia generalmente a:",
+      "options": {
+        "A": "DRB4* Nulo",
+        "B": "DQA1*0505",
+        "C": "Enfermedad celíaca",
+        "D": "DRB3*0101"
+      },
+      "correct": "A",
+      "id": "sas2007-93",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 94,
+      "stem": "Al realizar una prueba cruzada con linfocitos T y B encontramos un resultado positivo con linfocitos B y negativo con linfocitos T. De las siguientes afirmaciones, una es incorrecta:",
+      "options": {
+        "A": "Este resultado puede ser debido a la presencia de autoanticuerpos",
+        "B": "Este resultado descarta la presencia de anticuerpos anti-HLA de clase 1",
+        "C": "Este resultado puede ser debido a anticuerpos anti-HLA de clase 11",
+        "D": "Las pruebas con citometría pueden ayudar a comprender este resultado"
+      },
+      "correct": "B",
+      "id": "sas2007-94",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 95,
+      "stem": "Las regiones más polimórficas de los genes HLA son las que habitualmente se utilizan para el estudio de los polimorfismos HLA en el trasplante. De las siguientes, señale cuál no reúne dicha característica y no suele utilizarse, por ello, en los estudios de HLA:",
+      "options": {
+        "A": "Exon 3 del gen HLA-DRB1",
+        "B": "Exon 2 del gen HLA-DRB1",
+        "C": "Exon 2 del gen HLA-B*",
+        "D": "Exon 3 del gen HLA-B*"
+      },
+      "correct": "A",
+      "id": "sas2007-95",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 96,
+      "stem": "Con relación al tipaje HLA de alta resolución en el trasplante de progenitores hematopoyéticos, cual de las siguientes afirmaciones es la más apropiada:",
+      "options": {
+        "A": "Siempre es necesario el tipaje de alta resolución",
+        "B": "Sólo es necesario en el caso de donantes no emparentados",
+        "C": "A veces hay que recurrir al tipaje de alta resolución en trasplantes entre hermanos",
+        "D": "Nunca es necesario en trasplantes intrafamiliares"
+      },
+      "correct": "C",
+      "id": "sas2007-96",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 97,
+      "stem": "Un paciente en espera de trasplante de progenitores hematopoyéticos para el que se precisa de un donante con una alta compatibilidad HLA, ha heredado un haplotipo materno producto de una recombinación HLA-B/DRB 1. Su haplotipo paterno tiene una alta frecuencia en la población. En este caso:",
+      "options": {
+        "A": "Es bastante probable que el padre del paciente resulte altamente compatible",
+        "B": "Es prácticamente imposible encontrar un hermano HLA compatible",
+        "C": "Es aconsejable buscar un familiar compatible en la rama familiar paterna",
+        "D": "En estos casos es muy difícil (probabilidad inferior al 10%) encontrar un donante adecuado en los registros internacionales de donantes voluntarios"
+      },
+      "correct": "B",
+      "id": "sas2007-97",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 98,
+      "stem": "Paciente en espera de trasplante renal con un nivel de PRA superior al 95% y en grave deterioro clínico. Se pone en marcha un tratamiento con plasmaféresis, inmunoglobulina intravenosa y anticuerpo monoclonal anti-CD20. Se demuestra que el tratamiento es efectivo y aparece un donante con una apropiada compatibilidad HLA. ¿Cuál de los siguientes problemas puede plantearse en relación al resultado de la prueba cruzada utilizando la técnica de CDC?:",
+      "options": {
+        "A": "Falso positivo con linfocitos T",
+        "B": "Falso negativo con linfocitos T",
+        "C": "Falso positivo con linfocitos B",
+        "D": "Falso negativo con linfocitos B"
+      },
+      "correct": "C",
+      "id": "sas2007-98",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 99,
+      "stem": "Un paciente en espera de trasplante de progenitores hematopoyéticos no tiene hermanos HLA idénticos de acuerdo al estudio de baja resolución. Uno de sus haplotipos tiene una frecuencia de 1,6% en la población general. ¿Cual de los siguientes estrategias no es adecuada para este caso?:",
+      "options": {
+        "A": "Buscar donantes en la rama familiar portadora del haplotipo frecuente",
+        "B": "Buscar donantes en la rama familiar portadora del haplotipo infrecuente",
+        "C": "Comenzar la búsqueda de un donante voluntario no emparentado",
+        "D": "Ampliar el estudio del paciente mediante alta resolución"
+      },
+      "correct": "A",
+      "id": "sas2007-99",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 100,
+      "stem": "En el Proceso Asistencial Integrado \"Tratamiento sustitutivo de la insuficiencia renal crónica: Diálisis y Trasplante renal\" se consideran contraindicaciones absolutas para trasplante renal todas las condiciones siguientes, excepto:",
+      "options": {
+        "A": "Infección por VIH con criterios de terapia retroviral y cifras de CD4 >200 céls/mm 3 durante 6 meses",
+        "B": "Infección activa",
+        "C": "Hepatopatía crónica progresiva",
+        "D": "Adicción a drogas"
+      },
+      "correct": "A",
+      "id": "sas2007-100",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false
+    },
+    {
+      "number": 101,
+      "stem": "La inmunodeficiencia primaria que se diagnostica con mayor frecuencia es:",
+      "options": {
+        "A": "Inmunodeficiencia combinada severa",
+        "B": "Agammaglobulinemia ligada al cromosoma X",
+        "C": "Enfermedad granulomatosa crónica",
+        "D": "Deficiencia selectiva de IgA"
+      },
+      "correct": "D",
+      "id": "sas2007-101",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": true,
+      "annulled": false
+    },
+    {
+      "number": 102,
+      "stem": "¿Cuál de las siguientes afirmaciones es incorrecta?",
+      "options": {
+        "A": "ANCA específicos frente a PR3 aparecen en la Granulomatosis de Wegener.",
+        "B": "La presencia de anticuerpos anti-topoisomerasa I es altamente sugestiva de esclerodermia.",
+        "C": "En síndromes de solapamiento miositis-esclerodermia, pueden detectarse anticuerpos anti-Ku.",
+        "D": "La presencia de anticuerpos anti-U1-RNP es altamente sugestiva de artritis idiopática juvenil."
+      },
+      "correct": "D",
+      "id": "sas2007-102",
+      "type": "theory",
+      "topic": "Autoinmunidad",
+      "case_id": null,
+      "reserve": true,
+      "annulled": false
+    },
+    {
+      "number": 103,
+      "stem": "Una de las siguientes respuestas sobre las reacciones de hipersensibilidad tipo I es incorrecta:",
+      "options": {
+        "A": "En el diagnóstico diferencial de una posible reacción anafiláctica ante un cuadro de shock, puede ser de utilidad la determinación de Triptasa sérica",
+        "B": "En la edad pediátrica, la causa más frecuente de anafilaxia son los alimentos",
+        "C": "En las alergias al látex, puede existir además sensibilización a castaña por reactividad cruzada.",
+        "D": "La alergia a anisakis no da lugar a reacciones anafilácticas"
+      },
+      "correct": "D",
+      "id": "sas2007-103",
+      "type": "theory",
+      "topic": "Hipersensibilidad",
+      "case_id": null,
+      "reserve": true,
+      "annulled": false
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla oficial",
+  "key_source": "Respuestas OPE 07 Inmunologia ANDALUCIA.pdf",
+  "note": "Transcripción de PDF escaneado; puede contener erratas de digitalización."
+}

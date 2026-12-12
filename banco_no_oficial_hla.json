@@ -1,0 +1,1010 @@
+{
+  "exam": "HLA y farmacogenética",
+  "official": false,
+  "group": "Histocompatibilidad",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué alelo debe estudiarse antes de iniciar abacavir?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-A*31:01",
+        "C": "HLA-B*57:01",
+        "D": "HLA-B*15:02"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-1",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*57:01. El cribado de B*57:01 previene la hipersensibilidad a abacavir.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué reacción se pretende prevenir mediante el cribado HLA previo a abacavir?",
+      "options": {
+        "A": "Inhibidores del factor VIII",
+        "B": "DRESS por vancomicina",
+        "C": "Síndrome de hipersensibilidad",
+        "D": "Hepatotoxicidad por pazopanib"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-2",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Síndrome de hipersensibilidad. La asociación clásica de abacavir es con hipersensibilidad sistémica.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué alelo se relaciona con SJS/NET por carbamazepina, especialmente en el sudeste asiático?",
+      "options": {
+        "A": "HLA-DRB1*15:01",
+        "B": "HLA-B*13:01",
+        "C": "HLA-B*15:02",
+        "D": "HLA-A*32:01"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-3",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*15:02. B*15:02 es el marcador destacado de SJS/NET por carbamazepina.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué alelo se asocia a DRESS e hipersensibilidad por carbamazepina en europeos y japoneses?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-A*32:01",
+        "C": "HLA-A*31:01",
+        "D": "HLA-DQA1*05"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-4",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-A*31:01. A*31:01 se vincula a un espectro más amplio de hipersensibilidad a carbamazepina.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué pareja de alelos se relaciona con carbamazepina?",
+      "options": {
+        "A": "B*15:02 y A*31:01",
+        "B": "DRB1*15:01 y DQA1*05",
+        "C": "B*58:01 y B*13:01",
+        "D": "B*57:01 y A*32:01"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-5",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B*15:02 y A*31:01. Los dos marcadores destacados son B*15:02 y A*31:01.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué alelo se estudia en relación con oxcarbazepina?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-A*32:01",
+        "C": "HLA-B*57:01",
+        "D": "HLA-B*15:02"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-6",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*15:02. Oxcarbazepina comparte la asociación B*15:02 con carbamazepina.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué combinación de marcadores es relevante para fenitoína?",
+      "options": {
+        "A": "HLA-A*31:01 y CYP2D6",
+        "B": "HLA-B*57:01 y CYP2C19",
+        "C": "HLA-B*58:01 y CYP2C9",
+        "D": "HLA-B*15:02 y CYP2C9"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-7",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*15:02 y CYP2C9. Los apuntes destacan B*15:02 y el genotipo CYP2C9.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué profármaco comparte la asociación HLA de fenitoína?",
+      "options": {
+        "A": "Fosfenitoína",
+        "B": "Abacavir",
+        "C": "Dapsona",
+        "D": "Pazopanib"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-8",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fosfenitoína. Fosfenitoína es el profármaco de fenitoína.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué alelo se asocia a SCAR por alopurinol?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-B*15:02",
+        "C": "HLA-B*57:01",
+        "D": "HLA-B*13:01"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-9",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*58:01. B*58:01 es el marcador de riesgo de reacciones cutáneas graves por alopurinol.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué población se destaca en los apuntes para valorar cribado previo a alopurinol?",
+      "options": {
+        "A": "Han china, tailandesa y coreana",
+        "B": "Exclusivamente europea",
+        "C": "Exclusivamente japonesa",
+        "D": "Exclusivamente sudamericana"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-10",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Han china, tailandesa y coreana. Son poblaciones destacadas por su riesgo asociado a B*58:01.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué circunstancia clínica se menciona al valorar el riesgo por alopurinol?",
+      "options": {
+        "A": "Esclerosis múltiple",
+        "B": "Hemofilia A",
+        "C": "Enfermedad renal crónica",
+        "D": "Enfermedad inflamatoria intestinal"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-11",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Enfermedad renal crónica. La ERC es un factor contextual de riesgo; no equivale por sí sola a una obligación universal de genotipar.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué alelo se asocia al síndrome de hipersensibilidad por dapsona?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-B*13:01",
+        "C": "HLA-B*15:02",
+        "D": "HLA-A*31:01"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-12",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*13:01. B*13:01 es el marcador destacado para dapsona.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué afirmación sobre lamotrigina es correcta según los apuntes?",
+      "options": {
+        "A": "B*57:01 exige cribado universal",
+        "B": "DRB1*07 predice DRESS",
+        "C": "B*15:02 presenta una asociación más débil, sin cribado universal",
+        "D": "A*32:01 obliga a descartar el fármaco"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-13",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B*15:02 presenta una asociación más débil, sin cribado universal. La asociación de lamotrigina con B*15:02 no implica cribado universal.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué alelo figura en la ficha técnica de pazopanib por riesgo de hepatotoxicidad?",
+      "options": {
+        "A": "HLA-A*31:01",
+        "B": "HLA-DQA1*05",
+        "C": "HLA-B*58:01",
+        "D": "HLA-B*57:01"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-14",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*57:01. B*57:01 se relaciona con hepatotoxicidad por pazopanib.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué alelo se asocia a DRESS por vancomicina?",
+      "options": {
+        "A": "HLA-B*13:01",
+        "B": "HLA-B*15:02",
+        "C": "HLA-A*31:01",
+        "D": "HLA-A*32:01"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-15",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-A*32:01. A*32:01 es la asociación destacada para vancomicina.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué alelo se relaciona con DILI por flucloxacilina?",
+      "options": {
+        "A": "HLA-B*58:01",
+        "B": "HLA-DRB1*07",
+        "C": "HLA-A*32:01",
+        "D": "HLA-B*57:01"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-16",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*57:01. Flucloxacilina comparte B*57:01 con abacavir, pero el fenotipo adverso es hepático.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué alelo se destaca en DILI por amoxicilina-clavulánico?",
+      "options": {
+        "A": "HLA-DRB1*04:01",
+        "B": "HLA-DQA1*05",
+        "C": "HLA-DRB1*15:01",
+        "D": "HLA-B*13:01"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-17",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-DRB1*15:01. DRB1*15:01 es el marcador recogido en los apuntes.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué uso tienen principalmente los marcadores HLA de DILI por flucloxacilina y amoxicilina-clavulánico?",
+      "options": {
+        "A": "Cribado universal obligatorio",
+        "B": "Apoyo diagnóstico retrospectivo",
+        "C": "Selección de dosis por CYP2C9",
+        "D": "Predicción de inhibidores del factor VIII"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-18",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apoyo diagnóstico retrospectivo. Su utilidad destacada es retrospectiva, no el cribado preventivo universal.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué alelo se asocia a inmunogenicidad de infliximab y adalimumab?",
+      "options": {
+        "A": "HLA-DQA1*05",
+        "B": "HLA-DRB1*07",
+        "C": "HLA-B*57:01",
+        "D": "HLA-A*32:01"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-19",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-DQA1*05. DQA1*05 se asocia al desarrollo de anticuerpos antifármaco.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué efecto se atribuye a DQA1*05 durante tratamiento anti-TNF?",
+      "options": {
+        "A": "Eliminar el riesgo de pérdida de respuesta",
+        "B": "Casi duplicar el riesgo de anticuerpos antifármaco",
+        "C": "Predecir hepatotoxicidad obligatoriamente",
+        "D": "Predecir SJS/NET"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-20",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Casi duplicar el riesgo de anticuerpos antifármaco. Los apuntes describen un riesgo de inmunogenicidad cercano al doble.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 21,
+      "stem": "¿En qué contexto se destaca el uso de DQA1*05 para anti-TNF?",
+      "options": {
+        "A": "Infección por VIH",
+        "B": "Gota",
+        "C": "Enfermedad inflamatoria intestinal",
+        "D": "Hemofilia A"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-21",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Enfermedad inflamatoria intestinal. La EII es el contexto clínico destacado.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué interpretación de DQA1*05 positivo es más adecuada según los apuntes?",
+      "options": {
+        "A": "Apoya valorar inmunomodulación concomitante, sin excluir automáticamente el anti-TNF",
+        "B": "Predice alergia inmediata inevitable",
+        "C": "Contraindica siempre infliximab",
+        "D": "Obliga a suspender cualquier biológico"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-22",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Apoya valorar inmunomodulación concomitante, sin excluir automáticamente el anti-TNF. Es un marcador de riesgo, no una contraindicación absoluta.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué alelos se asocian a anticuerpos neutralizantes frente a interferón beta?",
+      "options": {
+        "A": "B*15:02 y B*58:01",
+        "B": "DQA1*05 y B*13:01",
+        "C": "A*31:01 y A*32:01",
+        "D": "DRB1*15:01 y DRB1*04:01"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-23",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DRB1*15:01 y DRB1*04:01. Ambos alelos DRB1 se recogen en el material.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué grupo alélico se asocia a inhibidores del factor VIII?",
+      "options": {
+        "A": "HLA-DRB1*07",
+        "B": "HLA-B*57:01",
+        "C": "HLA-A*32:01",
+        "D": "HLA-DQA1*05"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-24",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-DRB1*07. DRB1*07 se relaciona con inhibidores en hemofilia A.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué fármaco tiene cribado HLA universal exigido según el material?",
+      "options": {
+        "A": "Vancomicina",
+        "B": "Abacavir",
+        "C": "Pazopanib",
+        "D": "Lamotrigina"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-25",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Abacavir. Abacavir es el ejemplo de cribado universal previo.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 26,
+      "stem": "¿Cuál de estos fármacos tiene una asociación sólida con DRESS, pero no cribado rutinario según los apuntes?",
+      "options": {
+        "A": "Infliximab",
+        "B": "Vancomicina",
+        "C": "Abacavir",
+        "D": "Factor VIII"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-26",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Vancomicina. A*32:01 se asocia a DRESS por vancomicina sin cribado rutinario establecido en el material.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué conjunto comparte HLA-B*57:01?",
+      "options": {
+        "A": "Interferón beta, factor VIII y adalimumab",
+        "B": "Carbamazepina, oxcarbazepina y fenitoína",
+        "C": "Abacavir, pazopanib y flucloxacilina",
+        "D": "Alopurinol, dapsona y vancomicina"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-27",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Abacavir, pazopanib y flucloxacilina. B*57:01 aparece asociado a los tres primeros fármacos con diferentes consecuencias clínicas.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué conjunto comparte HLA-B*15:02?",
+      "options": {
+        "A": "Vancomicina, infliximab, adalimumab y factor VIII",
+        "B": "Abacavir, alopurinol, dapsona y pazopanib",
+        "C": "Flucloxacilina, abacavir, pazopanib y alopurinol",
+        "D": "Carbamazepina, oxcarbazepina, fenitoína y lamotrigina"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-28",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Carbamazepina, oxcarbazepina, fenitoína y lamotrigina. Los cuatro anticonvulsivantes comparten esta asociación, con diferente fuerza de evidencia.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 29,
+      "stem": "¿Cuál de estas asociaciones es INCORRECTA?",
+      "options": {
+        "A": "Vancomicina - A*32:01",
+        "B": "Oxcarbazepina - B*15:02",
+        "C": "Alopurinol - B*57:01",
+        "D": "Dapsona - B*13:01"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-29",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alopurinol - B*57:01. Alopurinol se asocia a B*58:01, no a B*57:01 en los apuntes.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 30,
+      "stem": "¿Cuál de estas asociaciones es INCORRECTA?",
+      "options": {
+        "A": "Carbamazepina - A*31:01",
+        "B": "Vancomicina - A*31:01",
+        "C": "Pazopanib - B*57:01",
+        "D": "Abacavir - B*57:01"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-30",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Vancomicina - A*31:01. El marcador de vancomicina es A*32:01.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué asociación corresponde a HLA de clase II?",
+      "options": {
+        "A": "DQA1*05 - anti-TNF",
+        "B": "B*58:01 - alopurinol",
+        "C": "B*57:01 - abacavir",
+        "D": "A*32:01 - vancomicina"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-31",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DQA1*05 - anti-TNF. DQA1 codifica una cadena de HLA-DQ, de clase II.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué marcador pertenece a HLA de clase I?",
+      "options": {
+        "A": "HLA-DRB1*07",
+        "B": "HLA-DQA1*05",
+        "C": "HLA-B*13:01",
+        "D": "HLA-DRB1*15:01"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-32",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-B*13:01. HLA-B es un locus clásico de clase I.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué asociación comparte DRB1*15:01 según el material?",
+      "options": {
+        "A": "SJS/NET por carbamazepina y oxcarbazepina",
+        "B": "DILI por amoxicilina-clavulánico e inmunogenicidad de interferón beta",
+        "C": "DRESS por vancomicina e hipersensibilidad a dapsona",
+        "D": "SCAR por alopurinol e inhibidores de factor VIII"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-33",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DILI por amoxicilina-clavulánico e inmunogenicidad de interferón beta. El mismo alelo aparece en ambos contextos clínicos.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué pareja diferencia correctamente dos asociaciones de DRESS?",
+      "options": {
+        "A": "Carbamazepina - A*32:01; vancomicina - A*31:01",
+        "B": "Carbamazepina - A*31:01; vancomicina - A*32:01",
+        "C": "Carbamazepina - DQA1*05; vancomicina - DRB1*07",
+        "D": "Carbamazepina - B*58:01; vancomicina - B*13:01"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-34",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Carbamazepina - A*31:01; vancomicina - A*32:01. Los alelos A*31:01 y A*32:01 no deben intercambiarse.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué pareja diferencia correctamente abacavir y alopurinol?",
+      "options": {
+        "A": "Abacavir - B*57:01; alopurinol - B*58:01",
+        "B": "Abacavir - B*58:01; alopurinol - B*57:01",
+        "C": "Ambos - B*13:01",
+        "D": "Ambos - B*15:02"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-35",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Abacavir - B*57:01; alopurinol - B*58:01. B*57:01 y B*58:01 son asociaciones distintas.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué consecuencia se asocia a B*57:01 en el contexto de pazopanib?",
+      "options": {
+        "A": "SJS/NET por carbamazepina",
+        "B": "Hepatotoxicidad",
+        "C": "Pérdida de respuesta anti-TNF",
+        "D": "Inhibidores del factor VIII"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-36",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hepatotoxicidad. La asociación destacada para pazopanib es hepática.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué asociación HLA tiene especial relevancia para carbamazepina en europeos y japoneses?",
+      "options": {
+        "A": "A*32:01",
+        "B": "A*31:01",
+        "C": "B*13:01",
+        "D": "DRB1*07"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-37",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A*31:01. A*31:01 se destaca en estas poblaciones en los apuntes.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué marcador se destaca para SJS/NET por carbamazepina en ascendencia del sudeste asiático?",
+      "options": {
+        "A": "B*58:01",
+        "B": "B*57:01",
+        "C": "A*32:01",
+        "D": "B*15:02"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-38",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B*15:02. B*15:02 es la asociación clásica en ese contexto.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen no HLA se incluye en la farmacogenética de fenitoína?",
+      "options": {
+        "A": "UGT1A1",
+        "B": "CYP2C9",
+        "C": "CYP2D6",
+        "D": "CYP3A5"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-39",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CYP2C9. CYP2C9 complementa la información de HLA-B*15:02.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué asociación se refiere a fallo terapéutico y no primariamente a una reacción cutánea grave?",
+      "options": {
+        "A": "B*58:01 - alopurinol",
+        "B": "B*15:02 - carbamazepina",
+        "C": "A*32:01 - vancomicina",
+        "D": "DQA1*05 - anticuerpos anti-infliximab"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-40",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DQA1*05 - anticuerpos anti-infliximab. La inmunogenicidad puede reducir la eficacia de infliximab.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué tratamiento se relaciona con DRB1*04:01 en los apuntes?",
+      "options": {
+        "A": "Abacavir",
+        "B": "Dapsona",
+        "C": "Factor VIII",
+        "D": "Interferón beta"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-41",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Interferón beta. DRB1*04:01 se asocia a anticuerpos neutralizantes frente a interferón beta.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué consecuencia inmunológica se estudia en hemofilia A en relación con DRB1*07?",
+      "options": {
+        "A": "Desarrollo de inhibidores del factor VIII",
+        "B": "DRESS",
+        "C": "DILI",
+        "D": "SCAR"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-42",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Desarrollo de inhibidores del factor VIII. Los inhibidores neutralizan la actividad del factor VIII administrado.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 43,
+      "stem": "¿Cuál es el otro anti-TNF destacado junto a infliximab para DQA1*05?",
+      "options": {
+        "A": "Pazopanib",
+        "B": "Vancomicina",
+        "C": "Interferón beta",
+        "D": "Adalimumab"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-43",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Adalimumab. Adalimumab comparte la asociación de inmunogenicidad.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué asociación NO implica por sí misma cribado universal previo según los apuntes?",
+      "options": {
+        "A": "Ambas asociaciones exigen cribado universal",
+        "B": "B*57:01 - flucloxacilina",
+        "C": "B*57:01 - abacavir",
+        "D": "Ninguna de las dos asociaciones"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-44",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "B*57:01 - flucloxacilina. Compartir alelo no implica compartir recomendación de cribado.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué conjunto recoge únicamente fármacos con cribado condicionado al contexto en el esquema de los apuntes?",
+      "options": {
+        "A": "Abacavir, vancomicina y pazopanib",
+        "B": "Carbamazepina, oxcarbazepina, fenitoína, alopurinol y dapsona",
+        "C": "Infliximab, factor VIII y lamotrigina",
+        "D": "Flucloxacilina, abacavir y amoxicilina-clavulánico"
+      },
+      "correct": "B",
+      "id": "nooficial-hla-45",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Carbamazepina, oxcarbazepina, fenitoína, alopurinol y dapsona. El primer conjunto corresponde a la distinción práctica del material, con variación entre guías.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué afirmación sobre una asociación HLA-fármaco es correcta?",
+      "options": {
+        "A": "Toda asociación obliga a cribado universal",
+        "B": "Todos los alelos de riesgo son de clase I",
+        "C": "Todo portador desarrolla la reacción",
+        "D": "Una asociación sólida no implica necesariamente cribado rutinario"
+      },
+      "correct": "D",
+      "id": "nooficial-hla-46",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Una asociación sólida no implica necesariamente cribado rutinario. La utilidad clínica depende de la evidencia y del contexto.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué asociación es INCORRECTA respecto a inmunogenicidad?",
+      "options": {
+        "A": "Factor VIII - DQA1*05 como marcador destacado en los apuntes",
+        "B": "Factor VIII - DRB1*07",
+        "C": "Infliximab - DQA1*05",
+        "D": "Interferón beta - DRB1*04:01"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-47",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Factor VIII - DQA1*05 como marcador destacado en los apuntes. El marcador destacado para factor VIII es DRB1*07.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué pareja de fármacos comparte una asociación HLA, pero tiene utilidad principalmente diagnóstica en DILI solo para el segundo?",
+      "options": {
+        "A": "Abacavir y flucloxacilina",
+        "B": "Vancomicina y carbamazepina",
+        "C": "Interferón beta y factor VIII",
+        "D": "Alopurinol y dapsona"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-48",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Abacavir y flucloxacilina. Ambos se asocian a B*57:01; la flucloxacilina destaca por DILI retrospectivo.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué afirmación distingue mejor lamotrigina de carbamazepina respecto a B*15:02?",
+      "options": {
+        "A": "Ambas se asocian exclusivamente a hepatotoxicidad",
+        "B": "Solo lamotrigina se asocia al alelo",
+        "C": "La asociación es más débil para lamotrigina y no justifica cribado universal",
+        "D": "Lamotrigina exige cribado universal y carbamazepina nunca"
+      },
+      "correct": "C",
+      "id": "nooficial-hla-49",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "La asociación es más débil para lamotrigina y no justifica cribado universal. El material diferencia la fuerza de asociación y la aplicación clínica.",
+      "subtopic": "HLA y farmacogenética"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué asociación triple es CORRECTA?",
+      "options": {
+        "A": "Dapsona - B*13:01 - hipersensibilidad",
+        "B": "Pazopanib - DQA1*05 - anticuerpos antifármaco",
+        "C": "Vancomicina - A*31:01 - DRESS",
+        "D": "Alopurinol - B*57:01 - SCAR"
+      },
+      "correct": "A",
+      "id": "nooficial-hla-50",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Dapsona - B*13:01 - hipersensibilidad. Dapsona se relaciona con B*13:01 y síndrome de hipersensibilidad.",
+      "subtopic": "HLA y farmacogenética"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Basado en los apuntes facilitados; las recomendaciones de cribado no se han verificado frente a guías o fichas técnicas vigentes."
+}

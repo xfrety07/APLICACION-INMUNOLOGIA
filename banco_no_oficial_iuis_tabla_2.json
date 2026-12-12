@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 2 · Inmunodeficiencias combinadas sindrómicas",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen causa el síndrome de Wiskott-Aldrich clásico?",
+      "options": {
+        "A": "IKZF2",
+        "B": "WAS",
+        "C": "WIPF1",
+        "D": "ARPC1B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WAS La pérdida de función de WAS causa el síndrome clásico.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué herencia presenta el síndrome de Wiskott-Aldrich?",
+      "options": {
+        "A": "Autosómica recesiva",
+        "B": "Ligada al X",
+        "C": "Mitocondrial",
+        "D": "Autosómica dominante"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ligada al X WAS se localiza en el cromosoma X.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué hallazgo plaquetario caracteriza al Wiskott-Aldrich clásico?",
+      "options": {
+        "A": "Trombocitosis",
+        "B": "Plaquetas normales en número y tamaño",
+        "C": "Macrotrombocitopenia",
+        "D": "Microtrombocitopenia"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Microtrombocitopenia La trombocitopenia con plaquetas pequeñas es característica.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué perfil de inmunoglobulinas orienta a Wiskott-Aldrich?",
+      "options": {
+        "A": "IgM alta con IgE ausente",
+        "B": "IgM baja e IgA e IgE frecuentemente elevadas",
+        "C": "IgA e IgE siempre indetectables",
+        "D": "Ausencia exclusiva de IgG4"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM baja e IgA e IgE frecuentemente elevadas También se alteran las respuestas a polisacáridos.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué gen causa una deficiencia de WIP de herencia AR?",
+      "options": {
+        "A": "ARPC1B",
+        "B": "WAS",
+        "C": "ATM",
+        "D": "WIPF1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WIPF1 WIPF1 es el gen de la deficiencia de WIP.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué defecto combina trombocitopenia con plaquetas de tamaño normal, vasculitis y eosinofilia?",
+      "options": {
+        "A": "NBN",
+        "B": "ATM",
+        "C": "WAS",
+        "D": "ARPC1B"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ARPC1B ARPC1B altera la ramificación de filamentos mediada por Arp2/3.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué gen causa la ataxia-telangiectasia?",
+      "options": {
+        "A": "NBN",
+        "B": "ATR",
+        "C": "ATM",
+        "D": "BLM"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ATM ATM es el gen asociado a esta entidad AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué marcador sérico suele elevarse en la ataxia-telangiectasia?",
+      "options": {
+        "A": "C4",
+        "B": "Alfafetoproteína",
+        "C": "Haptoglobina",
+        "D": "Ceruloplasmina"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Alfafetoproteína La elevación de alfafetoproteína es un dato diferencial.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "Nijmegen - NBN",
+        "B": "Ataxia-telangiectasia - herencia ligada al X",
+        "C": "Ataxia-telangiectasia - radiosensibilidad",
+        "D": "Bloom - BLM"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ataxia-telangiectasia - herencia ligada al X La ataxia-telangiectasia es AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué defecto se asocia a microcefalia, radiosensibilidad y linfomas en el síndrome de Nijmegen?",
+      "options": {
+        "A": "RMRP",
+        "B": "ATM",
+        "C": "NBN",
+        "D": "SPINK5"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NBN NBN causa el síndrome de rotura cromosómica de Nijmegen.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué gen se asocia al síndrome de Bloom?",
+      "options": {
+        "A": "BLM",
+        "B": "NBN",
+        "C": "ATM",
+        "D": "RNF168"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BLM BLM es el gen del síndrome de Bloom, de herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué gen causa el síndrome ICF tipo 1?",
+      "options": {
+        "A": "HELLS",
+        "B": "ZBTB24",
+        "C": "CDCA7",
+        "D": "DNMT3B"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DNMT3B DNMT3B corresponde al tipo 1; los otros genes también causan ICF.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué cromosomas muestran configuraciones multirradiales características del síndrome ICF?",
+      "options": {
+        "A": "2, 4 y 8",
+        "B": "13, 18 y 22",
+        "C": "1, 9 y 16",
+        "D": "5, 12 y 21"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "1, 9 y 16 La inestabilidad centromérica afecta característicamente a esos cromosomas.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué gen causa el síndrome RIDDLE?",
+      "options": {
+        "A": "PMS2",
+        "B": "MCM4",
+        "C": "RECQL4",
+        "D": "RNF168"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNF168 RIDDLE incluye radiosensibilidad, inmunodeficiencia y rasgos dismórficos.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué defecto de reparación del ADN se asocia a manchas café con leche y carcinoma colorrectal?",
+      "options": {
+        "A": "PMS2",
+        "B": "WIPF1",
+        "C": "IL6R",
+        "D": "FOXN1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PMS2 La deficiencia bialélica de PMS2 predispone a neoplasias y puede producir hiper-IgM.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué alteración cromosómica caracteriza al síndrome de DiGeorge más habitual?",
+      "options": {
+        "A": "Deleción 5p",
+        "B": "Deleción 22q11.2",
+        "C": "Deleción 11q23",
+        "D": "Trisomía 21"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deleción 22q11.2 La deleción 22q11.2 es la asociación clásica.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué gen se asocia al síndrome CHARGE?",
+      "options": {
+        "A": "FOXN1",
+        "B": "TBX1",
+        "C": "CHD7",
+        "D": "SMARCAL1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CHD7 CHD7 causa CHARGE con herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué gen se asocia a un fenotipo de DiGeorge de herencia AD sin necesidad de una deleción extensa?",
+      "options": {
+        "A": "PGM3",
+        "B": "RMRP",
+        "C": "SPINK5",
+        "D": "TBX1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TBX1 La deficiencia de TBX1 figura como entidad AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué gen causa el fenotipo nude con deficiencia tímica de herencia AR?",
+      "options": {
+        "A": "CHD7",
+        "B": "FOXN1",
+        "C": "TBX1",
+        "D": "STAT3"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FOXN1 La deficiencia bialélica de FOXN1 afecta al desarrollo tímico.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué gen causa la hipoplasia cartílago-pelo?",
+      "options": {
+        "A": "RMRP",
+        "B": "EXTL3",
+        "C": "MYSM1",
+        "D": "SMARCAL1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RMRP RMRP se asocia a enanismo de extremidades cortas y alteración inmunitaria variable.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué gen causa la displasia inmunoósea de Schimke?",
+      "options": {
+        "A": "RMRP",
+        "B": "RNU4ATAC",
+        "C": "SMARCAL1",
+        "D": "EXTL3"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SMARCAL1 SMARCAL1 causa la displasia de Schimke, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué manifestación diferencia especialmente la displasia de Schimke?",
+      "options": {
+        "A": "Telangiectasias conjuntivales",
+        "B": "Pelo en bambú",
+        "C": "Nefropatía",
+        "D": "Coloboma"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Nefropatía La nefropatía acompaña a la displasia espondiloepifisaria.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué mecanismo causa el síndrome hiper-IgE clásico de Job?",
+      "options": {
+        "A": "IL6R con ganancia de función AD",
+        "B": "STAT3 con efecto dominante negativo",
+        "C": "STAT6 con pérdida de función AR",
+        "D": "STAT3 con ganancia de función"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT3 con efecto dominante negativo El HIES clásico por STAT3 es AD con pérdida de función dominante negativa.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué población se encuentra disminuida en el HIES clásico por STAT3?",
+      "options": {
+        "A": "Neutrófilos en todos los casos",
+        "B": "Linfocitos B totales de forma obligatoria",
+        "C": "Th17",
+        "D": "Eosinófilos"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Th17 La disminución de Th17 es característica.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué combinación clínica orienta al síndrome de Job?",
+      "options": {
+        "A": "Abscesos estafilocócicos y neumatoceles",
+        "B": "Sordera y agranulocitosis",
+        "C": "Microcefalia y cataratas congénitas",
+        "D": "Atresias intestinales múltiples"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Abscesos estafilocócicos y neumatoceles Las infecciones pulmonares estafilocócicas pueden dejar neumatoceles.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué gen produce una fenocopia AR del HIES por STAT3?",
+      "options": {
+        "A": "TGFBR2",
+        "B": "STAT6",
+        "C": "ZNF341",
+        "D": "ERBIN"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ZNF341 ZNF341 causa un fenotipo semejante al HIES dominante.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué defecto se asocia a abscesos fríos y niveles circulantes elevados de IL-6?",
+      "options": {
+        "A": "SPINK5",
+        "B": "WAS",
+        "C": "IL6R",
+        "D": "STAT5B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL6R La deficiencia de IL6R reduce las respuestas inflamatorias.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué gen causa el síndrome de Comel-Netherton?",
+      "options": {
+        "A": "STAT3",
+        "B": "ERBIN",
+        "C": "SPINK5",
+        "D": "PGM3"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SPINK5 SPINK5 causa Netherton, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué signo capilar caracteriza al síndrome de Netherton?",
+      "options": {
+        "A": "Pelo en bambú",
+        "B": "Hipotricosis con displasia metafisaria",
+        "C": "Pelo lanoso con cirrosis",
+        "D": "Alopecia por defecto tímico"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pelo en bambú El pelo en bambú acompaña a ictiosis y atopia.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué gen se asocia a hiper-IgE, eccema grave y alteraciones de la glucosilación?",
+      "options": {
+        "A": "NBN",
+        "B": "WIPF1",
+        "C": "PGM3",
+        "D": "ATM"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PGM3 PGM3 causa un síndrome hiper-IgE AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué herencia presenta el síndrome de Loeys-Dietz por TGFBR1 o TGFBR2?",
+      "options": {
+        "A": "Autosómica dominante",
+        "B": "Ligada al X",
+        "C": "Mitocondrial",
+        "D": "Autosómica recesiva"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autosómica dominante Ambos genes se incluyen como AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué manifestación vascular orienta al síndrome de Loeys-Dietz?",
+      "options": {
+        "A": "Vasculitis exclusivamente capilar",
+        "B": "Telangiectasia conjuntival aislada",
+        "C": "Trombosis por déficit de CD59",
+        "D": "Aneurisma aórtico"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Aneurisma aórtico Los aneurismas aórticos son un rasgo característico.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué gen codifica NEMO?",
+      "options": {
+        "A": "IKBKB",
+        "B": "NFKBIA",
+        "C": "NFKB1",
+        "D": "IKBKG"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKBKG IKBKG causa la displasia ectodérmica anhidrótica con inmunodeficiencia ligada al X.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué mecanismo se asocia a EDA-ID por NFKBIA?",
+      "options": {
+        "A": "Pérdida de función AR",
+        "B": "Ganancia de función mitocondrial",
+        "C": "Ganancia de función AD",
+        "D": "Pérdida de función ligada al X"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ganancia de función AD La ganancia de función de IκBα produce EDA-ID dominante.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué pareja de genes está implicada en defectos de canales de calcio de herencia AR?",
+      "options": {
+        "A": "ATM y NBN",
+        "B": "WAS y WIPF1",
+        "C": "IL6R y IL6ST",
+        "D": "ORAI1 y STIM1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ORAI1 y STIM1 ORAI1 y STIM1 se agrupan entre los defectos de canales de calcio.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué gen causa la deficiencia de transcobalamina 2?",
+      "options": {
+        "A": "SLC46A1",
+        "B": "TCN2",
+        "C": "SLC19A1",
+        "D": "MTHFD1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TCN2 TCN2 participa en el metabolismo de vitamina B12.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué gen causa inmunodeficiencia con atresias intestinales múltiples?",
+      "options": {
+        "A": "TTC37",
+        "B": "SKIV2L",
+        "C": "TTC7A",
+        "D": "SP110"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TTC7A TTC7A puede causar un fenotipo SCID neonatal con atresias.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué gen causa el síndrome VODI?",
+      "options": {
+        "A": "SP110",
+        "B": "RBCK1",
+        "C": "EPG5",
+        "D": "TTC7A"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SP110 SP110 causa inmunodeficiencia con enfermedad venooclusiva hepática.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué gen causa el síndrome de Vici?",
+      "options": {
+        "A": "KMT2D",
+        "B": "EPG5",
+        "C": "DIAPH1",
+        "D": "BCL11B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "EPG5 EPG5 causa el síndrome de Vici, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué defecto se asocia a insensibilidad a hormona de crecimiento y autoinmunidad prominente?",
+      "options": {
+        "A": "STAT6 GOF",
+        "B": "STAT5B bialélico",
+        "C": "STAT3 dominante negativo",
+        "D": "ZNF341"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT5B bialélico La deficiencia AR de STAT5B asocia talla baja, alteración Treg y autoinmunidad.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué asociación entre gen y herencia es incorrecta?",
+      "options": {
+        "A": "ARPC1B - AR",
+        "B": "WAS - ligada al X",
+        "C": "ATM - AR",
+        "D": "WIPF1 - ligada al X"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WIPF1 - ligada al X WIPF1 presenta herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué defecto puede presentar ausencia de proteína WAS a pesar de no estar mutado el gen WAS?",
+      "options": {
+        "A": "RMRP",
+        "B": "WIPF1",
+        "C": "CHD7",
+        "D": "NBN"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "WIPF1 La deficiencia de WIP puede causar ausencia de proteína WAS.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué asociación es correcta?",
+      "options": {
+        "A": "NBN - microcefalia y radiosensibilidad",
+        "B": "BLM - atresias intestinales",
+        "C": "ATM - pelo en bambú",
+        "D": "RNF168 - aneurismas aórticos"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NBN - microcefalia y radiosensibilidad Nijmegen asocia microcefalia e inestabilidad cromosómica.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué gen NO pertenece al grupo ICF?",
+      "options": {
+        "A": "PMS2",
+        "B": "DNMT3B",
+        "C": "ZBTB24",
+        "D": "CDCA7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PMS2 PMS2 causa un defecto de reparación distinto de ICF.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué gen causa ICF tipo 2?",
+      "options": {
+        "A": "DNMT3B",
+        "B": "HELLS",
+        "C": "ZBTB24",
+        "D": "CDCA7"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ZBTB24 ZBTB24 corresponde a ICF2.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué defecto combina fallo suprarrenal, talla baja y disminución de células NK?",
+      "options": {
+        "A": "FOXN1",
+        "B": "MCM4",
+        "C": "ATM",
+        "D": "SPINK5"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MCM4 MCM4 asocia insuficiencia suprarrenal y defecto NK.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué defecto de replicación del ADN presenta herencia ligada al X y pigmentación reticulada?",
+      "options": {
+        "A": "MCM4",
+        "B": "POLE1",
+        "C": "POLA1",
+        "D": "GINS1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POLA1 POLA1 causa el trastorno pigmentario reticulado ligado al X.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué gen se asocia a síndrome FILS?",
+      "options": {
+        "A": "LIG1",
+        "B": "POLE1",
+        "C": "NSMCE3",
+        "D": "POLE2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POLE1 FILS combina dismorfia facial, inmunodeficiencia, livedo y talla baja.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué defecto asocia macrocitosis y radiosensibilidad?",
+      "options": {
+        "A": "LIG1",
+        "B": "IL6R",
+        "C": "WAS",
+        "D": "TCN2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LIG1 La deficiencia de ligasa I presenta eritrocitos macrocíticos y sensibilidad a radiación.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué gen puede causar linfopenia T neonatal que se normaliza en la edad adulta por haploinsuficiencia?",
+      "options": {
+        "A": "RMRP",
+        "B": "NBN",
+        "C": "FOXN1",
+        "D": "ATM"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FOXN1 La forma AD de FOXN1 puede mejorar con la edad.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "FOXN1 bialélico - AR",
+        "B": "22q11.2 - deleción",
+        "C": "CHD7 - herencia ligada al X",
+        "D": "TBX1 - AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CHD7 - herencia ligada al X CHARGE por CHD7 presenta herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué defecto se asocia a hipoparatiroidismo, sordera y enfermedad renal?",
+      "options": {
+        "A": "Deficiencia de WIP",
+        "B": "Deleción 11q23",
+        "C": "Deficiencia de STAT3",
+        "D": "Deleción 10p13-p14"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deleción 10p13-p14 La deleción 10p13-p14 combina estos rasgos.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué asociación es correcta?",
+      "options": {
+        "A": "MYSM1 - aneurisma aórtico",
+        "B": "EXTL3 - telangiectasias",
+        "C": "SMARCAL1 - pelo en bambú",
+        "D": "RMRP - displasia metafisaria"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RMRP - displasia metafisaria La hipoplasia cartílago-pelo presenta displasia metafisaria.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué defecto inmunoóseo se asocia a fallo medular congénito y deficiencia de células B?",
+      "options": {
+        "A": "MYSM1",
+        "B": "CHD7",
+        "C": "STAT6",
+        "D": "RMRP"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MYSM1 MYSM1 afecta células B y granulocitos y puede causar fallo medular.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué gen se asocia al síndrome de Roifman?",
+      "options": {
+        "A": "EXTL3",
+        "B": "SMARCAL1",
+        "C": "RMRP",
+        "D": "RNU4ATAC"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNU4ATAC RNU4ATAC causa el síndrome de Roifman, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué defecto combina displasia esquelética y alteraciones del neurodesarrollo?",
+      "options": {
+        "A": "WIPF1",
+        "B": "EXTL3",
+        "C": "SP110",
+        "D": "IL6R"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "EXTL3 EXTL3 causa displasia inmunoesquelética con afectación neurológica.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué asociación de hiper-IgE es incorrecta?",
+      "options": {
+        "A": "SPINK5 - AR",
+        "B": "PGM3 - AR",
+        "C": "STAT3 dominante negativo - AD",
+        "D": "ZNF341 - herencia AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ZNF341 - herencia AD ZNF341 presenta herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué defecto de la vía de IL-6 puede cursar con Th17 normales según la tabla?",
+      "options": {
+        "A": "STAT3 dominante negativo",
+        "B": "Deficiencia parcial AR de IL6ST",
+        "C": "Deficiencia de ZNF341",
+        "D": "Ninguno de los anteriores"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Deficiencia parcial AR de IL6ST La deficiencia parcial AR de IL6ST conserva Th17 según la tabla.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué gen se asocia a atopia, articulaciones hiperextensibles y aumento de Treg circulantes?",
+      "options": {
+        "A": "WAS",
+        "B": "STAT3",
+        "C": "NBN",
+        "D": "ERBIN"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ERBIN La deficiencia de ERBIN es AD y puede acompañarse de dilatación arterial.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué mecanismo de CARD11 se incluye en la tabla 2?",
+      "options": {
+        "A": "Deleción ligada al X",
+        "B": "Pérdida de función dominante negativa heterocigota",
+        "C": "Ganancia de función causante de BENTA",
+        "D": "Deficiencia completa AR de la tabla 1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pérdida de función dominante negativa heterocigota La forma dominante negativa se asocia a atopia e inmunodeficiencia.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué asociación de EDA-ID es incorrecta?",
+      "options": {
+        "A": "IKBKG - herencia AR clásica",
+        "B": "IKBKG - NEMO",
+        "C": "NFKBIA - GOF AD",
+        "D": "IKBKB - GOF AD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKBKG - herencia AR clásica La forma clásica por IKBKG es ligada al X.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué gen causa malabsorción hereditaria de folato por deficiencia de PCFT?",
+      "options": {
+        "A": "MTHFD1",
+        "B": "TCN2",
+        "C": "SPINK5",
+        "D": "SLC46A1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC46A1 SLC46A1 codifica el transportador de folato acoplado a protones.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué asociación es correcta?",
+      "options": {
+        "A": "EPG5 - microtrombocitopenia",
+        "B": "TTC7A - aneurismas",
+        "C": "SP110 - pelo en bambú",
+        "D": "PNP - deterioro neurológico y anemia hemolítica autoinmune"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PNP - deterioro neurológico y anemia hemolítica autoinmune PNP se incluye en la tabla 2 con afectación neurológica y autoinmunidad.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué defecto se asocia a pelo lanoso, diarrea intratable y cirrosis?",
+      "options": {
+        "A": "ATM o NBN",
+        "B": "ORAI1 o STIM1",
+        "C": "TTC7A o SP110",
+        "D": "TTC37 o SKIV2L"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TTC37 o SKIV2L Ambos genes causan el síndrome tricohepatoentérico.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué asociación es incorrecta?",
+      "options": {
+        "A": "BCL11B - dientes neonatales",
+        "B": "EPG5 - cataratas",
+        "C": "STAT5B bialélico - sensibilidad aumentada a GH",
+        "D": "SP110 - enfermedad venooclusiva"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT5B bialélico - sensibilidad aumentada a GH STAT5B bialélico produce insensibilidad a GH.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué gen se asocia a ICF tipo 3?",
+      "options": {
+        "A": "CDCA7",
+        "B": "ZBTB24",
+        "C": "HELLS",
+        "D": "DNMT3B"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CDCA7 CDCA7 corresponde a ICF3.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué gen se asocia a ICF tipo 4?",
+      "options": {
+        "A": "HELLS",
+        "B": "ZBTB24",
+        "C": "DNMT3B",
+        "D": "CDCA7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HELLS HELLS corresponde a ICF4.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué defecto se asocia a linfopenia, TRECs ausentes y cifras muy bajas de células B?",
+      "options": {
+        "A": "MCM4",
+        "B": "POLE1",
+        "C": "POLE2",
+        "D": "POLA1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POLE2 La deficiencia de POLE2 presenta este perfil.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué defecto de reparación se asocia a enfermedad pulmonar grave?",
+      "options": {
+        "A": "RMRP",
+        "B": "TCN2",
+        "C": "NSMCE3",
+        "D": "WIPF1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NSMCE3 La enfermedad pulmonar grave figura entre los rasgos de NSMCE3.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué herencia presenta la deficiencia de GINS1?",
+      "options": {
+        "A": "AR",
+        "B": "AD",
+        "C": "Ligada al X",
+        "D": "Mitocondrial"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR GINS1 figura como defecto AR de replicación del ADN.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué herencia presenta la deficiencia de MCM10?",
+      "options": {
+        "A": "AR",
+        "B": "Ligada al X",
+        "C": "Mitocondrial",
+        "D": "AD"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR MCM10 se incluye como defecto AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué gen causa el defecto denominado deficiencia de Hebo?",
+      "options": {
+        "A": "ERCC6L2",
+        "B": "RNF168",
+        "C": "LIG1",
+        "D": "PMS2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ERCC6L2 ERCC6L2 es el gen de la deficiencia de Hebo.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué herencia presenta la deficiencia de IL6R?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "Ligada al X"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La tabla clasifica IL6R como AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué gen causa una deficiencia completa de la proteína transductora de señal de IL-6, asociada a muerte intrauterina o neonatal?",
+      "options": {
+        "A": "STAT6",
+        "B": "IL6ST",
+        "C": "IL6R",
+        "D": "ZNF341"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL6ST La deficiencia completa AR de IL6ST es muy grave.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué gen codifica la metilentetrahidrofolato deshidrogenasa 1?",
+      "options": {
+        "A": "MTHFD1",
+        "B": "SLC19A1",
+        "C": "TCN2",
+        "D": "SLC46A1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MTHFD1 MTHFD1 pertenece a los defectos del metabolismo de folato.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué defecto de señalización de calcio se incluye junto a ORAI1 y STIM1?",
+      "options": {
+        "A": "NFKBIA",
+        "B": "RNF168",
+        "C": "CRACR2A",
+        "D": "WIPF1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CRACR2A CRACR2A se incluye entre los defectos de canales de calcio, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué gen se asocia a dientes neonatales y ausencia del cuerpo calloso?",
+      "options": {
+        "A": "TTC7A",
+        "B": "BCL11B",
+        "C": "EPG5",
+        "D": "SP110"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "BCL11B BCL11B presenta herencia AD y anomalías congénitas.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué combinación orienta al síndrome de Vici?",
+      "options": {
+        "A": "Cataratas, cardiomiopatía y agenesia del cuerpo calloso",
+        "B": "Nefropatía, displasia espondiloepifisaria y talla baja",
+        "C": "Ataxia, telangiectasias y AFP elevada",
+        "D": "Eccema, plaquetas pequeñas y diarrea sanguinolenta"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cataratas, cardiomiopatía y agenesia del cuerpo calloso Los tres rasgos se describen en la deficiencia de EPG5.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué gen codifica HOIL1?",
+      "options": {
+        "A": "RBCK1",
+        "B": "NFE2L2",
+        "C": "RNF31",
+        "D": "CCBE1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RBCK1 RBCK1 causa deficiencia de HOIL1, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué gen codifica HOIP?",
+      "options": {
+        "A": "RBCK1",
+        "B": "SP110",
+        "C": "RNF31",
+        "D": "EPG5"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNF31 RNF31 causa deficiencia de HOIP, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué rasgo comparten las deficiencias de HOIL1 y HOIP?",
+      "options": {
+        "A": "Ataxia y telangiectasias",
+        "B": "Atresias intestinales múltiples",
+        "C": "Pelo en bambú",
+        "D": "Autoinflamación y amilopectinosis"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Autoinflamación y amilopectinosis Ambos defectos asocian infecciones bacterianas, autoinflamación y amilopectinosis.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué pareja de genes se asocia al síndrome de Hennekam?",
+      "options": {
+        "A": "ATM y NBN",
+        "B": "CCBE1 y FAT4",
+        "C": "TTC37 y SKIV2L",
+        "D": "ORAI1 y STIM1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CCBE1 y FAT4 Ambos causan linfangiectasia y linfedema con rasgos dismórficos.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué gen se asocia a síndrome de Kabuki?",
+      "options": {
+        "A": "DIAPH1",
+        "B": "KMT2D",
+        "C": "KMT2A",
+        "D": "IKZF3"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "KMT2D KMT2D se incluye en el síndrome de Kabuki, AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué gen codifica el factor de transcripción AIOLOS?",
+      "options": {
+        "A": "IKZF1",
+        "B": "BCL11B",
+        "C": "IKZF3",
+        "D": "IKZF2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKZF3 IKZF3 causa deficiencia de AIOLOS, AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué deleción se asocia al síndrome de Jacobsen?",
+      "options": {
+        "A": "11q23",
+        "B": "10p13-p14",
+        "C": "22q11.2",
+        "D": "5p"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "11q23 Jacobsen se incluye con linfopenia y alteración de células B.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué mecanismo genético caracteriza al síndrome ICHAD incorporado en 2024?",
+      "options": {
+        "A": "IKZF2 GOF ligado al X",
+        "B": "IKZF1 AR",
+        "C": "IKZF3 AR",
+        "D": "IKZF2 dominante negativo"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKZF2 dominante negativo ICHAD se incluye como defecto AD dominante negativo de IKZF2.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué rasgo sindrómico se describe en ICHAD?",
+      "options": {
+        "A": "Neumatoceles",
+        "B": "Atresias intestinales",
+        "C": "Atelia (ausencia de pezones)",
+        "D": "Pelo en bambú"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Atelia (ausencia de pezones) La atelia figura entre los rasgos asociados a IKZF2 dominante negativo.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué nuevo defecto de replicación se asocia a neutropenia y disminución de células NK?",
+      "options": {
+        "A": "GINS4",
+        "B": "PTCRA",
+        "C": "RECQL4",
+        "D": "FLT3LG"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GINS4 GINS4 presenta disminución de número y función NK y neutropenia.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué gen nuevo se incorpora por síndrome de Rothmund-Thomson?",
+      "options": {
+        "A": "RECQL4",
+        "B": "GINS4",
+        "C": "RNF168",
+        "D": "MCM4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RECQL4 RECQL4 causa el síndrome de Rothmund-Thomson, AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué manifestación orienta a Rothmund-Thomson por RECQL4?",
+      "options": {
+        "A": "Atresias intestinales",
+        "B": "Abscesos fríos con IL-6 elevada",
+        "C": "Agenesia tímica y dientes neonatales",
+        "D": "Poiquilodermia y riesgo aumentado de cáncer"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Poiquilodermia y riesgo aumentado de cáncer La poiquilodermia y predisposición a neoplasias son rasgos asociados.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué mecanismo caracteriza al nuevo síndrome alérgico por STAT6?",
+      "options": {
+        "A": "GOF AR",
+        "B": "GOF AD",
+        "C": "LOF AR",
+        "D": "LOF ligada al X"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "GOF AD STAT6 GOF se asocia a enfermedad alérgica grave de inicio precoz.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué manifestación se asocia especialmente a STAT6 GOF?",
+      "options": {
+        "A": "Atresias intestinales",
+        "B": "Sordera y agranulocitosis",
+        "C": "Telangiectasias y ataxia",
+        "D": "Esofagitis eosinofílica y anafilaxia alimentaria"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Esofagitis eosinofílica y anafilaxia alimentaria La tabla describe enfermedad gastrointestinal eosinofílica y alergia alimentaria.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué nuevo gen se incluye entre las causas de Loeys-Dietz?",
+      "options": {
+        "A": "SMAD3",
+        "B": "STAT6",
+        "C": "ITPR3",
+        "D": "SGPL1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t2-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SMAD3 SMAD3 se añade al grupo de Loeys-Dietz.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué nuevo defecto se asocia a anemia megaloblástica dependiente de folato y mucositis?",
+      "options": {
+        "A": "FLT3LG",
+        "B": "SGPL1",
+        "C": "PTCRA",
+        "D": "SLC19A1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC19A1 SLC19A1 se incluye como defecto AR del metabolismo de folato.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué nuevo gen del grupo de defectos de calcio se asocia a enteropatía y citopenias autoinmunes?",
+      "options": {
+        "A": "SMAD3",
+        "B": "ITPR3",
+        "C": "RECQL4",
+        "D": "GINS4"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ITPR3 ITPR3 se asocia a CID, enteropatía, ITP y anemia hemolítica autoinmune.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué nuevo defecto combina síndrome nefrótico, insuficiencia suprarrenal e ictiosis?",
+      "options": {
+        "A": "SLC19A1",
+        "B": "STAT6",
+        "C": "PTCRA",
+        "D": "SGPL1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SGPL1 SGPL1 presenta esta combinación sindrómica y herencia AR.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué gen nuevo se asocia a disminución de linfocitos T alfa-beta naïve y aumento de gamma-delta naïve?",
+      "options": {
+        "A": "FLT3LG",
+        "B": "PTCRA",
+        "C": "IKZF2",
+        "D": "GINS4"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PTCRA PTCRA altera el desarrollo de células T y puede cursar con recuperación del recuento total.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué gen nuevo se asocia a monocitopenia, disminución de células dendríticas y anemia hipoplásica?",
+      "options": {
+        "A": "RECQL4",
+        "B": "SGPL1",
+        "C": "FLT3LG",
+        "D": "PTCRA"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t2-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FLT3LG La deficiencia AR de FLT3L se caracteriza por este perfil.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué asociación entre nuevos defectos y herencia es incorrecta?",
+      "options": {
+        "A": "SGPL1 - AR",
+        "B": "GINS4 - AR",
+        "C": "PTCRA - AR",
+        "D": "STAT6 GOF - AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t2-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT6 GOF - AR STAT6 GOF presenta herencia AD.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué asociación entre nuevos defectos y manifestaciones es incorrecta?",
+      "options": {
+        "A": "IKZF2 DN - atelia",
+        "B": "FLT3LG - aumento de células dendríticas",
+        "C": "RECQL4 - poiquilodermia",
+        "D": "SGPL1 - síndrome nefrótico"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t2-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "FLT3LG - aumento de células dendríticas FLT3LG causa disminución de células dendríticas.",
+      "subtopic": "IUIS 2024 · Tabla 2"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

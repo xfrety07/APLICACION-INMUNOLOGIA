@@ -1,0 +1,2010 @@
+{
+  "exam": "Trasplantes — ONT 2024",
+  "official": false,
+  "group": "Histocompatibilidad",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué PRAc mínimo exige PATHI?",
+      "options": {
+        "A": "99,9%",
+        "B": "98%",
+        "C": "95%",
+        "D": "90%"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-1",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "98%. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 7).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 2,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué PRAc mínimo exige el programa andaluz de HI?",
+      "options": {
+        "A": "98%",
+        "B": "95%",
+        "C": "90%",
+        "D": "99%"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-2",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "95%. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 7).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 3,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué porcentaje aproximado de pacientes con PRAc del 100% permanece sin trasplante a los 24 meses?",
+      "options": {
+        "A": "50%",
+        "B": "95%",
+        "C": "20%",
+        "D": "80%"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-3",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "80%. La figura 1 muestra la escasa accesibilidad al trasplante en este grupo. (ONT renal, p. 8).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 4,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué valor real se redondea a PRAc del 100% en los programas descritos?",
+      "options": {
+        "A": "≥98,51%",
+        "B": "≥99,51%",
+        "C": "≥99,99%",
+        "D": "≥99,01%"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-4",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "≥99,51%. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 9).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 5,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuántos cruces teóricos se estiman para un 95% de probabilidad de donante aceptable con PRAc 99,90%?",
+      "options": {
+        "A": "30.000",
+        "B": "600",
+        "C": "300",
+        "D": "3.000"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-5",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "3.000. La probabilidad depende de la fracción de donantes compatibles, no del PRAc redondeado. (ONT renal, p. 9).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 6,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuándo se propone valorar inicialmente el delisting en PRAc del 100%?",
+      "options": {
+        "A": "Solo tras dos años",
+        "B": "Tras seis meses obligatoriamente",
+        "C": "Tras cuatro años",
+        "D": "Desde el ingreso en el programa"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-6",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Desde el ingreso en el programa. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 9).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 7,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué estrategia inicial se recomienda en PRAc del 100%?",
+      "options": {
+        "A": "Imlifidasa inmediata",
+        "B": "Delisting agresivo sistemático",
+        "C": "Delisting de bajo riesgo",
+        "D": "Eliminar todos los antígenos prohibidos"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-7",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Delisting de bajo riesgo. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 9).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 8,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué excepción contempla PATHI para PRAc del 100% tras dos años sin trasplante?",
+      "options": {
+        "A": "Descenso obligatorio al 95%",
+        "B": "Delisting por debajo del 98% sin exclusión",
+        "C": "Prohibición de delisting",
+        "D": "Exclusión obligatoria al bajar del 100%"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-8",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Delisting por debajo del 98% sin exclusión. La excepción se aplica a pacientes inicialmente con PRAc del 100%. (ONT renal, p. 10).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 9,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué anticuerpos pueden infraestimar el PRAc en los programas descritos?",
+      "options": {
+        "A": "Anti-A y B exclusivamente",
+        "B": "Anti-DP, DRB3/4/5 y DQA",
+        "C": "Anti-DRB1 exclusivamente",
+        "D": "Anti-ABO"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-9",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-DP, DRB3/4/5 y DQA. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 10).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 10,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué permanencia se recomienda antes de considerar delisting en PRAc del 98-99% sin urgencia?",
+      "options": {
+        "A": "Cuatro años obligatorios",
+        "B": "Un mes",
+        "C": "Más de dos años",
+        "D": "Seis meses"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-10",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Más de dos años. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 10).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 11,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué situación puede justificar delisting fuera de programas de intercambio?",
+      "options": {
+        "A": "Problemas graves de acceso vascular",
+        "B": "Ausencia de sensibilización",
+        "C": "PRAc del 0%",
+        "D": "Donante compatible disponible"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-11",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Problemas graves de acceso vascular. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 10).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 12,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué profesionales integran el equipo de revisión de candidatos a delisting?",
+      "options": {
+        "A": "Solo hematólogos",
+        "B": "Solo inmunólogos",
+        "C": "Solo cirujanos",
+        "D": "Nefrólogos e inmunólogos"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-12",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Nefrólogos e inmunólogos. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 9).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 13,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué significa delisting?",
+      "options": {
+        "A": "Eliminación física de IgG",
+        "B": "Supresión del tipaje del donante",
+        "C": "Retirada de antígenos HLA prohibidos",
+        "D": "Exclusión del receptor de diálisis"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-13",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Retirada de antígenos HLA prohibidos. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 14,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué información debe recuperarse en un receptor previamente trasplantado?",
+      "options": {
+        "A": "Solo grupo ABO actual",
+        "B": "Únicamente PRAc actual",
+        "C": "Solo edad del donante anterior",
+        "D": "Fenotipos HLA de donantes anteriores"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-14",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fenotipos HLA de donantes anteriores. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 15,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué separación mínima se recomienda entre dos estudios SAB para caracterizar anticuerpos?",
+      "options": {
+        "A": "Seis meses",
+        "B": "Dos años",
+        "C": "Un mes",
+        "D": "Una semana"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-15",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Seis meses. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 16,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué loci permiten considerar umbrales de MFI mayores por menor expresión?",
+      "options": {
+        "A": "HLA-DRB1 y DQ",
+        "B": "HLA-C y DP",
+        "C": "HLA-A y B",
+        "D": "HLA-B y DRB1"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-16",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-C y DP. La menor densidad de expresión puede reducir la reactividad celular. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 17,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué actuación se recomienda ante múltiples anticuerpos anti-HLA-C?",
+      "options": {
+        "A": "Usar exclusivamente CDC",
+        "B": "Descartar toda reactividad",
+        "C": "Repetir SAB con fabricante alternativo",
+        "D": "Eliminar siempre HLA-C del tipaje"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-17",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Repetir SAB con fabricante alternativo. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 18,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué dilución se recomienda para estudiar candidatos a delisting?",
+      "options": {
+        "A": "1:128",
+        "B": "1:2",
+        "C": "1:4",
+        "D": "1:16"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-18",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "1:16. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 12).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 19,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué efecto pueden tener los inhibidores séricos y la saturación de microesferas?",
+      "options": {
+        "A": "Aumentar siempre MFI",
+        "B": "Subestimar MFI",
+        "C": "Eliminar el HLA celular",
+        "D": "Impedir el tipaje molecular"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-19",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Subestimar MFI. La dilución permite reducir estas interferencias. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 20,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué ensayos estudian la fijación de complemento por anticuerpos anti-HLA?",
+      "options": {
+        "A": "C1q y C3d",
+        "B": "IgA e IgM totales",
+        "C": "PCR y NGS",
+        "D": "CD3 y CD19"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-20",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C1q y C3d. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 21,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuál es la relación entre MFI y fijación de complemento?",
+      "options": {
+        "A": "Equivalencia exacta",
+        "B": "Ausencia completa de relación",
+        "C": "Correlación no absoluta",
+        "D": "Correlación inversa obligatoria"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-21",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Correlación no absoluta. Una MFI alta no garantiza positividad en C1q o C3d. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 22,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué estudio aporta una predicción directa del comportamiento en PC-CDC?",
+      "options": {
+        "A": "Secuenciación de DPB1",
+        "B": "IgG total",
+        "C": "PRA-CDC con panel celular",
+        "D": "Tipaje ABO"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-22",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PRA-CDC con panel celular. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 23,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué escenario representa el mayor riesgo inmunológico de los descritos?",
+      "options": {
+        "A": "PC-CF positiva con CDC negativa",
+        "B": "PC-CDC positiva",
+        "C": "SAB positivo con ambas PC negativas",
+        "D": "Ausencia de DSA"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-23",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PC-CDC positiva. La positividad CDC implica el escalón de riesgo más alto. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 24,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué explica un SAB de alta MFI con PC-CF negativa?",
+      "options": {
+        "A": "Ausencia obligatoria de anticuerpos",
+        "B": "Incompatibilidad ABO aislada",
+        "C": "Reconocimiento de HLA desnaturalizado",
+        "D": "Fijación universal de complemento"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-24",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Reconocimiento de HLA desnaturalizado. Las microesferas pueden presentar antígenos desnaturalizados o mayor densidad antigénica. (ONT renal, p. 13).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 25,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué resultado pretende el delisting de bajo riesgo?",
+      "options": {
+        "A": "Ambas pruebas cruzadas celulares negativas",
+        "B": "CDC positiva persistente",
+        "C": "PRAc cero",
+        "D": "CF positiva obligatoria"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-25",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ambas pruebas cruzadas celulares negativas. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 14).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 26,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Con qué periodicidad orientativa se reevalúa el delisting gradual?",
+      "options": {
+        "A": "Cada semana",
+        "B": "Cada 24 horas",
+        "C": "Cada 6-12 meses",
+        "D": "Cada cinco años"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-26",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cada 6-12 meses. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 14).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 27,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué descenso de PRAc se considera suficiente inicialmente desde el 100%?",
+      "options": {
+        "A": "Hasta 0%",
+        "B": "Hasta 90%",
+        "C": "Hasta 98-99%",
+        "D": "Hasta 50%"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-27",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hasta 98-99%. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 14).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 28,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué MFI orientativa se propone para delisting de bajo riesgo?",
+      "options": {
+        "A": "Exactamente 15.000",
+        "B": "Superior a 10.000",
+        "C": "Inferior a 5.000",
+        "D": "Superior a 20.000"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-28",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Inferior a 5.000. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 29,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué especificidad se aconseja evitar en delisting por su persistencia postrasplante?",
+      "options": {
+        "A": "Anti-DQ",
+        "B": "Anti-B exclusivamente",
+        "C": "Anti-C exclusivamente",
+        "D": "Anti-A exclusivamente"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-29",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anti-DQ. La guía destaca su mayor persistencia después del trasplante. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 30,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué antecedente desaconseja retirar un antígeno prohibido?",
+      "options": {
+        "A": "Ausencia de donante previo",
+        "B": "MFI baja estable",
+        "C": "MFI histórica >10.000 en últimos 12 meses",
+        "D": "C1q negativo aislado"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-30",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MFI histórica >10.000 en últimos 12 meses. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 31,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué representa SumMFI?",
+      "options": {
+        "A": "Suma de MFI de DSA individuales",
+        "B": "PRAc dividido por MFI",
+        "C": "MFI máxima menos mínima",
+        "D": "Media de MFI de todos los anticuerpos"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-31",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Suma de MFI de DSA individuales. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 32,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué número de DSA se procura no superar en ofertas tras delisting de bajo riesgo?",
+      "options": {
+        "A": "Ocho",
+        "B": "Diez",
+        "C": "Cinco",
+        "D": "Dos"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-32",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Dos. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 33,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué naturaleza tienen los umbrales de MFI propuestos?",
+      "options": {
+        "A": "Obligatorios por ley",
+        "B": "Universales e invariables",
+        "C": "Independientes del reactivo",
+        "D": "Orientativos y ajustables por laboratorio"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-33",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Orientativos y ajustables por laboratorio. Incluso con el mismo fabricante los resultados pueden diferir. (ONT renal, p. 16).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 34,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué resultado define una PC virtual negativa?",
+      "options": {
+        "A": "Ausencia de anticuerpos totales",
+        "B": "PRAc inferior al 95%",
+        "C": "Ausencia de DSA",
+        "D": "CDC negativa aislada"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-34",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de DSA. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 18).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 35,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué hacer si aparecen DSA contra antígenos que siguen prohibidos tras delisting?",
+      "options": {
+        "A": "Aceptar siempre",
+        "B": "Ignorar la especificidad",
+        "C": "Administrar IgIV automáticamente",
+        "D": "Rechazar la oferta"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-35",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Rechazar la oferta. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 18).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 36,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué prueba celular es obligatoria tras aceptar la oferta según el apartado 6.1 de dicho documento?",
+      "options": {
+        "A": "C1q",
+        "B": "PC-CDC",
+        "C": "PRA-CDC",
+        "D": "PC-CF en todos los casos"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-36",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PC-CDC. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 18).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 37,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué técnica deja de ser opcional si el receptor es candidato a imlifidasa?",
+      "options": {
+        "A": "Tipaje ABO",
+        "B": "C3d",
+        "C": "PC-CF",
+        "D": "PRA-CDC"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-37",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PC-CF. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 18).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 38,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué se puede valorar con CDC negativa, CF próxima al umbral y DSA máximo <5.000 MFI?",
+      "options": {
+        "A": "Desensibilización convencional peritrasplante",
+        "B": "Trasplante sin evaluar riesgo",
+        "C": "Imlifidasa obligatoria",
+        "D": "Exclusión definitiva"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-38",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Desensibilización convencional peritrasplante. La recomendación se refiere a CF cercana al umbral, no a cualquier CF positiva. (ONT renal, p. 18).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 39,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué células se emplean en CDC ante DSA de clase II si no se hace CF paralela?",
+      "options": {
+        "A": "Linfocitos T aislados",
+        "B": "Linfocitos B aislados",
+        "C": "Neutrófilos",
+        "D": "Hematíes"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-39",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Linfocitos B aislados. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 19).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 40,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué reactivo se añade ante anticuerpos autorreactivos sensibles a DTT?",
+      "options": {
+        "A": "EDTA exclusivamente",
+        "B": "Ditiotreitol",
+        "C": "C1q",
+        "D": "Rituximab"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-40",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ditiotreitol. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 19).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 41,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué factor asociado a DSA preformados agrava el riesgo del injerto de criterios expandidos?",
+      "options": {
+        "A": "Ausencia de DSA",
+        "B": "Isquemia fría breve",
+        "C": "Menor edad del donante",
+        "D": "Isquemia fría prolongada"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-41",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Isquemia fría prolongada. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 19).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 42,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué inducción se recomienda en trasplante con DSA sin imlifidasa?",
+      "options": {
+        "A": "Eculizumab sistemático",
+        "B": "rATG",
+        "C": "Ausencia de inducción",
+        "D": "IgA intravenosa"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-42",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "rATG. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 20).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 43,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuál es el periodo de mayor riesgo de ABMR agudo tras trasplante con DSA?",
+      "options": {
+        "A": "Primeras dos semanas",
+        "B": "Meses 6-9",
+        "C": "Segundo año",
+        "D": "Después de cinco años"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-43",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Primeras dos semanas. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 20).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 44,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué prueba confirma el diagnóstico de sospecha de ABMR?",
+      "options": {
+        "A": "Biopsia renal",
+        "B": "PRAc aislado",
+        "C": "MFI aislada",
+        "D": "IgG total"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-44",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Biopsia renal. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 20).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 45,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿De qué microorganismo deriva imlifidasa?",
+      "options": {
+        "A": "Staphylococcus aureus",
+        "B": "Streptococcus pneumoniae",
+        "C": "Streptococcus pyogenes",
+        "D": "Escherichia coli"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-45",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Streptococcus pyogenes. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 20).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 46,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué tipo de enzima es imlifidasa?",
+      "options": {
+        "A": "Metaloproteasa",
+        "B": "Cisteín-proteasa",
+        "C": "Serín-quinasa",
+        "D": "Fosfatasa"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-46",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cisteín-proteasa. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 20).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 47,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué inmunoglobulina escinde imlifidasa?",
+      "options": {
+        "A": "IgA",
+        "B": "IgM",
+        "C": "IgG",
+        "D": "IgE"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-47",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgG. La proteasa separa F(ab′)2 del Fc de la IgG. (ONT renal, p. 21).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 48,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué función efectora se pierde tras escisión de IgG?",
+      "options": {
+        "A": "Producción de IgM",
+        "B": "Activación del complemento",
+        "C": "Expresión de HLA",
+        "D": "Reconocimiento antigénico por Fab necesariamente"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-48",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Activación del complemento. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 21).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 49,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué criterio de acceso a imlifidasa se recoge para PRAc ≥99%?",
+      "options": {
+        "A": "Dos años en programa prioritario",
+        "B": "Un mes en programa",
+        "C": "Cuatro meses en programa",
+        "D": "Ninguna permanencia en todos los casos"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-49",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Dos años en programa prioritario. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 22).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 50,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué permanencia exige el criterio de PRAc ≥98% para imlifidasa?",
+      "options": {
+        "A": "Dos meses",
+        "B": "Un año",
+        "C": "Cuatro años",
+        "D": "Seis meses"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-50",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Cuatro años. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 22).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 51,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué antecedente contraindica imlifidasa?",
+      "options": {
+        "A": "PRAc del 100%",
+        "B": "Trasplante previo por sí solo",
+        "C": "IgIV en los últimos 28 días",
+        "D": "Vacunación previa"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-51",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgIV en los últimos 28 días. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 22).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 52,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué dosis intravenosa de imlifidasa se recomienda?",
+      "options": {
+        "A": "0,025 mg/kg",
+        "B": "2,5 mg/kg",
+        "C": "1,5 mg/kg",
+        "D": "0,25 mg/kg"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-52",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "0,25 mg/kg. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 24).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 53,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuándo se recomiendan muestras tras completar imlifidasa?",
+      "options": {
+        "A": "A las 24 y 48 horas",
+        "B": "A los 15 y 30 minutos exclusivamente",
+        "C": "A los 2 y 4 días",
+        "D": "A las 2 y 4 horas"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-53",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A las 2 y 4 horas. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 24).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 54,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué conducta procede si CDC sigue positiva después de segunda dosis?",
+      "options": {
+        "A": "Contraindicar el trasplante",
+        "B": "Trasplantar siempre",
+        "C": "Ignorar el resultado",
+        "D": "Administrar tercera dosis sistemática"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-54",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Contraindicar el trasplante. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 24).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 55,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué puede causar positividad residual de CF a las 4 horas tras imlifidasa?",
+      "options": {
+        "A": "Depleción de complemento únicamente",
+        "B": "Ausencia de anticuerpos",
+        "C": "IgE exclusivamente",
+        "D": "scIgG"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-55",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "scIgG. La IgG parcialmente escindida puede detectarse sin conservar las funciones efectoras relevantes. (ONT renal, p. 24).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 56,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué isotipo puede mantener CDC positiva pese a imlifidasa?",
+      "options": {
+        "A": "IgE",
+        "B": "IgM",
+        "C": "IgD",
+        "D": "IgG intacta exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-56",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IgM. La enzima no escinde IgM; debe excluirse su interferencia. (ONT renal, p. 25).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 57,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué origen de anticuerpos de detección debe evitarse en CF tras imlifidasa?",
+      "options": {
+        "A": "Ninguno",
+        "B": "Humano exclusivamente",
+        "C": "Equino exclusivamente",
+        "D": "Conejo"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-57",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Conejo. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 25).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 58,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Qué ATG puede administrarse concomitantemente con imlifidasa?",
+      "options": {
+        "A": "Ambos indistintamente",
+        "B": "ATG equino",
+        "C": "ATG de conejo",
+        "D": "Ninguno"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-58",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ATG equino. La IgG equina no es degradada por imlifidasa. (ONT renal, p. 25).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 59,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿Cuándo se inicia rATG tras imlifidasa según el esquema recomendado?",
+      "options": {
+        "A": "Día 10",
+        "B": "Día 0",
+        "C": "Día 21",
+        "D": "Día 4"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-59",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Día 4. Se retrasa la inducción porque la enzima degrada la IgG de conejo. (ONT renal, p. 25).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 60,
+      "stem": "Según «Guía Española para el Trasplante Renal en Pacientes Altamente Sensibilizados con Anticuerpos anti-HLA Donante-Específicos» (ONT, noviembre de 2024), ¿En torno a qué día se espera el rebote de DSA tras imlifidasa?",
+      "options": {
+        "A": "Día 90",
+        "B": "Día 10",
+        "C": "Día 1",
+        "D": "Día 60"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-60",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Día 10. Este es el criterio o dato recogido en el documento de referencia. (ONT renal, p. 27).",
+      "subtopic": "Trasplante renal"
+    },
+    {
+      "number": 61,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué loci se incluyen en el estudio inicial de alta resolución del receptor de DnE?",
+      "options": {
+        "A": "A, B, C, DRB1, DQB1 y DPB1",
+        "B": "DRB1, DQB1 y DPA1 solamente",
+        "C": "A, B y DRB1 solamente",
+        "D": "A, B, C y DQA1 solamente"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-61",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A, B, C, DRB1, DQB1 y DPB1. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 4).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 62,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué loci adicionales son opcionales en el estudio inicial del receptor?",
+      "options": {
+        "A": "C y DRB1",
+        "B": "A y B",
+        "C": "DQB1 y DPB1",
+        "D": "DRB3/4/5"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-62",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DRB3/4/5. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 4).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 63,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Desde qué año se tipifican seis loci en todos los donantes voluntarios al registro?",
+      "options": {
+        "A": "2025",
+        "B": "2015",
+        "C": "2010",
+        "D": "2023"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-63",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "2023. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 4).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 64,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué requisito se aplica a la verificación HLA del receptor?",
+      "options": {
+        "A": "Solo confirmación serológica",
+        "B": "Dos muestras ambas de baja resolución",
+        "C": "Una única muestra siempre",
+        "D": "Segunda muestra, admitiendo baja resolución en una"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-64",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Segunda muestra, admitiendo baja resolución en una. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 65,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué antigüedad máxima debe tener la validación del estudio HLA inicial en el laboratorio afiliado?",
+      "options": {
+        "A": "Sin límite",
+        "B": "Menos de diez años",
+        "C": "Menos de dos años",
+        "D": "Menos de cinco años"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-65",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Menos de dos años. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 66,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué loci mínimos se estudian en familiares?",
+      "options": {
+        "A": "A, B y DRB1",
+        "B": "B, DQA1 y DPA1",
+        "C": "A, C y DPB1",
+        "D": "C, DQB1 y DPB1"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-66",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A, B y DRB1. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 67,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Cuándo puede omitirse el estudio familiar?",
+      "options": {
+        "A": "Exclusión absoluta como donantes por razones clínicas",
+        "B": "Si existe incompatibilidad ABO",
+        "C": "Siempre que el paciente sea adulto",
+        "D": "Siempre que haya un donante internacional"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-67",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Exclusión absoluta como donantes por razones clínicas. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 68,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué resolución mínima se admite para el estudio familiar de A, B y DRB1?",
+      "options": {
+        "A": "Secuenciación de gen completo obligatoria",
+        "B": "Alta resolución obligatoria",
+        "C": "Baja resolución",
+        "D": "Ninguna"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-68",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Baja resolución. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 69,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Cuándo puede omitirse el estudio anti-HLA antes de donación efectiva?",
+      "options": {
+        "A": "Donante ABO idéntico",
+        "B": "Donante joven",
+        "C": "Donante idéntico en alta resolución incluidos genes opcionales",
+        "D": "Donante 9/10"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-69",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Donante idéntico en alta resolución incluidos genes opcionales. La excepción exige identidad también en los genes opcionales. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 70,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué conducta se recomienda ante DSA en TPH?",
+      "options": {
+        "A": "Valorar alternativas y posible desensibilización",
+        "B": "Contraindicación absoluta universal",
+        "C": "Ignorar los DSA",
+        "D": "Seleccionar siempre el donante con DSA"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-70",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Valorar alternativas y posible desensibilización. El riesgo principal es el fallo de prendimiento; no es una contraindicación absoluta. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 71,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué especificidad de DSA se cita como potencialmente de menor riesgo por expresión reducida?",
+      "options": {
+        "A": "HLA-DP",
+        "B": "HLA-B",
+        "C": "HLA-DRB1",
+        "D": "HLA-A"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-71",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HLA-DP. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 72,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué loci definen la identidad práctica 10/10?",
+      "options": {
+        "A": "A, B, C, DRB1 y DQB1",
+        "B": "A, B, C, DRB1 y DPB1",
+        "C": "A, C, DQB1, DPB1 y DRB3",
+        "D": "A, B, DRB1, DQA1 y DPA1"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-72",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A, B, C, DRB1 y DQB1. DPB1 se valora adicionalmente, pero no forma parte del 10/10 práctico. (ONT TPH, p. 5).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 73,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué incompatibilidad DPB1 se prefiere si no hay identidad completa entre candidatos 10/10?",
+      "options": {
+        "A": "Permisiva",
+        "B": "La de mayor alorreactividad",
+        "C": "No permisiva",
+        "D": "Cualquier incompatibilidad sin valorar"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-73",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Permisiva. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 74,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿En qué sentido se destaca la permisividad DPB1?",
+      "options": {
+        "A": "ABO",
+        "B": "Injerto contra huésped",
+        "C": "Solo huésped contra injerto",
+        "D": "No importa la dirección"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-74",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Injerto contra huésped. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 75,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué compatibilidad con una única diferencia se considera aceptable sin donante ideal?",
+      "options": {
+        "A": "9/10",
+        "B": "7/10",
+        "C": "6/10",
+        "D": "5/10"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-75",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "9/10. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 76,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Cuándo se acepta un donante 8/10?",
+      "options": {
+        "A": "Ambas diferencias en DRB1",
+        "B": "Ambas diferencias en HLA-A",
+        "C": "Una o ambas diferencias en DQB1",
+        "D": "Siempre, sin importar loci"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-76",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Una o ambas diferencias en DQB1. Sin afectación de DQB1, dos diferencias no cumplen el criterio ordinario. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 77,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Quién autoriza búsquedas con compatibilidad inferior a la aceptable?",
+      "options": {
+        "A": "Laboratorio sin consulta",
+        "B": "Comité de Expertos de la Subcomisión Nacional de TPH",
+        "C": "Banco de sangre local exclusivamente",
+        "D": "Donante"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-77",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Comité de Expertos de la Subcomisión Nacional de TPH. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 78,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué tratamiento introduce controversia sobre el impacto de disparidad HLA en supervivencia?",
+      "options": {
+        "A": "Ciclofosfamida posTPH",
+        "B": "IgIV exclusivamente",
+        "C": "Imlifidasa",
+        "D": "Eculizumab"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-78",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ciclofosfamida posTPH. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 79,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué factor no HLA se considera de mayor impacto en supervivencia al elegir entre donantes?",
+      "options": {
+        "A": "Menor edad",
+        "B": "Mayor peso exclusivamente",
+        "C": "Mayor edad",
+        "D": "Grupo ABO exclusivamente"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-79",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Menor edad. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 80,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué dirección de alorreactividad se espera con receptor A*02:01 homocigoto y donante A*02:01,*24:02?",
+      "options": {
+        "A": "Injerto contra huésped exclusivamente",
+        "B": "Ambas necesariamente",
+        "C": "Huésped contra injerto",
+        "D": "Ninguna"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-80",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Huésped contra injerto. El receptor puede reconocer A*24:02 del donante; el donante no encuentra un alelo A extraño en el receptor. (ONT TPH, p. 6).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 81,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué situación serológica se prefiere respecto a CMV?",
+      "options": {
+        "A": "Discordancia obligatoria",
+        "B": "Donante negativo siempre",
+        "C": "Donante positivo siempre",
+        "D": "Identidad serológica"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-81",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Identidad serológica. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 7).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 82,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué preferencia existe entre donantes femeninas?",
+      "options": {
+        "A": "Multíparas frente a nulíparas",
+        "B": "Nulíparas frente a multíparas",
+        "C": "Mayor número de embarazos",
+        "D": "No existe consenso alguno"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-82",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Nulíparas frente a multíparas. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 7).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 83,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué factor es especialmente relevante para donación de médula ósea?",
+      "options": {
+        "A": "MFI del receptor como único criterio",
+        "B": "Mayor peso del donante",
+        "C": "Menor peso del donante",
+        "D": "PRAc del donante"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-83",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mayor peso del donante. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 7).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 84,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Cómo se contempla la alorreactividad KIR?",
+      "options": {
+        "A": "Contraindicación universal",
+        "B": "Irrelevante por definición",
+        "C": "A criterio del centro, sin consenso",
+        "D": "Obligatoria en todos los casos"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-84",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A criterio del centro, sin consenso. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 7).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 85,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Cuándo debe verificarse HLA de donante y receptor antes de TPH?",
+      "options": {
+        "A": "Antes de movilización/extracción o acondicionamiento, lo que ocurra primero",
+        "B": "Después del injerto",
+        "C": "Después del acondicionamiento",
+        "D": "Solo tras fallo de prendimiento"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-85",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Antes de movilización/extracción o acondicionamiento, lo que ocurra primero. La confirmación debe preceder a ambos procedimientos. (ONT TPH, p. 7).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 86,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué tipaje mínimo se exige al receptor en búsqueda exclusiva de SCU?",
+      "options": {
+        "A": "DRB1 en baja exclusivamente",
+        "B": "DPB1 en alta exclusivamente",
+        "C": "A y B en alta exclusivamente",
+        "D": "A, B, C en baja resolución y DRB1 en alta"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-86",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A, B, C en baja resolución y DRB1 en alta. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 8).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 87,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué nivel mínimo se admite en baja resolución de A, B y C para SCU?",
+      "options": {
+        "A": "Gen sin alelo",
+        "B": "Solo clase HLA",
+        "C": "Split serológico",
+        "D": "Grupo broad sin distinción"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-87",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Split serológico. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 8).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 88,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué loci se usan para valorar compatibilidad n/8 en SCU por alta resolución?",
+      "options": {
+        "A": "A, B, C y DRB1",
+        "B": "A, C, DQA1 y DPA1",
+        "C": "A, B, DQB1 y DPB1",
+        "D": "B, C, DRB3 y DRB4"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-88",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "A, B, C y DRB1. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 89,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué compatibilidad n/8 mínima se recomienda en enfermedad maligna para SCU?",
+      "options": {
+        "A": "4/8",
+        "B": "6/8",
+        "C": "2/8",
+        "D": "8/8"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-89",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "4/8. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 90,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué compatibilidad n/8 mínima se recomienda en enfermedad no maligna para SCU?",
+      "options": {
+        "A": "2/8",
+        "B": "4/8",
+        "C": "3/8",
+        "D": "5/8"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-90",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "5/8. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 91,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué compatibilidad mínima se exige en el sistema n/6 de SCU?",
+      "options": {
+        "A": "6/6 siempre",
+        "B": "4/6",
+        "C": "2/6",
+        "D": "3/6"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-91",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "4/6. El sistema n/6 usa A y B en baja resolución y DRB1 en alta. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 92,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué unidad se prefiere a igual compatibilidad HLA?",
+      "options": {
+        "A": "Menor número de CD34+",
+        "B": "Menor dosis celular",
+        "C": "Mayor incompatibilidad ABO",
+        "D": "Mayor dosis celular"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-92",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mayor dosis celular. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 93,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué dosis óptima de células nucleadas al congelar se recomienda en SCU para enfermedad maligna?",
+      "options": {
+        "A": "3 × 10⁷/kg",
+        "B": "1 × 10⁶/kg",
+        "C": "1 × 10⁸/kg",
+        "D": "3 × 10⁵/kg"
+      },
+      "correct": "A",
+      "id": "nooficial-ont-93",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "3 × 10⁷/kg. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 94,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué dosis óptima de CD34+ se recomienda en SCU para enfermedad maligna?",
+      "options": {
+        "A": "1 × 10⁸/kg",
+        "B": "3 × 10⁷/kg",
+        "C": "1 × 10³/kg",
+        "D": "1 × 10⁵/kg"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-94",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "1 × 10⁵/kg. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 95,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué dosis óptima de células nucleadas se recomienda en SCU para enfermedad no maligna y pediátrica?",
+      "options": {
+        "A": "3 × 10⁶/kg",
+        "B": "3,5 × 10⁷/kg",
+        "C": "1,5 × 10⁷/kg",
+        "D": "1 × 10⁵/kg"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-95",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "3,5 × 10⁷/kg. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 96,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué dosis óptima de CD34+ se recomienda en SCU para enfermedad no maligna y pediátrica?",
+      "options": {
+        "A": "3,5 × 10⁷/kg",
+        "B": "1 × 10⁶/kg",
+        "C": "1 × 10³/kg",
+        "D": "1,7 × 10⁵/kg"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-96",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "1,7 × 10⁵/kg. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 97,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué compatibilidad se desaconseja en TSCU pediátrico?",
+      "options": {
+        "A": "8/8",
+        "B": "Inferior a 5/8",
+        "C": "6/8",
+        "D": "7/8"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-97",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Inferior a 5/8. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 9).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 98,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué se coinfunde en TSCU dual adulto?",
+      "options": {
+        "A": "Hematíes y plaquetas",
+        "B": "Solo linfocitos T maduros",
+        "C": "SCU y CD34 seleccionados de donante auxiliar adulto",
+        "D": "Dos unidades de SCU necesariamente"
+      },
+      "correct": "C",
+      "id": "nooficial-ont-98",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SCU y CD34 seleccionados de donante auxiliar adulto. No equivale a trasplantar dos unidades de cordón. (ONT TPH, p. 10).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 99,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué finalidad tiene la hematopoyesis del donante auxiliar en TSCU dual?",
+      "options": {
+        "A": "Aumentar EICH",
+        "B": "Eliminar permanentemente el cordón",
+        "C": "Evitar tipaje HLA",
+        "D": "Acortar tiempo hasta prendimiento granulocítico"
+      },
+      "correct": "D",
+      "id": "nooficial-ont-99",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Acortar tiempo hasta prendimiento granulocítico. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 10).",
+      "subtopic": "Trasplante hematopoyético"
+    },
+    {
+      "number": 100,
+      "stem": "Según «Recomendaciones y requerimientos mínimos de compatibilidad en la búsqueda de donantes no emparentados para la práctica de trasplantes de progenitores hematopoyéticos» (ONT, noviembre de 2024), ¿Qué resultado del cultivo clonogénico desaconseja proceder con una unidad de SCU?",
+      "options": {
+        "A": "Confirmación del tipaje",
+        "B": "Ausencia de crecimiento",
+        "C": "Crecimiento adecuado",
+        "D": "Viabilidad CD34 conservada"
+      },
+      "correct": "B",
+      "id": "nooficial-ont-100",
+      "type": "theory",
+      "topic": "Histocompatibilidad y Trasplante",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ausencia de crecimiento. Este es el criterio o dato recogido en el documento de referencia. (ONT TPH, p. 11).",
+      "subtopic": "Trasplante hematopoyético"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Los valores de MFI son orientativos y deben adaptarse a cada laboratorio."
+}

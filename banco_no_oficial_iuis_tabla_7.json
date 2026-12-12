@@ -1,0 +1,2010 @@
+{
+  "exam": "IUIS 2024 · Tabla 7 · Enfermedades autoinflamatorias",
+  "official": false,
+  "group": "Inmunodeficiencias",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "¿Qué gen se asocia al síndrome SAVI?",
+      "options": {
+        "A": "IFIH1",
+        "B": "TMEM173",
+        "C": "TREX1",
+        "D": "ACP5"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-1",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TMEM173 TMEM173 codifica STING; SAVI cursa con vasculopatía cutánea y enfermedad pulmonar inflamatoria.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 2,
+      "stem": "¿Qué manifestación orienta especialmente a SAVI?",
+      "options": {
+        "A": "Artritis estéril y acné",
+        "B": "Vasculopatía cutánea y neumopatía intersticial",
+        "C": "Urticaria por frío aislada",
+        "D": "Osteomielitis y anemia diseritropoyética"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-2",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Vasculopatía cutánea y neumopatía intersticial La afectación vascular y pulmonar caracteriza SAVI.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 3,
+      "stem": "¿Qué patrón de herencia se recoge para SAVI en la actualización?",
+      "options": {
+        "A": "Exclusivamente AR LOF",
+        "B": "Mitocondrial",
+        "C": "Exclusivamente XL",
+        "D": "AD y también AR GOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-3",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD y también AR GOF La tabla incluye formas dominantes y una forma recesiva GOF.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 4,
+      "stem": "¿Qué gen causa la deficiencia de ADA2?",
+      "options": {
+        "A": "ADA",
+        "B": "ADA2",
+        "C": "ACP5",
+        "D": "PNP"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-4",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ADA2 ADA2 es el gen asociado a vasculitis y accidentes cerebrovasculares precoces.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 5,
+      "stem": "¿Qué herencia presenta DADA2?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-5",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La deficiencia de ADA2 es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 6,
+      "stem": "¿Qué asociación clínica es más propia de DADA2?",
+      "options": {
+        "A": "Psoriasis pustulosa aislada",
+        "B": "Acné y pioderma gangrenoso",
+        "C": "Meningitis crónica y artropatía neonatal",
+        "D": "Ictus isquémicos infantiles y poliarteritis nodosa"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-6",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ictus isquémicos infantiles y poliarteritis nodosa La vasculitis y los ictus recurrentes son datos distintivos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 7,
+      "stem": "¿Qué alteración inmunológica puede acompañar a DADA2?",
+      "options": {
+        "A": "Elevación obligatoria de IgE",
+        "B": "Ausencia obligatoria de NK",
+        "C": "Hipogammaglobulinemia",
+        "D": "Ausencia de C3 en todos los casos"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-7",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hipogammaglobulinemia La tabla describe hipogammaglobulinemia en algunos pacientes.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 8,
+      "stem": "¿Qué gen corresponde a Aicardi-Goutières tipo 1?",
+      "options": {
+        "A": "SAMHD1",
+        "B": "TREX1",
+        "C": "IFIH1",
+        "D": "RNASEH2B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-8",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TREX1 TREX1 corresponde a AGS1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 9,
+      "stem": "¿Qué gen corresponde a AGS2?",
+      "options": {
+        "A": "RNASEH2A",
+        "B": "RNASEH2B",
+        "C": "ADAR1",
+        "D": "RNASEH2C"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-9",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNASEH2B RNASEH2B corresponde a AGS2.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 10,
+      "stem": "¿Qué gen corresponde a AGS3?",
+      "options": {
+        "A": "SAMHD1",
+        "B": "RNASEH2B",
+        "C": "RNASEH2C",
+        "D": "RNASEH2A"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-10",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNASEH2C RNASEH2C corresponde a AGS3.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 11,
+      "stem": "¿Qué gen corresponde a AGS4?",
+      "options": {
+        "A": "RNASEH2A",
+        "B": "RNASEH2C",
+        "C": "RNASEH2B",
+        "D": "IFIH1"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-11",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RNASEH2A RNASEH2A corresponde a AGS4.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 12,
+      "stem": "¿Qué gen corresponde a AGS5?",
+      "options": {
+        "A": "IFIH1",
+        "B": "TREX1",
+        "C": "ADAR1",
+        "D": "SAMHD1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-12",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SAMHD1 SAMHD1 regula los dNTP citosólicos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 13,
+      "stem": "¿Qué gen corresponde a AGS6?",
+      "options": {
+        "A": "SAMHD1",
+        "B": "DNASE2",
+        "C": "ADAR1",
+        "D": "IFIH1"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-13",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ADAR1 ADAR1 cataliza la desaminación de adenosina a inosina en ARN bicatenario.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 14,
+      "stem": "¿Qué gen corresponde a AGS7?",
+      "options": {
+        "A": "TREX1",
+        "B": "RNASEH2A",
+        "C": "ACP5",
+        "D": "IFIH1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-14",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IFIH1 AGS7 se debe a variantes AD GOF de IFIH1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 15,
+      "stem": "¿Qué mecanismo caracteriza AGS7?",
+      "options": {
+        "A": "Ganancia de función de un sensor citosólico de ARN",
+        "B": "Defecto de transporte de nucleósidos",
+        "C": "Pérdida de actividad de ADA2",
+        "D": "Deficiencia del antagonista de IL-36"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-15",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Ganancia de función de un sensor citosólico de ARN IFIH1 señaliza a través de MAVS e induce IFN tipo I.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 16,
+      "stem": "¿Qué gen se asocia a lupus infantil con hipocomplementemia y ANCA?",
+      "options": {
+        "A": "LPIN2",
+        "B": "DNASE1L3",
+        "C": "MVK",
+        "D": "PSTPIP1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-16",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "DNASE1L3 DNASE1L3 participa en la eliminación de ADN extracelular.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 17,
+      "stem": "¿Qué gen causa la espondiloencondrodisplasia con disregulación inmunitaria?",
+      "options": {
+        "A": "PSMB8",
+        "B": "COPA",
+        "C": "ACP5",
+        "D": "NOD2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-17",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ACP5 ACP5 se asocia a talla baja, calcificaciones intracraneales y autoinmunidad.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 18,
+      "stem": "¿Qué herencia presenta la deficiencia de ACP5?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "AD",
+        "C": "XL",
+        "D": "AR"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-18",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR SPENCD por ACP5 es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 19,
+      "stem": "¿Qué defecto se asocia a un cuadro pseudo-TORCH por alteración de la regulación negativa del IFN?",
+      "options": {
+        "A": "IL1RN",
+        "B": "USP18",
+        "C": "IL36RN",
+        "D": "MVK"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-19",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "USP18 USP18 limita las respuestas de IFN tipo I.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 20,
+      "stem": "¿Qué defecto puede fenocopiar la deficiencia de USP18 por alteración de su interacción con STAT2?",
+      "options": {
+        "A": "STAT2 con pérdida de regulación negativa",
+        "B": "NLRP3 GOF",
+        "C": "CARD14 GOF",
+        "D": "STAT4 GOF"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-20",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT2 con pérdida de regulación negativa La alteración de STAT2 prolonga la respuesta tardía a IFN tipo I.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 21,
+      "stem": "¿Qué gen se asocia a proteinosis alveolar pulmonar y exantema en la tabla 7?",
+      "options": {
+        "A": "NLRP12 GOF",
+        "B": "SH3BP2",
+        "C": "OAS1 GOF",
+        "D": "MEFV"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-21",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "OAS1 GOF OAS1 GOF aumenta la respuesta de interferón al ARN.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 22,
+      "stem": "¿Qué gen se asocia a pancitopenia neonatal, fiebre, mielofibrosis y HLH?",
+      "options": {
+        "A": "IL36RN",
+        "B": "NOD2",
+        "C": "CDC42",
+        "D": "MVK"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-22",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CDC42 La tabla describe este fenotipo inflamatorio neonatal para CDC42.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 23,
+      "stem": "¿Qué gen causa la fiebre mediterránea familiar?",
+      "options": {
+        "A": "NLRP3",
+        "B": "MEFV",
+        "C": "MVK",
+        "D": "TNFRSF1A"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-23",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MEFV MEFV codifica pirina.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 24,
+      "stem": "¿Qué combinación clínica orienta a fiebre mediterránea familiar?",
+      "options": {
+        "A": "Uveítis y sinovitis granulomatosa",
+        "B": "Pustulosis neonatal y periostitis",
+        "C": "Fiebre recurrente y serositis sensible a colchicina",
+        "D": "Lipodistrofia y panniculitis"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-24",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebre recurrente y serositis sensible a colchicina La fiebre y serositis con respuesta a colchicina son típicas.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 25,
+      "stem": "¿Qué complicación se recoge en la fiebre mediterránea familiar?",
+      "options": {
+        "A": "Amiloidosis AA",
+        "B": "Amiloidosis AL obligatoria",
+        "C": "Necrosis estriatal bilateral",
+        "D": "Proteinosis alveolar"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-25",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Amiloidosis AA La tabla recoge amiloidosis por SAA.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 26,
+      "stem": "¿Qué gen causa el síndrome PAPA?",
+      "options": {
+        "A": "IL1RN",
+        "B": "NLRP3",
+        "C": "PSTPIP1",
+        "D": "LPIN2"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-26",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PSTPIP1 PSTPIP1 activa el inflamasoma de pirina.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 27,
+      "stem": "¿Qué tríada caracteriza PAPA?",
+      "options": {
+        "A": "Uveítis, sinovitis y camptodactilia",
+        "B": "Pustulosis, periostitis y osteomielitis",
+        "C": "Artritis piógena estéril, pioderma gangrenoso y acné",
+        "D": "Fiebre, sordera y urticaria"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-27",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Artritis piógena estéril, pioderma gangrenoso y acné La tríada da nombre al síndrome PAPA.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 28,
+      "stem": "¿Qué herencia presenta PAPA?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-28",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD PSTPIP1 se clasifica como dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 29,
+      "stem": "¿Qué gen causa el síndrome hiper-IgD?",
+      "options": {
+        "A": "MVK",
+        "B": "NLRP12",
+        "C": "MEFV",
+        "D": "PMVK"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-29",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "MVK MVK codifica mevalonato cinasa.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 30,
+      "stem": "¿Qué herencia presenta la deficiencia de MVK?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-30",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR La deficiencia de mevalonato cinasa es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 31,
+      "stem": "¿Qué perfil se recoge en HIDS?",
+      "options": {
+        "A": "Fiebre periódica, leucocitosis e IgD habitualmente elevada",
+        "B": "Ausencia de fiebre",
+        "C": "Neutropenia obligatoria sin inflamación",
+        "D": "IgD siempre indetectable"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-31",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebre periódica, leucocitosis e IgD habitualmente elevada La elevación de IgD es habitual, no universal.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 32,
+      "stem": "¿Qué gen comparten Muckle-Wells y CINCA/NOMID?",
+      "options": {
+        "A": "NLRP1",
+        "B": "NLRC4",
+        "C": "NLRP12",
+        "D": "NLRP3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-32",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NLRP3 Son fenotipos asociados a NLRP3.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 33,
+      "stem": "¿Qué mecanismo caracteriza los CAPS clásicos?",
+      "options": {
+        "A": "XL LOF de NLRP3",
+        "B": "AR LOF de NLRP3",
+        "C": "AR GOF de MVK",
+        "D": "AD GOF de NLRP3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-33",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD GOF de NLRP3 La activación de criopirina aumenta IL-1 e IL-18.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 34,
+      "stem": "¿Qué asociación caracteriza Muckle-Wells?",
+      "options": {
+        "A": "Acné, artritis y pioderma",
+        "B": "Psoriasis y periostitis",
+        "C": "Urticaria, sordera neurosensorial y amiloidosis AA",
+        "D": "Ictus y poliarteritis"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-34",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Urticaria, sordera neurosensorial y amiloidosis AA La sordera y la amiloidosis son datos diferenciales.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 35,
+      "stem": "¿Qué manifestación distingue CINCA/NOMID?",
+      "options": {
+        "A": "Urticaria exclusivamente por frío",
+        "B": "Colitis granulomatosa aislada",
+        "C": "Úlceras orales sin fiebre",
+        "D": "Meningitis crónica y artropatía de inicio neonatal"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-35",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Meningitis crónica y artropatía de inicio neonatal NOMID incluye afectación neurológica y articular precoz.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 36,
+      "stem": "¿Qué desencadenante caracteriza FCAS1?",
+      "options": {
+        "A": "Ingesta de gluten",
+        "B": "Exposición al frío",
+        "C": "Ejercicio exclusivamente",
+        "D": "Radiación ultravioleta exclusivamente"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-36",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Exposición al frío El frío desencadena urticaria, fiebre y artritis.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 37,
+      "stem": "¿Qué gen causa FCAS2?",
+      "options": {
+        "A": "NLRP3",
+        "B": "PLCG2",
+        "C": "NLRP12",
+        "D": "NLRC4"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-37",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NLRP12 FCAS2 se asocia a NLRP12 GOF.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 38,
+      "stem": "¿Qué gen causa FCAS4?",
+      "options": {
+        "A": "NLRC4",
+        "B": "MEFV",
+        "C": "NLRP12",
+        "D": "NLRP3"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-38",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NLRC4 NLRC4 también se asocia a activación macrofágica.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 39,
+      "stem": "¿Qué asociación orienta a NLRC4 GOF?",
+      "options": {
+        "A": "Querubismo",
+        "B": "Enterocolitis grave y activación macrofágica",
+        "C": "Psoriasis pustulosa aislada",
+        "D": "Sordera aislada"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-39",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Enterocolitis grave y activación macrofágica NLRC4 aumenta la secreción de IL-1β e IL-18.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 40,
+      "stem": "¿Qué citocina destaca junto a IL-1β en NLRC4 GOF?",
+      "options": {
+        "A": "IL-4",
+        "B": "IL-18",
+        "C": "IL-5",
+        "D": "IL-7"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-40",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL-18 La tabla señala aumento de IL-18 e IL-1β.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 41,
+      "stem": "¿Qué gen se asocia a PLAID y APLAID?",
+      "options": {
+        "A": "CARD14",
+        "B": "PLCG1",
+        "C": "NOD2",
+        "D": "PLCG2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-41",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PLCG2 PLCG2 participa en ambos fenotipos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 42,
+      "stem": "¿Qué combinación orienta a PLAID?",
+      "options": {
+        "A": "Ictus infantil y vasculitis",
+        "B": "Urticaria por frío y defecto de inmunidad humoral",
+        "C": "Panniculitis y lipodistrofia",
+        "D": "Meningitis crónica y artropatía"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-42",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Urticaria por frío y defecto de inmunidad humoral PLCG2 puede asociar urticaria por frío e hipogammaglobulinemia.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 43,
+      "stem": "¿Qué gen se asocia a artritis y disqueratosis autoinflamatoria AIADK?",
+      "options": {
+        "A": "NLRP1",
+        "B": "NLRC4",
+        "C": "NLRP3",
+        "D": "NLRP12"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-43",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NLRP1 AIADK se recoge como defecto AR de NLRP1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 44,
+      "stem": "¿Qué manifestación se recoge para NLRP1 GOF dominante?",
+      "options": {
+        "A": "Carcinoma palmoplantar y cicatrices corneales",
+        "B": "Ictus isquémico",
+        "C": "Sordera con amiloidosis",
+        "D": "Serositis sensible a colchicina"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-44",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Carcinoma palmoplantar y cicatrices corneales NLRP1 GOF afecta especialmente a queratinocitos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 45,
+      "stem": "¿Qué gen causa CRIA?",
+      "options": {
+        "A": "RIPK3",
+        "B": "TNFAIP3",
+        "C": "RIPK1",
+        "D": "TNFRSF1A"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-45",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RIPK1 CRIA se asocia a RIPK1 resistente al corte proteolítico.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 46,
+      "stem": "¿Qué herencia presenta CRIA?",
+      "options": {
+        "A": "XL",
+        "B": "AD",
+        "C": "AR",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-46",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD La forma CRIA de RIPK1 es dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 47,
+      "stem": "¿Qué cuadro orienta a CRIA?",
+      "options": {
+        "A": "Querubismo aislado",
+        "B": "Urticaria por frío aislada",
+        "C": "Fiebres prolongadas, adenopatías y hepatoesplenomegalia",
+        "D": "Sordera aislada"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-47",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebres prolongadas, adenopatías y hepatoesplenomegalia La tabla recoge fiebre prolongada y linfadenopatía.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 48,
+      "stem": "¿Qué gen causa el síndrome de Majeed?",
+      "options": {
+        "A": "IL36RN",
+        "B": "LPIN2",
+        "C": "PSTPIP1",
+        "D": "IL1RN"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-48",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LPIN2 LPIN2 regula indirectamente NLRP3.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 49,
+      "stem": "¿Qué dato distingue Majeed de DIRA?",
+      "options": {
+        "A": "Anemia diseritropoyética congénita",
+        "B": "Osteomielitis estéril",
+        "C": "Inflamación cutánea",
+        "D": "Herencia AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-49",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Anemia diseritropoyética congénita La anemia diseritropoyética es característica de Majeed.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 50,
+      "stem": "¿Qué gen causa TRAPS?",
+      "options": {
+        "A": "TNFRSF1B",
+        "B": "TNFAIP3",
+        "C": "TNFRSF1A",
+        "D": "TNFSF13B"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-50",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFRSF1A TRAPS afecta al receptor de TNF de 55 kDa.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 51,
+      "stem": "¿Qué herencia presenta TRAPS?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "AR"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-51",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD TRAPS es dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 52,
+      "stem": "¿Qué mecanismo se describe en TRAPS?",
+      "options": {
+        "A": "Activación de sensor IFIH1",
+        "B": "Ausencia de antagonista de IL-36",
+        "C": "Defecto de edición de ARN",
+        "D": "Mal plegamiento y retención intracelular del receptor TNF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-52",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Mal plegamiento y retención intracelular del receptor TNF La retención del receptor aumenta el estrés del retículo endoplásmico.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 53,
+      "stem": "¿Qué gen causa el síndrome de Blau?",
+      "options": {
+        "A": "CARD11",
+        "B": "CARD14",
+        "C": "NOD1",
+        "D": "NOD2"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-53",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "NOD2 NOD2 también se denomina CARD15.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 54,
+      "stem": "¿Qué tríada orienta a Blau?",
+      "options": {
+        "A": "Uveítis, sinovitis granulomatosa y exantema",
+        "B": "Acné, pioderma y artritis estéril",
+        "C": "Fiebre, serositis y respuesta a colchicina",
+        "D": "Sordera, urticaria y amiloidosis"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-54",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Uveítis, sinovitis granulomatosa y exantema Blau cursa con inflamación granulomatosa articular, ocular y cutánea.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 55,
+      "stem": "¿Qué herencia presenta Blau?",
+      "options": {
+        "A": "Mitocondrial",
+        "B": "XL",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-55",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD Las variantes causantes de Blau son dominantes.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 56,
+      "stem": "¿Qué gen causa DIRA?",
+      "options": {
+        "A": "IL1R1",
+        "B": "IL1RN",
+        "C": "IL17RA",
+        "D": "IL36RN"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-56",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL1RN IL1RN codifica el antagonista del receptor de IL-1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 57,
+      "stem": "¿Qué cuadro orienta a DIRA?",
+      "options": {
+        "A": "Lipodistrofia aislada",
+        "B": "Urticaria por frío",
+        "C": "Uveítis granulomatosa",
+        "D": "Pustulosis neonatal, periostitis y osteomielitis estéril"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-57",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Pustulosis neonatal, periostitis y osteomielitis estéril La falta de antagonismo de IL-1 produce inflamación ósea y cutánea neonatal.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 58,
+      "stem": "¿Qué herencia presenta DIRA?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-58",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR DIRA se debe a variantes recesivas de IL1RN.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 59,
+      "stem": "¿Qué gen causa DITRA?",
+      "options": {
+        "A": "IL1R1",
+        "B": "IL1RN",
+        "C": "IL18BP",
+        "D": "IL36RN"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-59",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL36RN IL36RN codifica el antagonista del receptor de IL-36.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 60,
+      "stem": "¿Qué manifestación caracteriza DITRA?",
+      "options": {
+        "A": "Querubismo",
+        "B": "Psoriasis pustulosa",
+        "C": "Meningitis crónica",
+        "D": "Ictus infantil"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-60",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Psoriasis pustulosa La psoriasis pustulosa es el dato principal de DITRA.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 61,
+      "stem": "¿Qué herencia presenta DITRA?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "AD",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-61",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR DITRA es recesiva.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 62,
+      "stem": "¿Qué gen causa LIRSA/CRMO3?",
+      "options": {
+        "A": "IL36RN",
+        "B": "IL1RN",
+        "C": "LPIN2",
+        "D": "IL1R1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-62",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IL1R1 El receptor IL-1R1 pierde sensibilidad a su antagonista.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 63,
+      "stem": "¿Qué gen causa el síndrome H?",
+      "options": {
+        "A": "SLC35C1",
+        "B": "SLC19A1",
+        "C": "SLC37A4",
+        "D": "SLC29A3"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-63",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SLC29A3 SLC29A3 codifica el transportador hENT3.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 64,
+      "stem": "¿Qué combinación orienta al síndrome H?",
+      "options": {
+        "A": "Osteomielitis y periostitis",
+        "B": "Acné y pioderma",
+        "C": "Urticaria, sordera y amiloidosis",
+        "D": "Hiperpigmentación, hipertricosis e hipogonadismo"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-64",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Hiperpigmentación, hipertricosis e hipogonadismo El síndrome H se asocia a infiltración histiocítica multiorgánica.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 65,
+      "stem": "¿Qué gen se asocia a psoriasis CAMPS?",
+      "options": {
+        "A": "CARD10",
+        "B": "CARD11",
+        "C": "CARD14",
+        "D": "CARD9"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-65",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "CARD14 CARD14 activa NF-κB en queratinocitos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 66,
+      "stem": "¿Qué gen causa querubismo?",
+      "options": {
+        "A": "SH3BP2",
+        "B": "LPIN2",
+        "C": "PSTPIP1",
+        "D": "ACP5"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-66",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SH3BP2 SH3BP2 se asocia a degeneración ósea mandibular.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 67,
+      "stem": "¿Qué mecanismo caracteriza PRAAS-CANDLE?",
+      "options": {
+        "A": "Disfunción del proteasoma y acumulación de proteínas ubiquitinadas",
+        "B": "Defecto de transporte TAP",
+        "C": "Deficiencia de NADPH oxidasa",
+        "D": "Defecto del receptor de IL-7"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-67",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Disfunción del proteasoma y acumulación de proteínas ubiquitinadas La disfunción proteasómica induce estrés celular y firma de IFN.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 68,
+      "stem": "¿Qué gen es clásico en PRAAS-CANDLE?",
+      "options": {
+        "A": "MVK",
+        "B": "NLRP3",
+        "C": "PSMB8",
+        "D": "TNFRSF1A"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-68",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PSMB8 PSMB8 codifica una subunidad del proteasoma.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 69,
+      "stem": "¿Qué manifestación orienta a CANDLE?",
+      "options": {
+        "A": "Ictus aislado",
+        "B": "Acné aislado",
+        "C": "Panniculitis y lipodistrofia",
+        "D": "Urticaria por frío exclusivamente"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-69",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Panniculitis y lipodistrofia CANDLE incluye dermatitis neutrofílica y lipodistrofia.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 70,
+      "stem": "¿Qué gen causa PRAID?",
+      "options": {
+        "A": "POMP",
+        "B": "COPA",
+        "C": "ACP5",
+        "D": "DNASE2"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-70",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "POMP POMP se asocia a alteración del proteasoma e inmunodeficiencia.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 71,
+      "stem": "¿Qué herencia presenta PRAID por POMP?",
+      "options": {
+        "A": "AD",
+        "B": "XL",
+        "C": "Mitocondrial",
+        "D": "AR"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-71",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD La tabla recoge herencia dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 72,
+      "stem": "¿Qué gen se asocia a artritis autoinmune y neumopatía intersticial por alteración de COPI?",
+      "options": {
+        "A": "COPA",
+        "B": "TMEM173",
+        "C": "NLRP12",
+        "D": "MVK"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-72",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "COPA COPA altera el transporte intracelular y exacerba la señal de STING.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 73,
+      "stem": "¿Qué herencia presenta el síndrome COPA?",
+      "options": {
+        "A": "AD",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-73",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD COPA es dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 74,
+      "stem": "¿Qué gen causa HA20?",
+      "options": {
+        "A": "TNF",
+        "B": "TNFAIP3",
+        "C": "TNFRSF1A",
+        "D": "TNFRSF1B"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-74",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TNFAIP3 TNFAIP3 codifica A20, regulador negativo de NF-κB.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 75,
+      "stem": "¿Qué manifestación orienta a HA20?",
+      "options": {
+        "A": "Úlceras mucosas, artralgias e inflamación ocular",
+        "B": "Pustulosis neonatal con periostitis",
+        "C": "Sordera aislada",
+        "D": "Querubismo"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-75",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Úlceras mucosas, artralgias e inflamación ocular HA20 presenta un fenotipo de ulceración e inflamación sistémica.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 76,
+      "stem": "¿Qué herencia presenta HA20?",
+      "options": {
+        "A": "XL",
+        "B": "AR",
+        "C": "AD",
+        "D": "Mitocondrial"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-76",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD La haploinsuficiencia de A20 es dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 77,
+      "stem": "¿Qué gen se asocia a diarrea precoz y lesiones cutáneas por defecto de producción de TNF?",
+      "options": {
+        "A": "HAVCR2",
+        "B": "ADAM17",
+        "C": "ALPI",
+        "D": "TRIM22"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-77",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ADAM17 ADAM17 participa en la liberación de TNF.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 78,
+      "stem": "¿Qué gen se asocia a colitis granulomatosa en la tabla 7?",
+      "options": {
+        "A": "TRIM22",
+        "B": "IL36RN",
+        "C": "SH3BP2",
+        "D": "NLRP12"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-78",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TRIM22 TRIM22 se recoge como defecto AR con colitis granulomatosa.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 79,
+      "stem": "¿Qué gen codifica TIM3 y se asocia a panniculitis y HLH?",
+      "options": {
+        "A": "HAVCR2",
+        "B": "TNFAIP3",
+        "C": "PDCD1",
+        "D": "CTLA4"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-79",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HAVCR2 HAVCR2 altera la señal de checkpoint TIM3.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 80,
+      "stem": "¿Qué gen se asocia a autoinflamación precoz, convulsiones y depósitos de glucógeno musculares?",
+      "options": {
+        "A": "COPA",
+        "B": "POMP",
+        "C": "C2orf69",
+        "D": "ALPI"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-80",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "C2orf69 C2orf69 regula la función mitocondrial.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 81,
+      "stem": "¿Qué gen GOF se asocia a inflamación multiorgánica y linfoma B en algunos pacientes?",
+      "options": {
+        "A": "MVK",
+        "B": "ACP5",
+        "C": "IL1RN",
+        "D": "SYK"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-81",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SYK SYK GOF aumenta la señalización NF-κB, JNK y ERK.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 82,
+      "stem": "¿Qué gen GOF se asocia a vasculitis cutánea y fibrosis pulmonar con infiltración leucocitaria?",
+      "options": {
+        "A": "NLRP12",
+        "B": "HCK",
+        "C": "MEFV",
+        "D": "LPIN2"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-82",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "HCK HCK GOF aumenta la actividad cinasa y las citocinas inflamatorias.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 83,
+      "stem": "¿Qué gen presenta una deleción del exón 5 asociada a autoinflamación sistémica?",
+      "options": {
+        "A": "NFKB2",
+        "B": "IKBKG",
+        "C": "IKBKB",
+        "D": "NFKB1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-83",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "IKBKG NEMO-Dex5 altera la interacción con TBK1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 84,
+      "stem": "¿Qué herencia presenta NEMO-Dex5?",
+      "options": {
+        "A": "AR",
+        "B": "Mitocondrial",
+        "C": "XL",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-84",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "XL IKBKG se localiza en el cromosoma X.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 85,
+      "stem": "¿Qué gen se asocia a autoinflamación por muerte celular dependiente de RIPK1 inducida por TNF?",
+      "options": {
+        "A": "TBK1",
+        "B": "NLRP12",
+        "C": "IL36RN",
+        "D": "ACP5"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-85",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "TBK1 La deficiencia AR de TBK1 se vincula a este mecanismo.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 86,
+      "stem": "¿Qué nuevo defecto afecta a la fosfomevalonato cinasa?",
+      "options": {
+        "A": "LPIN2",
+        "B": "ADA2",
+        "C": "MVK",
+        "D": "PMVK"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-86",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "PMVK PMVK es una nueva entrada de la vía del mevalonato.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 87,
+      "stem": "¿Qué herencia presenta PMVK en la tabla?",
+      "options": {
+        "A": "XL",
+        "B": "Mitocondrial",
+        "C": "AR",
+        "D": "AD"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-87",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AR PMVK se recoge como recesivo, con fiebre, artritis y citopenias.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 88,
+      "stem": "¿Qué gen nuevo se asocia a ROSAH?",
+      "options": {
+        "A": "ALPK1",
+        "B": "ARF1",
+        "C": "ACP5",
+        "D": "LYN"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-88",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPK1 ROSAH incluye distrofia retiniana, edema del nervio óptico, esplenomegalia, anhidrosis y cefalea.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 89,
+      "stem": "¿Qué herencia presenta ROSAH?",
+      "options": {
+        "A": "AD",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-89",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD ALPK1 se clasifica como dominante.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 90,
+      "stem": "¿Qué nuevo gen GOF se asocia a SAIDV con vasculitis y neutrófilos constitutivamente activos?",
+      "options": {
+        "A": "STAT4",
+        "B": "SYK",
+        "C": "HCK",
+        "D": "LYN"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-90",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LYN LYN GOF se asocia a vasculitis y autoinflamación sistémica.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 91,
+      "stem": "¿Qué nuevo defecto altera LUBAC y se asocia a artritis, fiebre y colitis?",
+      "options": {
+        "A": "ARF1",
+        "B": "SHARPIN",
+        "C": "ALPK1",
+        "D": "PMVK"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-91",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "SHARPIN SHARPIN participa en LUBAC y su deficiencia es AR.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 92,
+      "stem": "¿Qué gen nuevo se asocia a morfea panesclerótica incapacitante infantil?",
+      "options": {
+        "A": "STAT2 LOF",
+        "B": "STAT3 GOF",
+        "C": "STAT1 GOF",
+        "D": "STAT4 GOF"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-92",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "STAT4 GOF STAT4 GOF se asocia a esclerosis cutánea y contracturas.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 93,
+      "stem": "¿Qué herencia presenta la morfea panesclerótica por STAT4 GOF?",
+      "options": {
+        "A": "AD",
+        "B": "AR",
+        "C": "Mitocondrial",
+        "D": "XL"
+      },
+      "correct": "A",
+      "id": "nooficial-iuis2024-t7-93",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "AD La tabla recoge variantes dominantes GOF.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 94,
+      "stem": "¿Qué nuevo gen de interferonopatía se clasifica como AD?",
+      "options": {
+        "A": "DNASE2",
+        "B": "LSM11",
+        "C": "RNU7-1",
+        "D": "ARF1"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-94",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ARF1 ARF1 se recoge como dominante; los otros tres son recesivos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 95,
+      "stem": "¿Qué pareja de nuevas interferonopatías presenta herencia AR?",
+      "options": {
+        "A": "ALPK1 y STAT4",
+        "B": "LSM11 y RNU7-1",
+        "C": "LYN y STAT4",
+        "D": "ARF1 y ALPK1"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-95",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "LSM11 y RNU7-1 LSM11 y RNU7-1 aumentan la señal de IFN en fibroblastos.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 96,
+      "stem": "¿Qué gen nuevo se asocia a úlceras mucocutáneas, fiebre periódica y producción de IFN dependiente de TLR7?",
+      "options": {
+        "A": "STAT4 GOF",
+        "B": "SHARPIN",
+        "C": "PMVK",
+        "D": "RELA dominante negativo"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-96",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "RELA dominante negativo RELA DN puede asociar úlceras, citopenias autoinmunes y fiebre periódica.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 97,
+      "stem": "¿Qué mecanismo distingue la nueva forma de OTULIN dominante negativa?",
+      "options": {
+        "A": "Ausencia de antagonista IL-36",
+        "B": "Acumulación de cadenas lineales de ubiquitina",
+        "C": "Activación de criopirina",
+        "D": "Defecto de edición de ARN"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-97",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Acumulación de cadenas lineales de ubiquitina OTULIN DN reduce la actividad catalítica y aumenta la muerte celular inducida por TNF.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 98,
+      "stem": "¿Qué fenotipo se asocia a haploinsuficiencia de OTULIN?",
+      "options": {
+        "A": "Urticaria por frío aislada",
+        "B": "Querubismo",
+        "C": "Susceptibilidad a Staphylococcus aureus",
+        "D": "Sordera y amiloidosis"
+      },
+      "correct": "C",
+      "id": "nooficial-iuis2024-t7-98",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Susceptibilidad a Staphylococcus aureus La tabla recoge susceptibilidad a S. aureus por alteración de caveolina-1 y ADAM10.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 99,
+      "stem": "¿Qué asociación de novedades es incorrecta?",
+      "options": {
+        "A": "LYN GOF - vasculitis sistémica",
+        "B": "STAT4 GOF - morfea panesclerótica",
+        "C": "SHARPIN - defecto de LUBAC",
+        "D": "ALPK1 - síndrome PAPA"
+      },
+      "correct": "D",
+      "id": "nooficial-iuis2024-t7-99",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "ALPK1 - síndrome PAPA PAPA se asocia a PSTPIP1, no a ALPK1.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    },
+    {
+      "number": 100,
+      "stem": "¿Qué manifestación adicional distingue la forma RELA dominante negativa de la haploinsuficiencia clásica según la tabla?",
+      "options": {
+        "A": "Querubismo",
+        "B": "Fiebre periódica y enfermedad inflamatoria intestinal",
+        "C": "Sordera neurosensorial obligatoria",
+        "D": "Proteinosis alveolar aislada"
+      },
+      "correct": "B",
+      "id": "nooficial-iuis2024-t7-100",
+      "type": "theory",
+      "topic": "Inmunodeficiencias",
+      "case_id": null,
+      "reserve": false,
+      "annulled": false,
+      "official": false,
+      "explanation": "Fiebre periódica y enfermedad inflamatoria intestinal La forma DN añade fiebre periódica, EII y artritis idiopática juvenil.",
+      "subtopic": "IUIS 2024 · Tabla 7"
+    }
+  ],
+  "cases": [],
+  "key_status": "Plantilla no oficial",
+  "note": "Clasificación IUIS 2024 (publicada en 2025)."
+}

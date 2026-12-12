@@ -10,3 +10,5 @@ IMPORTANTE: Abrir index.html desde Archivos no instala la PWA; es necesario HTTP
 GitHub Pages: crear repositorio público, subir el contenido del ZIP a la raíz, Settings > Pages > Deploy from a branch > main /root. Se publicará en https://USUARIO.github.io/REPOSITORIO/ .
 
  v2.3: revisión exclusiva de preguntas falladas.
+
+V3.3: SERGAS 2016, 110 preguntas, imagen integrada. Transcripción OCR revisada parcialmente; posibles erratas.

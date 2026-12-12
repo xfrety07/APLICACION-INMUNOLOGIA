@@ -8,3 +8,15 @@ v2.7: Extremadura 2022, pregunta 3: enunciado corregido según PDF original; res
 
 
 v2.8: Extremadura 2022: revisión de 38 preguntas según el PDF original. Se conservan claves e historial.
+
+V2.9: 150 preguntas no oficiales de Histocompatibilidad, clasificadas en el tema existente Trasplante.
+
+V3.0: 160 preguntas no oficiales de Autoinmunidad (100 ICAP y 60 anticuerpos neuronales). Total: 2216 preguntas.
+
+V3.1: 1.000 preguntas IUIS 2024, tablas 1–10. Total: 3.216 preguntas.
+
+ v3.2: SAS 2007 (103 preguntas), unificación de Común e Inmunología básica, Oncohematología y Histocompatibilidad y Trasplante. Transcripción de escaneado susceptible de erratas.
+
+Versión 3.4: SERGAS 2021, 110 preguntas, 2 anuladas y 10 de reserva. Transcripción OCR revisada parcialmente.
+
+V3.5: Baleares 2023, 7 casos completos de 24 preguntas. Plantilla provisional. Selección de casos en examen completo.
