@@ -58,7 +58,7 @@
       "options": {
         "A": "Tres niveles: inicial, intermedio y superior.",
         "B": "Tres niveles: inicial, avanzado y excelente.",
-        "C": "Cinco niveles: 1, 11, 111 , IV y V.",
+        "C": "Cinco niveles: I, II, III, IV y V.",
         "D": "Dos niveles: experto y excelente."
       },
       "correct": "C",
@@ -229,7 +229,7 @@
         "A": "IL-5",
         "B": "C5a",
         "C": "RANTES",
-        "D": "IL-1 O"
+        "D": "IL-10"
       },
       "correct": "C",
       "id": "sas2007-14",
@@ -262,7 +262,7 @@
       "options": {
         "A": "Ocurre a los 1-2 meses de edad",
         "B": "Es más pronunciada en niños prematuros",
-        "C": "Es debida a la absorción placenta! de IgG materna",
+        "C": "Es debida a la absorción placental de IgG materna",
         "D": "Afecta a las tres principales clases de inmunoglobulinas"
       },
       "correct": "B",
@@ -450,7 +450,7 @@
         "A": "Linfopenia",
         "B": "Asma severo",
         "C": "Neumonía",
-        "D": "Absceso estafi locócico"
+        "D": "Absceso estafilocócico"
       },
       "correct": "A",
       "id": "sas2007-27",
@@ -516,9 +516,9 @@
       "stem": "¿Cuál de las siguientes respuestas sobre el angioedema hereditario es correcta?",
       "options": {
         "A": "El tipo de herencia es autosómica recesiva",
-        "B": "En el tipo 11, la concentración plasmática de C1 inhibidor está muy disminuida",
-        "C": "La actividad funcional del C1 inhibidor está disminuida en el tipo 11",
-        "D": "En el tipo 1, los pacientes no responden al trntamiento con concentrado de C1 inhibidor"
+        "B": "En el tipo II, la concentración plasmática de C1 inhibidor está muy disminuida",
+        "C": "La actividad funcional del C1 inhibidor está disminuida en el tipo II",
+        "D": "En el tipo I, los pacientes no responden al tratamiento con concentrado de C1 inhibidor"
       },
       "correct": "C",
       "id": "sas2007-31",
@@ -568,7 +568,7 @@
       "options": {
         "A": "Deficiencia de Btk",
         "B": "Deficiencia de cadenas pesadasµ",
-        "C": "Deficiencia de 1'5",
+        "C": "Deficiencia de λ5",
         "D": "Deficiencia de CD40L"
       },
       "correct": "D",
@@ -615,7 +615,7 @@
     },
     {
       "number": 37,
-      "stem": "En relación al déficit de adenosin deaminasa (ADA), señale cual de las siguientes afirmaciones es !a correcta:",
+      "stem": "En relación al déficit de adenosin deaminasa (ADA), señale cuál de las siguientes afirmaciones es la correcta:",
       "options": {
         "A": "El defecto de ADA se manifiesta siempre durante los dos primeros años de vida",
         "B": "La eosinofilia es un hallazgo común en la forma clásica de déficit de ADA",
@@ -671,7 +671,7 @@
         "A": "Disgenesia reticular",
         "B": "Enfermedad granulomatosa crónica",
         "C": "Inmunodeficiencia combinada severa ligada al sexo",
-        "D": "Déficit de es"
+        "D": "Déficit de C5"
       },
       "correct": "B",
       "id": "sas2007-40",
@@ -770,10 +770,10 @@
       "number": 46,
       "stem": "¿Cuál de los siguientes supuestos cumple los criterios diagnósticos de laboratorio de Síndrome anti-fosfolípido?:",
       "options": {
-        "A": "Anticuerpos anti-cardiolipina de isotipo IgG a títulos altos en una única determ inací ón.",
+        "A": "Anticuerpos anti-cardiolipina de isotipo IgG a títulos altos en una única determinación.",
         "B": "Anticuerpos anti-cardiolipina de isotipo IgG a títulos altos en 2 determinaciones separadas 1 mes.",
-        "C": "Anticuerpos anti-¡32GPI de isotipo IgG a títulos moderados en 2 ocasiones separadas entre ellas 3 meses.",
-        "D": "Anticuerpos anti-¡32GPI de isotipo IgM a títulos bajos en 3 ocasiones separadas entre ellas 3 meses."
+        "C": "Anticuerpos anti-β2GPI de isotipo IgG a títulos moderados en 2 ocasiones separadas entre ellas 3 meses.",
+        "D": "Anticuerpos anti-β2GPI de isotipo IgM a títulos bajos en 3 ocasiones separadas entre ellas 3 meses."
       },
       "correct": "C",
       "id": "sas2007-46",
@@ -785,7 +785,7 @@
     },
     {
       "number": 47,
-      "stem": "Una de las siguientes enfermedades no forma parte del Síndrome poliglandular autoinmune tipo 11 :",
+      "stem": "Una de las siguientes enfermedades no forma parte del Síndrome poliglandular autoinmune tipo II :",
       "options": {
         "A": "Candidiasis mucocutánea crónica",
         "B": "Enfermedad de Addison",
@@ -891,7 +891,7 @@
       "options": {
         "A": "Es una enfermedad inflamatoria del intestino delgado debida a la existencia de lg6: anti-gl iadina",
         "B": "En la biopsia se encuentran lesiones de atrofia de las vellosidades intestinales que son independientes de la ingesta de gluten ·",
-        "C": "El 95% de los individuos HLA-OO2 padecen enfermedad celiaca",
+        "C": "El 95% de los individuos HLA-DQ2 padecen enfermedad celiaca",
         "D": "El estudio de los anticuerpos IgA anti-transglutaminasa tisular y el de IgA anti- endomisio son equivalentes en sensibilidad y especificidad"
       },
       "correct": "D",
@@ -1144,7 +1144,7 @@
       "number": 68,
       "stem": "En relación al factor reumatoideo, señale cuál de las siguientes afirmaciones no es correcta:",
       "options": {
-        "A": "Es un autoanticuerpo dirigido contra la fracción Fe de la IgG",
+        "A": "Es un autoanticuerpo dirigido contra la fracción Fc de la IgG",
         "B": "Está generalmente presente desde la fase de comienzo de la artritis reumatoide",
         "C": "Su frecuencia en la artritis reumatoide puede llegar a ser del 80%",
         "D": "No es específico de la artritis reumatoide, pudiendo estar presente en sujetos sanos."
@@ -1195,10 +1195,10 @@
       "number": 71,
       "stem": "La hipersensibilidad a la droga Abacavir está asociada con:",
       "options": {
-        "A": "HLA-8*5701",
+        "A": "HLA-B*5701",
         "B": "HLA-DQB1 *0202",
         "C": "CXCR4-a",
-        "D": "HLA-A 1, 88, DR3, DQ2"
+        "D": "HLA-A1, B8, DR3, DQ2"
       },
       "correct": "A",
       "id": "sas2007-71",
@@ -1212,9 +1212,9 @@
       "number": 72,
       "stem": "Señale cual de las siguientes asociaciones entre enfermedad y tipo de mecanismo de hipersensibilidad desencadenante es correcto:",
       "options": {
-        "A": "Alveolitis alérgica extrínseca: Hipersensibilidad tipo 1",
-        "B": "Urticaria crónica idiopática: Hipersensibilidad tipo 11",
-        "C": "Penfigoide cicatricial : Hipersensibilidad tipo 111",
+        "A": "Alveolitis alérgica extrínseca: Hipersensibilidad tipo I",
+        "B": "Urticaria crónica idiopática: Hipersensibilidad tipo II",
+        "C": "Penfigoide cicatricial : Hipersensibilidad tipo III",
         "D": "Aspergilosis broncopulmonar: Hipersensibilidad tipo IV"
       },
       "correct": "B",
@@ -1502,7 +1502,7 @@
       "stem": "Cual de las siguientes afirmaciones es cierta:",
       "options": {
         "A": "Gentuzumab es un AcMo anti CD33 que se une al receptor de estrógenos bloqueando su función y está indicado en tumor de mama metastásico",
-        "B": "Anakinra es una forma recombinante del antagonista del receptor de IL-1 que está indicado en tratamiento del síndrome infantil neurológico, cutáneo y articular crónico (C INCA)",
+        "B": "Anakinra es una forma recombinante del antagonista del receptor de IL-1 que está indicado en tratamiento del síndrome infantil neurológico, cutáneo y articular crónico (CINCA)",
         "C": "lnfliximab es un AcMo que se une al TNF-alfa y que está indicado en el tratamiento del síndrome fiebre periódica asociado al receptor de TNF-alfa (TRAPS)",
         "D": "Alemtuzumab es un AcMo anti-CD52 que está indicado en el tratamiento de la leucemia mieloblástica aguda"
       },
@@ -1533,7 +1533,7 @@
     },
     {
       "number": 91,
-      "stem": "Cual de los siguientes forma parte de los criterios diagnósticos de rechazo de injerto rena l mediado por anticuerpos:",
+      "stem": "Cual de los siguientes forma parte de los criterios diagnósticos de rechazo de injerto renal mediado por anticuerpos:",
       "options": {
         "A": "Presencia de anticuerpos anti-MICA en suero el día de la biopsia",
         "B": "Depósitos de C3 y C4 en capilares peritubulares",
@@ -1587,8 +1587,8 @@
       "stem": "Al realizar una prueba cruzada con linfocitos T y B encontramos un resultado positivo con linfocitos B y negativo con linfocitos T. De las siguientes afirmaciones, una es incorrecta:",
       "options": {
         "A": "Este resultado puede ser debido a la presencia de autoanticuerpos",
-        "B": "Este resultado descarta la presencia de anticuerpos anti-HLA de clase 1",
-        "C": "Este resultado puede ser debido a anticuerpos anti-HLA de clase 11",
+        "B": "Este resultado descarta la presencia de anticuerpos anti-HLA de clase I",
+        "C": "Este resultado puede ser debido a anticuerpos anti-HLA de clase II",
         "D": "Las pruebas con citometría pueden ayudar a comprender este resultado"
       },
       "correct": "B",

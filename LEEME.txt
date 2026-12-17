@@ -20,3 +20,9 @@ V3.1: 1.000 preguntas IUIS 2024, tablas 1–10. Total: 3.216 preguntas.
 Versión 3.4: SERGAS 2021, 110 preguntas, 2 anuladas y 10 de reserva. Transcripción OCR revisada parcialmente.
 
 V3.5: Baleares 2023, 7 casos completos de 24 preguntas. Plantilla provisional. Selección de casos en examen completo.
+
+Versión 3.7: correcciones SAS 2007, preguntas 68, 71, 72, 89, 91 y 94.
+
+Versión 3.8: Galicia 2016, respuestas 109 B y 110 C.
+
+Versión 3.9: elección de corrección inmediata o al finalizar antes de iniciar cualquier test, incluidos exámenes completos, temas, casos clínicos, repaso, fallos y bloques no oficiales. Se conservan el banco y el historial.

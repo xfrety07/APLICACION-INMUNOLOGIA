@@ -1858,7 +1858,7 @@
       "case_id": null,
       "reserve": true,
       "annulled": false,
-      "correct": "C"
+      "correct": "B"
     },
     {
       "number": 110,
@@ -1875,7 +1875,7 @@
       "case_id": null,
       "reserve": true,
       "annulled": false,
-      "correct": "B"
+      "correct": "C"
     }
   ],
   "cases": [],
